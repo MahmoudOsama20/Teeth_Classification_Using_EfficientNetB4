@@ -37,3 +37,5 @@ Thumbs.db
 
 # local copies of data/models/PDFs (Phase 0)
 local_assets/
+
+Claude outputs/
