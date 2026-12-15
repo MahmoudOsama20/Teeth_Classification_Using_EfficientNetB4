@@ -2,7 +2,7 @@
 data:
   # Kaggle path of the dataset you already uploaded. Override locally with
   #   data.root=E:/.../Teeth_Dataset
-  root: /kaggle/input/teeth-dataset/Teeth_Dataset
+  root: /kaggle/input/datasets/mahmoudosamahassan/teeth-dataset/Teeth_Dataset
   splits_csv: splits/splits.csv     # created in Phase 1 (group-aware, leakage-free)
   index_csv: reports/index.csv      # created in Phase 1 (one row per file)
   test_fraction: 0.2                # share of source-image groups held out as the locked test set
