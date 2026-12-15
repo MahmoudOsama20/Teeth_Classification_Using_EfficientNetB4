@@ -1,0 +1,25 @@
+# Placeholder experiment config; filled in during Phase 2.
+_base_: ../data.yaml
+
+experiment: baseline_effnet_b4_scratch
+
+model:
+  name: efficientnet_b4      # any timm model name
+  pretrained: false          # Phase 2 reproduces the old setup; Phase 3 turns this on
+  img_size: 256
+  drop_rate: 0.2
+
+train:
+  fold: 0
+  epochs: 70
+  batch_size: 32             # per GPU; 2x T4 -> effective 64
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  label_smoothing: 0.0
+  num_workers: 4
+  early_stopping_patience: 15
+  monitor: val_macro_f1
+
+logging:
+  wandb: false
+  project: oral-disease-classifier
