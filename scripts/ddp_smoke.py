@@ -37,8 +37,10 @@ def main() -> None:
         f"mixed_precision={accelerator.mixed_precision} weights_in_sync={bool(in_sync)}"
     )
     if not in_sync:
+        accelerator.end_training()
         raise SystemExit("DDP check FAILED: weights differ between processes")
     accelerator.print("DDP SMOKE TEST: OK")
+    accelerator.end_training()  # cleanly destroys the NCCL process group
 
 
 if __name__ == "__main__":
