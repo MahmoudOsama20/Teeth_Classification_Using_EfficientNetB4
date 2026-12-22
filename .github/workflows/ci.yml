@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, v2]
+    branches: [main, v2, "phase-*"]
   pull_request:
 
 jobs:
@@ -17,8 +17,8 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
-      - name: Install (core + dev only, no torch)
-        run: pip install -e ".[dev]"
+      - name: Install (core, dev and data extras, no torch)
+        run: pip install -e ".[dev,data]"
       - name: Ruff lint
         run: ruff check .
       - name: Ruff format check

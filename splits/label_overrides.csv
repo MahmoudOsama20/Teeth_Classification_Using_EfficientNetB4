@@ -1,0 +1,5 @@
+source_id,action,new_label,reason
+mc_1232,relabel,OC,same photo as oc_1244
+mc_1267,relabel,OC,same photo as oc_1239
+a_147,drop,,same photo as p_1277 with a different label (CaS and OLP)
+p_1277,drop,,same photo as a_147 with a different label (CaS and OLP)

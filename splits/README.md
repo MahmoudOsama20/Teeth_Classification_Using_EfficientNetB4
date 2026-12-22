@@ -1,4 +1,16 @@
 # splits/
 
-`splits.csv` (Phase 1): one row per image with `path, class, source_id, group_id, fold, is_test`.
-Groups never cross folds or the test set. This file is small and committed, so every experiment uses the same split.
+The folds every experiment uses, and the decisions behind them. All files are small and committed.
+`python -m oralcls.data.splits` rebuilds `splits.csv` from the other files and the file index.
+
+| File | One row per | Contents |
+|---|---|---|
+| `splits.csv` | image file | `label`, `photo_id`, `group_id`, `use_for_scoring`, `drop_reason` and the fold in each repeat (`fold_r0` to `fold_r4`, -1 if dropped) |
+| `pair_review.csv` | pair of IDs that could match | both match scores, the decision (`same_photo`, `same_shoot`, `different`) and whether a person still has to confirm it (`open`) |
+| `label_overrides.csv` | relabelled or dropped ID | the new label and the reason |
+| `photo_tags.csv` | photo with a tag | body location (MC and OC), visible marks, doubtful labels |
+
+- `photo_id`: files that show the same photo. `group_id`: photos of the same person from the same shoot.
+- Train on the folds that are not `k` and score fold `k`, using only rows with `use_for_scoring`.
+  For nested cross-validation, tune on the other folds of the same repeat.
+- A group never crosses a fold. `tests/test_splits.py` checks this from the pair review as well.
