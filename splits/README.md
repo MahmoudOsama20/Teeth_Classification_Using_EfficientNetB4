@@ -6,7 +6,7 @@ The folds every experiment uses, and the decisions behind them. All files are sm
 | File | One row per | Contents |
 |---|---|---|
 | `splits.csv` | image file | `label`, `photo_id`, `group_id`, `use_for_scoring`, `drop_reason` and the fold in each repeat (`fold_r0` to `fold_r4`, -1 if dropped) |
-| `pair_review.csv` | pair of IDs that could match | both match scores, the decision (`same_photo`, `same_shoot`, `different`) and whether a person still has to confirm it (`open`) |
+| `pair_review.csv` | pair of IDs that could match | both match scores, the decision (`same_photo`, `same_shoot`, `different`) and its status (`open`: probably the same person but not certain, kept together to be safe) |
 | `label_overrides.csv` | relabelled or dropped ID | the new label and the reason |
 | `photo_tags.csv` | photo with a tag | body location (MC and OC), visible marks, doubtful labels |
 

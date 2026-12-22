@@ -28,7 +28,7 @@ from oralcls.constants import CLASS_NAMES, CODE_TO_INDEX, NUM_CLASSES
 from oralcls.data.index import parse_name, source_key
 
 VERDICTS = ("same_photo", "same_shoot", "different")
-STATUSES = ("auto", "reviewed", "open")  # "open": a person still has to confirm the verdict
+STATUSES = ("auto", "reviewed", "open")  # "open": not certain, kept together to be safe
 DROPPED = -1  # fold number of files that are left out
 
 

@@ -134,7 +134,7 @@ def augmentation_figure(
 def open_pair_sheets(
     pair_review: pd.DataFrame, splits: pd.DataFrame, root: Path, out_prefix: str | Path
 ) -> list[Path]:
-    """Contact sheets of the pairs whose verdict still has to be confirmed, with the reason."""
+    """Contact sheets of the pairs whose verdict is not certain, with the reason."""
     order = splits.sort_values(["is_original", "path"], ascending=[False, True])
     image_of = order.drop_duplicates("source_id").set_index("source_id")["path"]
     pairs = pair_review[(pair_review["status"] == "open") & (pair_review["note"] != "")]
