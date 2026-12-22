@@ -29,18 +29,20 @@ fixed here.
 ## Why v2? The v1 test accuracy was inflated
 
 The v1 Keras models reported **96.5%** test accuracy (EfficientNetB4) and **90.0%** (CNN). The
-dataset, however, holds only about 437 distinct photos, **augmented to 5,143 files before being
-split**. Every one of the 1,028 test images shows a photo that is also in Training
-(preliminary check, December 2026). v2 rebuilds everything on a **leakage-free split grouped by
-photo**, and honest numbers will be reported here.
+dataset, however, holds only 434 distinct photos, **augmented to 5,143 files before being split**.
+Every one of the 1,028 test images shows a photo that is also in Training. On that split, simply
+copying the label of the most similar 16x16 thumbnail scores 69%. On the new folds it scores 25%.
+
+v2 rebuilds everything on **cross-validation folds grouped by person and photo**, and honest numbers
+will be reported here. Details: [data card](DATA_CARD.md) and [data audit](reports/data_audit.md).
 
 ## Roadmap
 
 | Phase | Status |
 |---|---|
 | 0. Foundations and repo cleanup | ✅ done |
-| 1. Data audit and leakage-free splits | ⏳ next |
-| 2. Honest baseline (PyTorch) | ⬜ |
+| 1. Data audit and leakage-free splits | ✅ done |
+| 2. Honest baseline (PyTorch) | ⏳ next |
 | 3. Model development (pretrained sweep, CV, distillation) | ⬜ |
 | 4. Evaluation and calibration | ⬜ |
 | 5. Explainability (Grad-CAM) | ⬜ |
@@ -61,8 +63,8 @@ app/                FastAPI + Gradio app (Phase 8)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
-splits/             splits.csv, small and committed (Phase 1)
-reports/            generated reports (Phase 1+)
+splits/             folds, pair review and label decisions, small and committed
+reports/            data audit and figures (later: evaluation, explainability)
 docker/             Dockerfile (Phase 9)
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -72,7 +74,7 @@ legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for c
 **Local (CPU, dev tools):**
 ```bash
 python -m venv .venv && .venv\Scripts\activate      # Windows
-pip install -e ".[dev]"
+pip install -e ".[dev,data]"
 pre-commit install
 pytest && ruff check .
 ```
@@ -93,7 +95,9 @@ accelerate launch --config_file configs/accelerate/kaggle_2xt4.yaml -m oralcls.t
 ## Data
 
 The data is **not stored in git**. It lives as a Kaggle dataset (`teeth-dataset`) and locally in
-`local_assets/` (git-ignored). Source: the MOD dataset (Rashid et al., 2024).
+`local_assets/` (git-ignored). Source: the MOD dataset (Rashid et al., 2024). Read the
+[data card](DATA_CARD.md) before using it: the photo rights are unclear, so no dataset photo is shown
+in this repo.
 
 ## Repo history cleanup (optional, do once)
 
