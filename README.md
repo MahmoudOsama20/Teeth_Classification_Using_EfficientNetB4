@@ -1,170 +1,115 @@
-# 🦷 Teeth Classification — AI-Driven Dental Diagnostics
+# 🦷 Oral Disease Classifier (v2, in progress)
 
-A computer vision project developed for **Cellula Technologies** that classifies dental images into 7 distinct categories using deep learning. The project includes two model approaches, a full preprocessing pipeline, and a deployed Streamlit web app.
+An end-to-end product that screens **intraoral photos** for 7 oral conditions, with leakage-free
+training, calibrated confidence, Grad-CAM explanations, an "uncertain / not a mouth photo" safety
+layer, and a public demo (Hugging Face Spaces + Docker Hub).
 
----
+> ⚠️ **Not a medical device.** This project is for screening, education and research only. It does
+> not diagnose. Anyone with a mouth sore or patch that does not heal within a few weeks should see
+> a dentist or doctor.
 
-## 📌 Project Overview
+## Classes
 
-The goal is to build a robust dental image classification system to enhance diagnostic precision in AI-driven dental solutions. The system classifies images into 7 oral condition categories:
+Label meanings follow the paper that introduced the Mouth and Oral Diseases (MOD) dataset
+([Rashid et al., 2024](https://doi.org/10.1007/s11042-023-16776-x)).
 
-| Label | Condition |
-|-------|-----------|
-| `CaS` | Calculus |
-| `CoS` | Caries |
-| `Gum` | Gingivitis |
-| `MC`  | Mouth Cancer |
-| `OC`  | Oral Cancer |
-| `OLP` | Oral Lichen Planus |
-| `OT`  | Other |
+| Code | Condition |
+|------|-----------|
+| `CaS` | Canker sores (aphthous ulcers) |
+| `CoS` | Cold sores (herpes labialis) |
+| `Gum` | Gingivostomatitis |
+| `MC`  | Mouth cancer |
+| `OC`  | Oral cancer |
+| `OLP` | Oral lichen planus |
+| `OT`  | Oral thrush (oral candidiasis) |
 
----
+The v1 README listed these as calculus, caries, gingivitis and "other". That was wrong and is
+fixed here.
 
-## 🗂️ Repository Structure
+## Why v2? The v1 test accuracy was inflated
+
+The v1 Keras models reported **96.5%** test accuracy (EfficientNetB4) and **90.0%** (CNN). The
+dataset, however, holds only about 437 distinct photos, **augmented to 5,143 files before being
+split**. Every one of the 1,028 test images shows a photo that is also in Training
+(preliminary check, December 2026). v2 rebuilds everything on a **leakage-free split grouped by
+photo**, and honest numbers will be reported here.
+
+## Roadmap
+
+| Phase | Status |
+|---|---|
+| 0. Foundations and repo cleanup | ✅ done |
+| 1. Data audit and leakage-free splits | ⏳ next |
+| 2. Honest baseline (PyTorch) | ⬜ |
+| 3. Model development (pretrained sweep, CV, distillation) | ⬜ |
+| 4. Evaluation and calibration | ⬜ |
+| 5. Explainability (Grad-CAM) | ⬜ |
+| 6. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
+| 7. Optimization and ONNX export | ⬜ |
+| 8. FastAPI + Gradio app | ⬜ |
+| 9. Docker, tests, CI/CD | ⬜ |
+| 10. Deployment (HF Spaces + Docker Hub) | ⬜ |
+| 11. Monitoring and improvement loop | ⬜ |
+| 12. Documentation and launch | ⬜ |
+
+## Repository layout
 
 ```
-├── Deployment/
-│   ├── model/
-│   │   ├── cnn_model.keras               # Saved CNN model
-│   │   └── efficientnet_b4_model.keras   # Saved EfficientNetB4 model
-│   ├── app.py                            # Streamlit inference app
-│   ├── Dockerfile                        # Docker configuration
-│   ├── requirements.txt                  # Python dependencies
-│   ├── .dockerignore
-│   └── .gitignore
-│
-├── paper/
-│   ├── 3713-13972-1-PB.pdf               # Reference research paper
-│   └── Paper Summary.txt                 # Summary of the paper
-│
-├── Teeth_Dataset/
-│   ├── Training/                         # Training images (per class)
-│   ├── Validation/                       # Validation images (per class)
-│   └── Testing/                          # Test images (per class)
-│
-├── Training/
-│   ├── Using_CNN_From_Scratch.ipynb      # Custom CNN training notebook
-│   └── Using_EfficientNetB4.ipynb        # EfficientNetB4 training notebook
-│
-├── How to Run Docker.txt                 # Docker run instructions
-├── README.md
-├── Teeth Classification.pdf              # Project brief
-└── Teeth Dataset.zip                     # Compressed dataset
+configs/            data.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
+src/oralcls/        the Python package (constants, config, env_check, data/, models/, utils/)
+app/                FastAPI + Gradio app (Phase 8)
+tests/              pytest suite (runs in CI without torch)
+notebooks/          Kaggle launcher notebooks only; all logic lives in src/
+scripts/            one-off scripts (Phase 0 migration, ...)
+splits/             splits.csv, small and committed (Phase 1)
+reports/            generated reports (Phase 1+)
+docker/             Dockerfile (Phase 9)
+legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
 
----
+## Quick start
 
-## 🧪 Approach 1 — Custom CNN From Scratch
-
-A lightweight CNN built entirely from scratch using TensorFlow/Keras, used to establish a performance baseline.
-
-**Architecture:**
-- Input: `256 × 256 × 3`
-- 3 convolutional blocks (32 → 64 → 128 filters) with BatchNorm + MaxPooling
-- Global Average Pooling → Dense softmax output
-- Augmentation: Random flip, rotation (0.2), brightness (0.2), rescaling
-
-**Training:**
-- Optimizer: Adam (`lr=1e-4`)
-- Loss: Categorical Crossentropy
-- Metrics: Accuracy
-
----
-
-## 🚀 Approach 2 — EfficientNetB4 (Pretrained Architecture)
-
-Uses the EfficientNetB4 architecture (without ImageNet weights, trained from scratch on the dental dataset) for improved feature extraction capacity.
-
-**Architecture:**
-- Base: `EfficientNetB4` (no pretrained weights, `include_top=False`)
-- Input: `256 × 256 × 3`
-- Global Average Pooling → Dense softmax (7 classes)
-- Same augmentation pipeline as CNN approach
-
-**Training:**
-- Optimizer: Adam (`lr=1e-4`)
-- Loss: Categorical Crossentropy
-- Metrics: Accuracy
-
----
-
-## 📊 Pipeline
-
-Both notebooks follow the same structured pipeline:
-
-1. **Preprocessing** — Image normalization and augmentation (flip, rotation, brightness)
-2. **Visualization** — Class distribution bar charts, sample image grids (before/after augmentation)
-3. **Model Training** — Fit on train/val splits with history logging
-4. **Evaluation** — Confusion matrix, per-class accuracy, classification report, misclassification visualization
-5. **Export** — Model saved as `cnn_model.keras`
-
----
-
-## 🖥️ Streamlit Web App
-
-A simple inference UI built with Streamlit allowing users to upload a dental image and get a predicted class with confidence score.
-
-**Run locally:**
-
+**Local (CPU, dev tools):**
 ```bash
-pip install streamlit tensorflow pillow
-streamlit run app.py
+python -m venv .venv && .venv\Scripts\activate      # Windows
+pip install -e ".[dev]"
+pre-commit install
+pytest && ruff check .
 ```
 
-The app loads the saved model from `model/cnn_model.keras`, preprocesses the uploaded image using EfficientNet's preprocessing pipeline, and returns the predicted class and confidence.
-
----
-
-## 🐳 Docker Deployment
-
-The app is containerized using a `python:3.10-slim` base image and the Docker image is available on Docker Hub.
-
-**Pull and run:**
-
+**Kaggle (2× T4):** open `notebooks/kaggle_launcher.ipynb`, attach the `teeth-dataset` dataset,
+turn on *GPU T4 x2* and *Internet*, then Run All. It clones this repo, installs `.[train]` and runs:
 ```bash
-docker pull <your-dockerhub-username>/teeth-classification-app
-docker run -p 8501:8501 <your-dockerhub-username>/teeth-classification-app
+python -m oralcls.env_check --data-root /kaggle/input/datasets/mahmoudosamahassan/teeth-dataset/Teeth_Dataset
 ```
 
-Then open [http://localhost:8501](http://localhost:8501) in your browser.
-
-**Build locally (from the `Deployment/` folder):**
-
+**Config overrides** (any experiment):
 ```bash
-cd Deployment
-docker build -t teeth-classification-app .
-docker run -p 8501:8501 teeth-classification-app
+accelerate launch --config_file configs/accelerate/kaggle_2xt4.yaml -m oralcls.train \
+    --config configs/train/baseline.yaml train.epochs=5 model.pretrained=true
 ```
+(`oralcls.train` arrives in Phase 2.)
 
-> **Note:** The `.dockerignore` excludes `.ipynb` notebooks, `__pycache__`, and virtual environments to keep the image lean. The model `.keras` files must be present inside `Deployment/model/` before building.
+## Data
 
----
+The data is **not stored in git**. It lives as a Kaggle dataset (`teeth-dataset`) and locally in
+`local_assets/` (git-ignored). Source: the MOD dataset (Rashid et al., 2024).
 
-## 🛠️ Requirements
+## Repo history cleanup (optional, do once)
 
-```
-numpy==1.26.4
-Pillow==10.4.0
-streamlit==1.50.0
-tensorflow==2.19.0
-```
-
-Install all dependencies (from the `Deployment/` folder):
-
+v1 committed the dataset and model files, so the git history is large. To shrink it:
 ```bash
-pip install -r requirements.txt
+pip install git-filter-repo
+git clone --mirror https://github.com/MahmoudOsama20/Teeth_Classification_Using_EfficientNetB4.git backup.git   # backup first
+git clone https://github.com/MahmoudOsama20/Teeth_Classification_Using_EfficientNetB4.git clean && cd clean
+git filter-repo --invert-paths --path Teeth_Dataset --path "Teeth DataSet.zip" --path upload.mp4 \
+    --path-glob "*.keras" --path-glob "*.pdf"
+git remote add origin https://github.com/MahmoudOsama20/Teeth_Classification_Using_EfficientNetB4.git
+git push --force --all && git push --force --tags
 ```
+⚠️ This rewrites history. Any other clone must be re-cloned afterwards.
 
-> `scikit-learn` and `matplotlib` are used in the training notebooks only and are not required for running the app.
+## Legacy (v1)
 
----
-
-## 📁 Dataset
-
-The dataset consists of dental images organized into 7 class folders, split into `train/`, `val/`, and `test/` directories. Update the `TRAIN_DIR`, `VAL_DIR`, and `TEST_DIR` paths in the notebooks to match your local setup.
-
----
-
-## 🏢 About
-
-Developed as part of **Week 1 Project** for [Cellula Technologies](https://www.linkedin.com/company/cellula-technologies) — an AI-driven dental solutions company focused on enhancing diagnostic precision and improving patient outcomes.
+The original Keras/Streamlit project is in `legacy/` (`legacy/README_v1.md`). Its Docker image
+`mahmoudosama20/teeth-classifier:latest` uses the old labels and the leaked split.

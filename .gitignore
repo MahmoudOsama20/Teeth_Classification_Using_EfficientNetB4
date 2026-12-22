@@ -1,0 +1,39 @@
+# --- data & large artefacts: never in git (data lives on Kaggle, models on the HF Hub) ---
+/Teeth_Dataset/
+/data/
+*.zip
+*.mp4
+*.keras
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+/outputs/
+wandb/
+mlruns/
+reports/*.csv
+!splits/*.csv
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- os / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local copies of data/models/PDFs (Phase 0)
+local_assets/

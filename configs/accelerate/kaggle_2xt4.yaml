@@ -1,0 +1,12 @@
+# accelerate launch --config_file configs/accelerate/kaggle_2xt4.yaml -m oralcls.train ...
+compute_environment: LOCAL_MACHINE
+distributed_type: MULTI_GPU
+num_machines: 1
+num_processes: 2
+gpu_ids: all
+mixed_precision: fp16   # T4 has no bf16 support
+machine_rank: 0
+main_training_function: main
+rdzv_backend: static
+same_network: true
+use_cpu: false
