@@ -1,6 +1,7 @@
 # reports/
 
 - `data_audit.md` (Phase 1): what the data contains, how photos were grouped, and the shortcuts found.
+- `baseline.md` (Phase 2): the first honest scores, and how much of the old score was the leak.
 - `predictions/`: what every baseline model said about every photo, as class probabilities. The
   tables come from these files: `python -m oralcls.report`.
 - `figures/`: charts without dataset photos. Figures that show photos stay local, in `local_assets/`.

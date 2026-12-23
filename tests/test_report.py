@@ -1,5 +1,6 @@
 """Checks the committed predictions against the folds, so a wrong or old file can't be reported."""
 
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -57,3 +58,14 @@ def test_tables_have_a_row_for_every_run_and_class(runs):
     assert [line.split(" | ")[0] for line in matrix[2:]] == [
         f"| {name}" for name in ("CaS", "CoS", "Gum", "MC", "OC", "OLP", "OT")
     ]
+
+
+def test_the_written_report_matches_the_predictions(runs):
+    """Compares the scores without their ranges, which can shift with the NumPy version."""
+
+    def without_ranges(text: str) -> str:
+        return re.sub(r" \(\d+ to \d+\)", "", text)
+
+    written = without_ranges((ROOT / "reports/baseline.md").read_text(encoding="utf-8"))
+    for line in score_table(runs, n_draws=20) + confusion_table(runs["dinov2"]):
+        assert without_ranges(line) in written

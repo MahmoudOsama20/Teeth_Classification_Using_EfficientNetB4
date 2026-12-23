@@ -1,4 +1,5 @@
-# Phase 2, the first honest baseline. Every setting was fixed before any score was seen.
+# Phase 2, the first honest baseline. The settings of each model were fixed before
+# it was scored on the new folds.
 #   python -m oralcls.train --config configs/train/baseline.yaml     (small CNN, needs a GPU)
 #   python -m oralcls.probe --config configs/train/baseline.yaml     (DINOv2, runs on a CPU)
 _base_: ../data.yaml

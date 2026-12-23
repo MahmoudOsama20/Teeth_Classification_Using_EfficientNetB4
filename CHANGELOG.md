@@ -2,7 +2,9 @@
 
 ## [Unreleased] - v2
 
-### Phase 2: Honest baseline (in progress)
+### Phase 2: Honest baseline (2026-12-23)
+- `reports/baseline.md`: the same CNN scores 99% on the old split and 48% on new people. DINOv2
+  features with a simple classifier reach 62%.
 - `oralcls.train`: a small CNN from scratch with the layout of the v1 CNN, trained on the leaky v1
   split, on the new folds with the v1 recipe, and on the new folds with real photos only.
   Each GPU trains its own model, and a short trial runs first.
