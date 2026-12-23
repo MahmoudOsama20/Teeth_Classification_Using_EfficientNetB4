@@ -1,25 +1,49 @@
-# Placeholder experiment config; filled in during Phase 2.
+# Phase 2, the first honest baseline. Every setting was fixed before any score was seen.
+#   python -m oralcls.train --config configs/train/baseline.yaml     (small CNN, needs a GPU)
+#   python -m oralcls.probe --config configs/train/baseline.yaml     (DINOv2, runs on a CPU)
 _base_: ../data.yaml
 
-experiment: baseline_effnet_b4_scratch
+experiment: baseline
 
-model:
-  name: efficientnet_b4      # any timm model name
-  pretrained: false          # Phase 2 reproduces the old setup; Phase 3 turns this on
-  img_size: 256
-  drop_rate: 0.2
+model:                       # oralcls/models/small_cnn.py: the layout of the v1 CNN, from scratch
+  widths: [32, 64, 128, 256]
+  dropout: [0.5, 0.3]
 
 train:
-  fold: 0
-  epochs: 70
-  batch_size: 32             # per GPU; 2x T4 -> effective 64
-  lr: 1.0e-4
-  weight_decay: 1.0e-4
-  label_smoothing: 0.0
-  num_workers: 4
-  early_stopping_patience: 15
-  monitor: val_macro_f1
+  image_size: 256
+  images: 200000             # images that a model trains on; there is no early stopping
+  batch_size: 64
+  lr: 1.0e-3                 # highest value, after the warmup; then it falls to zero
+  weight_decay: 1.0e-2
+  warmup: 0.05               # share of the training
+  workers: 2                 # loading processes per GPU; Kaggle has 4 CPU cores for 2 GPUs
+  trial_images: 12800        # for the short check before the full training
 
-logging:
-  wandb: false
-  project: oral-disease-classifier
+# What each run learns from and is scored on. The options are explained in oralcls/jobs.py.
+runs:
+  old_split:                 # the v1 way: the same photos are in Training and Testing
+    files: old_folders
+    augment: v1
+    images: 617400           # as many as v1: 200 rounds of 3,087 files
+    repeats: 3
+  leak_removed:              # the same recipe, but nobody is in both training and scoring
+    files: with_copies
+    augment: v1
+    images: 617400
+    repeats: 1
+  new_recipe:                # real photos only, with live augmentation
+    files: originals
+    augment: live
+    balanced: true
+    repeats: 5
+  shuffled_labels:           # alarm: random labels must score like guessing
+    files: originals
+    augment: live
+    balanced: true
+    shuffle_labels: true
+    repeats: 1
+
+probe:
+  model: vit_small_patch14_dinov2.lvd142m
+  image_size: 252            # the multiple of 14 that is closest to the 256 px of the photos
+  C: [0.0001, 0.001, 0.01, 0.1, 1.0]   # regularisation, chosen on the inner folds only

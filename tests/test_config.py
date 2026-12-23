@@ -10,17 +10,17 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_baseline_inherits_data_config():
     cfg = load_config(ROOT / "configs/train/baseline.yaml")
     assert cfg["data"]["n_folds"] == 5
-    assert cfg["model"]["name"] == "efficientnet_b4"
+    assert cfg["model"]["widths"] == [32, 64, 128, 256]
     assert "_base_" not in cfg
 
 
 def test_dotted_overrides_are_typed():
     cfg = load_config(
         ROOT / "configs/train/baseline.yaml",
-        overrides=["train.epochs=3", "model.pretrained=true", "data.root=/tmp/x"],
+        overrides=["train.images=3", "runs.new_recipe.balanced=false", "data.root=/tmp/x"],
     )
-    assert cfg["train"]["epochs"] == 3
-    assert cfg["model"]["pretrained"] is True
+    assert cfg["train"]["images"] == 3
+    assert cfg["runs"]["new_recipe"]["balanced"] is False
     assert cfg["data"]["root"] == "/tmp/x"
 
 

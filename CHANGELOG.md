@@ -2,6 +2,16 @@
 
 ## [Unreleased] - v2
 
+### Phase 2: Honest baseline (in progress)
+- `oralcls.train`: a small CNN from scratch with the layout of the v1 CNN, trained on the leaky v1
+  split, on the new folds with the v1 recipe, and on the new folds with real photos only.
+  Each GPU trains its own model, and a short trial runs first.
+- `oralcls.probe`: DINOv2 features with a simple classifier, on a CPU.
+- `oralcls.metrics` and `oralcls.report`: scores with a 95% range from resampling people, and checks
+  that saved predictions belong to the current folds.
+- Training refuses to start if a person is on both sides, or if a photo is not the expected file.
+- Removed the unused `wandb` and `tqdm` dependencies.
+
 ### Phase 1: Data audit and leakage-free splits (2026-12-22)
 - `oralcls.data`: file index, photo matching (SIFT and DINOv2), grouped folds, shortcut checks, figures
   and the training and evaluation transforms.

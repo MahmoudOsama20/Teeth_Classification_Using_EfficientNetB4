@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 from PIL import Image
 
-from oralcls.data.index import build_index, parse_name, source_key
+from oralcls.data.index import build_index, check_files, parse_name, source_key
 
 
 @pytest.mark.parametrize(
@@ -55,6 +55,19 @@ def test_build_index_lists_every_file(tmp_path):
     assert set(zip(index["width"], index["height"], strict=True)) == {(8, 6)}
     same_pixels = index["pixel_hash"].duplicated(keep=False)
     assert same_pixels.tolist() == [True, True, False]
+
+
+def test_check_files_stops_for_a_missing_or_different_photo(tmp_path):
+    _save(tmp_path, "Training/CaS/a_1.jpg", (255, 0, 0))
+    _save(tmp_path, "Testing/CoS/b_2.jpg", (0, 255, 0))
+    index = build_index(tmp_path)
+    check_files(tmp_path, index)
+    _save(tmp_path, "Testing/CoS/b_2.jpg", (0, 0, 255))
+    with pytest.raises(ValueError, match="1 files .*b_2.jpg"):
+        check_files(tmp_path, index)
+    (tmp_path / "Training/CaS/a_1.jpg").unlink()
+    with pytest.raises(ValueError, match="2 files"):
+        check_files(tmp_path, index)
 
 
 def test_build_index_rejects_a_file_in_the_wrong_class_folder(tmp_path):

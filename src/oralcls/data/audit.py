@@ -26,21 +26,22 @@ import pandas as pd
 from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES
 from oralcls.data.dedup import read_rgb
+from oralcls.jobs import shuffle_labels
 
 
 def fold_columns(splits: pd.DataFrame) -> list[str]:
     return [c for c in splits.columns if c.startswith("fold_r")]
 
 
-def linear_model():
+def linear_model(C: float = 0.01):
     from sklearn.linear_model import LogisticRegression
     from sklearn.pipeline import make_pipeline
     from sklearn.preprocessing import StandardScaler
 
-    # Strong regularisation: hundreds of features, a few hundred photos.
+    # Strong regularisation by default: hundreds of features, a few hundred photos.
     return make_pipeline(
         StandardScaler(),
-        LogisticRegression(C=0.01, max_iter=2000, class_weight="balanced"),
+        LogisticRegression(C=C, max_iter=2000, class_weight="balanced"),
     )
 
 
@@ -116,11 +117,6 @@ def thumbnail_check(splits: pd.DataFrame, root: Path, seed: int) -> dict[str, fl
     photos = splits[splits["use_for_scoring"]].reset_index(drop=True)
     labels, folds = photos["label"].to_numpy(), photos[fold_columns(splits)].to_numpy()
     features = thumbnails(root, photos["path"])
-    # Shuffle whole groups, so matching photos keep the same (random) label.
-    groups = photos.drop_duplicates("group_id").set_index("group_id")["label"]
-    shuffled = pd.Series(
-        np.random.RandomState(seed).permutation(groups.to_numpy()), index=groups.index
-    )
     cancer = np.isin(labels, ["MC", "OC"])
 
     files = splits[["path"]].copy()
@@ -136,7 +132,7 @@ def thumbnail_check(splits: pd.DataFrame, root: Path, seed: int) -> dict[str, fl
         return float(np.mean(cross_validate(x, y, f, make_model)))
 
     brightness = features.reshape(len(features), -1, 3).mean(axis=2)
-    random_labels = photos["group_id"].map(shuffled).to_numpy()
+    random_labels = shuffle_labels(photos, seed).to_numpy()
     return {
         "new folds, linear model": new_folds(features, labels, folds),
         "new folds, linear model on brightness only": new_folds(brightness, labels, folds),

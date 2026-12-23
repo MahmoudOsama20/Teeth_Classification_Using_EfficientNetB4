@@ -1,1 +1,1 @@
-"""Model factory (Phase 2+)."""
+"""Models. They need torch (the `train` extra)."""

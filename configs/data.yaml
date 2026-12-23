@@ -15,7 +15,6 @@ data:
   local_figures_dir: local_assets/figures # figures that show dataset photos, never in git
   n_folds: 5
   n_repeats: 5
-  originals_only: true                    # train on real photos; augmentation happens on the fly
 
 seed: 42
 output_dir: outputs

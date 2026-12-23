@@ -1,7 +1,9 @@
 # reports/
 
 - `data_audit.md` (Phase 1): what the data contains, how photos were grouped, and the shortcuts found.
+- `predictions/`: what every baseline model said about every photo, as class probabilities. The
+  tables come from these files: `python -m oralcls.report`.
 - `figures/`: charts without dataset photos. Figures that show photos stay local, in `local_assets/`.
 - Later: evaluation (Phase 4) and explainability (Phase 5).
 
-CSV files here are git-ignored.
+Other CSV files here are git-ignored.

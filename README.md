@@ -42,7 +42,7 @@ will be reported here. Details: [data card](DATA_CARD.md) and [data audit](repor
 |---|---|
 | 0. Foundations and repo cleanup | ✅ done |
 | 1. Data audit and leakage-free splits | ✅ done |
-| 2. Honest baseline (PyTorch) | ⏳ next |
+| 2. Honest baseline (PyTorch) | ⏳ in progress |
 | 3. Model development (pretrained sweep, CV, distillation) | ⬜ |
 | 4. Evaluation and calibration | ⬜ |
 | 5. Explainability (Grad-CAM) | ⬜ |
@@ -58,13 +58,13 @@ will be reported here. Details: [data card](DATA_CARD.md) and [data audit](repor
 
 ```
 configs/            data.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
-src/oralcls/        the Python package (constants, config, env_check, data/, models/, utils/)
+src/oralcls/        the Python package (data/, models/, jobs, train, probe, metrics, report, ...)
 app/                FastAPI + Gradio app (Phase 8)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit and figures (later: evaluation, explainability)
+reports/            data audit, baseline predictions and figures
 docker/             Dockerfile (Phase 9)
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -79,18 +79,18 @@ pre-commit install
 pytest && ruff check .
 ```
 
-**Kaggle (2× T4):** open `notebooks/kaggle_launcher.ipynb`, attach the `teeth-dataset` dataset,
-turn on *GPU T4 x2* and *Internet*, then Run All. It clones this repo, installs `.[train]` and runs:
+**Baseline, step by step:**
 ```bash
-python -m oralcls.env_check --data-root /kaggle/input/datasets/mahmoudosamahassan/teeth-dataset/Teeth_Dataset
+pip install -e ".[train]"
+python -m oralcls.probe --data-root local_assets/Teeth_Dataset   # DINOv2 features, 2 minutes on a CPU
+python -m oralcls.train --data-root local_assets/Teeth_Dataset   # small CNNs, about 2 hours on 2× T4
+python -m oralcls.report                                         # tables from reports/predictions/
 ```
+Any setting of `configs/train/baseline.yaml` can be changed on the command line, for example
+`train.images=1000`. Add `--trial` to `oralcls.train` for a quick check and a time estimate.
 
-**Config overrides** (any experiment):
-```bash
-accelerate launch --config_file configs/accelerate/kaggle_2xt4.yaml -m oralcls.train \
-    --config configs/train/baseline.yaml train.epochs=5 model.pretrained=true
-```
-(`oralcls.train` arrives in Phase 2.)
+**Kaggle (2× T4):** import `notebooks/kaggle_launcher.ipynb` and follow the steps at its top. It
+clones this repo, runs a short trial and then the full training.
 
 ## Data
 

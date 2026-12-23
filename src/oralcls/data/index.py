@@ -66,6 +66,25 @@ def source_key(source_id: str) -> tuple[str, int]:
     return prefix, int(number)
 
 
+def file_hash(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+
+
+def check_files(root: str | Path, files: pd.DataFrame, workers: int = 8) -> None:
+    """Stop if a file is missing or is not the one that the folds were made for."""
+
+    def matches(path: str, expected: str) -> bool:
+        return (Path(root) / path).is_file() and file_hash(Path(root) / path) == expected
+
+    with ThreadPoolExecutor(workers) as pool:
+        same = list(pool.map(matches, files["path"], files["file_hash"]))
+    if wrong := [path for path, ok in zip(files["path"], same, strict=True) if not ok]:
+        raise ValueError(
+            f"{len(wrong)} files under {root} are missing or are not the ones in the split file, "
+            f"e.g. {wrong[:3]}"
+        )
+
+
 def _describe(path: Path, root: Path) -> dict:
     parsed = parse_name(path.name)
     split, folder = path.relative_to(root).parts[:2]
@@ -83,7 +102,7 @@ def _describe(path: Path, root: Path) -> dict:
         "source_id": parsed.source_id,
         "name_suffix": parsed.suffix,
         "is_original": parsed.is_original,
-        "file_hash": hashlib.sha256(path.read_bytes()).hexdigest()[:16],
+        "file_hash": file_hash(path),
         # Decoders differ slightly between machines, so compare pixel hashes only within one run.
         "pixel_hash": hashlib.sha256(pixels).hexdigest()[:16],
         "mode": mode,
