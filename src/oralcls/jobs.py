@@ -10,8 +10,10 @@ The `runs` section of a config describes the runs. The options of a run:
 - `network`: a pretrained timm network to train further. Without it, the small CNN is trained.
 - `balanced`: draw every class equally often, and every photo of a class equally often.
 - `shuffle_labels`: give people random labels. Such a run must score like guessing.
+- `changes`: also score the held-out photos as bad phone photos, see `oralcls.data.changes`.
 
-A run can also set any option of the `train` section for itself, such as `images` or `lr`.
+A run can also set any option of the `train` section for itself, such as `images` or `lr`. If the
+config names a `picked` run, only that one is trained by default.
 """
 
 from __future__ import annotations
@@ -33,11 +35,13 @@ class Job:
 
 
 def list_jobs(config: dict, runs: Sequence[str] | None = None) -> list[Job]:
-    """Every model of the chosen runs, or of all runs.
+    """Every model of the chosen runs, or else of the picked run, or else of all runs.
 
     They are ordered by repeat. So if a training is cut off, the repeats that it finished are
     complete for every run, and the runs can still be compared.
     """
+    if not runs and "picked" in config:
+        runs = [config["picked"]]
     if unknown := set(runs or []) - set(config["runs"]):
         raise ValueError(f"Runs that are not in the config: {sorted(unknown)}")
     jobs = []
@@ -83,6 +87,11 @@ def job_files(job: Job, config: dict, splits: pd.DataFrame) -> tuple[pd.DataFram
         train = train[train["is_original"]]
     check_separate(train, scored)
     return train, scored
+
+
+def all_photos(splits: pd.DataFrame) -> pd.DataFrame:
+    """Every real photo with a usable label. The app's model learns from all of them."""
+    return splits[(splits["drop_reason"] == "") & splits["is_original"]]
 
 
 def sampling_weights(files: pd.DataFrame) -> np.ndarray:

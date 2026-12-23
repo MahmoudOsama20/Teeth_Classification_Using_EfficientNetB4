@@ -74,13 +74,18 @@ def check_run(name: str, run: pd.DataFrame, splits: pd.DataFrame) -> None:
             raise ValueError(f"{name}, repeat {repeat}: the labels are not those of the split file")
 
 
-def load_predictions(folder: str | Path, splits: pd.DataFrame) -> dict[str, pd.DataFrame]:
-    """The checked predictions of every run, with the person that each photo shows."""
+def load_predictions(
+    folder: str | Path, splits: pd.DataFrame, titles: dict[str, str] | None = None
+) -> dict[str, pd.DataFrame]:
+    """The checked predictions of every run, with the person that each photo shows.
+
+    Only runs with a title are accepted, by default those of the baseline and the model report.
+    """
     files = sorted(Path(folder).glob("*.csv"))
     if not files:
         raise ValueError(f"No predictions in {folder}")
     table = pd.concat([pd.read_csv(f, keep_default_na=False) for f in files], ignore_index=True)
-    known = BASELINE | MODELS
+    known = titles or BASELINE | MODELS
     if unknown := set(table["run"]) - set(known):
         raise ValueError(f"Runs without a title: {sorted(unknown)}")
     table = table.merge(splits[["path", "group_id", "is_original"]], on="path", how="left")

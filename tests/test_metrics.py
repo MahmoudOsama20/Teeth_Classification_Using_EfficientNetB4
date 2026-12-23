@@ -5,12 +5,14 @@ import pytest
 from oralcls.constants import CLASS_NAMES, CODE_TO_INDEX, NUM_CLASSES
 from oralcls.metrics import (
     PROBABILITY_COLUMNS,
+    auc,
     balanced_accuracy,
     confusion,
     draw_people,
     macro_f1,
     recall_at_false_alarms,
     score_draws,
+    share,
     with_range,
 )
 
@@ -110,3 +112,26 @@ def test_people_are_drawn_whole_and_make_the_range_wider():
     assert single["low"] < single["value"] < single["high"]
     assert grouped["value"] == pytest.approx(single["value"])
     assert grouped["high"] - grouped["low"] == pytest.approx(single["high"] - single["low"])
+
+
+def test_auc_is_the_share_of_pairs_in_the_right_order():
+    positive = np.array([True, True, False, False])
+    # Of the four pairs, two are in the right order, one is a tie and one is wrong.
+    score = np.array([0.9, 0.5, 0.5, 0.7])
+    assert auc(score, positive, np.ones((1, 4)))[0] == pytest.approx((2 + 0.5) / 4)
+    assert auc(-score, positive, np.ones((1, 4)))[0] == pytest.approx(1 - 2.5 / 4)
+
+
+def test_auc_agrees_with_scikit_learn_for_every_draw():
+    sklearn = pytest.importorskip("sklearn.metrics")
+    rng = np.random.default_rng(3)
+    positive = rng.random(200) < 0.3
+    score = (rng.normal(size=200) + positive).round(1)  # rounded, so that there are ties
+    weights = rng.integers(0, 4, (5, 200)).astype(float)
+    expected = [sklearn.roc_auc_score(positive, score, sample_weight=w) for w in weights]
+    np.testing.assert_allclose(auc(score, positive, weights), expected)
+
+
+def test_share_counts_a_photo_as_often_as_it_was_drawn():
+    hit = np.array([True, False, True])
+    assert share(hit, np.array([[1, 1, 1], [3, 1, 0], [0, 2, 0]])).tolist() == [2 / 3, 3 / 4, 0]

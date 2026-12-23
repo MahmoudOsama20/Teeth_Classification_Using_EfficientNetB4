@@ -2,7 +2,9 @@
 
 The dataset photos were squashed to a square, so the app and the evaluation do the same: a plain
 resize to a square, without keeping the proportions. Training adds random stretching for that
-reason. All return a normalized float32 array, still in height x width x channels order. With
+reason. `squash` makes a photo of any size and shape like those of the dataset.
+
+The transforms return a normalized float32 array, still in height x width x channels order. With
 `normalize=False` they return RGB uint8, and `oralcls.data.dataset.to_input` normalizes on the GPU.
 """
 
@@ -11,9 +13,17 @@ from __future__ import annotations
 from collections.abc import Sequence
 
 import cv2
+import numpy as np
 
 IMAGENET_MEAN = (0.485, 0.456, 0.406)
 IMAGENET_STD = (0.229, 0.224, 0.225)
+DATASET_SIZE = 256  # width and height of every photo in the dataset
+
+
+def squash(image: np.ndarray, size: int = DATASET_SIZE) -> np.ndarray:
+    """What was done to every photo of the dataset. Photos from elsewhere need it first."""
+    way = cv2.INTER_AREA if min(image.shape[:2]) > size else cv2.INTER_LINEAR
+    return cv2.resize(image, (size, size), interpolation=way)
 
 
 def _compose(steps: list, normalize: bool, mean: Sequence[float], std: Sequence[float]):
@@ -28,7 +38,7 @@ def eval_transform(
     std: Sequence[float] = IMAGENET_STD,
     normalize: bool = True,
 ):
-    """Resize to a square and normalize. The app must use exactly this."""
+    """Resize to a square and normalize. The app must use exactly this, after `squash`."""
     import albumentations as A
 
     return _compose([A.Resize(size, size, interpolation=cv2.INTER_AREA)], normalize, mean, std)

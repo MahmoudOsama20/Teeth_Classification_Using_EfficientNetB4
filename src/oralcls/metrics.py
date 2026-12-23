@@ -65,6 +65,22 @@ def recall_at_false_alarms(
     return (weights[:, positive] * caught).sum(axis=1) / weights[:, positive].sum(axis=1)
 
 
+def auc(score: np.ndarray, positive: np.ndarray, weights: np.ndarray) -> np.ndarray:
+    """Chance that a positive gets a higher score than a negative. A tie counts as half."""
+    _, place = np.unique(score, return_inverse=True)
+    at = np.zeros((len(score), place.max() + 1))
+    at[np.arange(len(score)), place] = 1
+    positives, negatives = (weights * positive) @ at, (weights * ~positive) @ at
+    below = np.cumsum(negatives, axis=1) - negatives / 2
+    pairs = positives.sum(axis=1) * negatives.sum(axis=1)
+    return (positives * below).sum(axis=1) / pairs
+
+
+def share(hit: np.ndarray, weights: np.ndarray) -> np.ndarray:
+    """Share of the photos where `hit` is true."""
+    return weights @ hit / weights.sum(axis=1)
+
+
 # --- a whole run ------------------------------------------------------------------------------
 
 

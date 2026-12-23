@@ -8,7 +8,14 @@ import pytest
 
 from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES
-from oralcls.jobs import Job, job_files, list_jobs, sampling_weights, shuffle_labels
+from oralcls.jobs import (
+    Job,
+    all_photos,
+    job_files,
+    list_jobs,
+    sampling_weights,
+    shuffle_labels,
+)
 
 ROOT = Path(__file__).parents[1]
 
@@ -27,7 +34,7 @@ def new_fold_runs(config: dict) -> list[str]:
     return [name for name, run in config["runs"].items() if run["files"] != "old_folders"]
 
 
-@pytest.mark.parametrize("name", ["baseline", "models"])
+@pytest.mark.parametrize("name", ["baseline", "models", "evaluation"])
 def test_every_photo_is_scored_once_per_repeat_by_a_model_that_never_saw_the_person(name, splits):
     config = load_config(ROOT / f"configs/train/{name}.yaml")
     photos = sorted(splits[splits["use_for_scoring"]]["path"])
@@ -100,3 +107,26 @@ def test_unknown_runs_and_options_are_refused(config, splits):
     typo = {**config, "runs": {"new_recipe": {"files": "original", "repeats": 1}}}
     with pytest.raises(ValueError, match="Unknown value for files"):
         job_files(Job("new_recipe", 0, 0), typo, splits)
+
+
+def test_the_evaluation_trains_the_picked_recipe_without_changing_it():
+    models = load_config(ROOT / "configs/train/models.yaml")
+    evaluation = load_config(ROOT / "configs/train/evaluation.yaml")
+    picked = load_config(ROOT / "configs/app.yaml")["app"]["picked"]
+    assert evaluation["picked"] == picked == "dinov2_small_tuned"
+    assert evaluation["runs"][picked] == {**models["runs"][picked], "changes": True}
+    same = ("seed", "data", "train")
+    assert {k: evaluation[k] for k in same} == {k: models[k] for k in same}
+    jobs = list_jobs(evaluation)
+    assert len(jobs) == 25
+    assert {job.run for job in jobs} == {picked}
+    assert len(list_jobs(models)) > 25  # without a picked run, all runs are trained
+
+
+def test_the_app_model_learns_from_every_real_photo(splits):
+    files = all_photos(splits)
+    assert len(files) == 520
+    assert files["is_original"].all()
+    assert (files["drop_reason"] == "").all()
+    scored = splits[splits["use_for_scoring"]]
+    assert set(scored["photo_id"]) == set(files["photo_id"])

@@ -1,0 +1,23 @@
+# Photos from other sources, only to test the app's model. They are never used for training.
+#   python -m oralcls.outside oraltrid --zip OralTriD.zip --model outputs/evaluation/app
+_base_: app.yaml
+
+outside:
+  oraltrid:
+    title: OralTriD
+    page: https://zenodo.org/records/15702341     # CC BY 4.0
+    download: https://zenodo.org/api/records/15702341/files/OralTriD.zip/content
+    checksum: md5:9a8f9953a6056a071db8f9caa0ae2536
+    photos:                                       # where every kind of photo is in the zip file
+      Lichen planus: OralTriD/OLP/Images/*
+      Benign ulcers: OralTriD/OBU/Images/*
+      Leukoplakia: OralTriD/OLK/Images/*
+    right_answers:                                # leukoplakia is not one of our classes
+      Lichen planus: OLP
+      Benign ulcers: CaS                          # the closest class, but not every one is a CaS
+
+match:                         # which outside photos show the same as another photo
+  network: vit_small_patch14_dinov2.lvd142m
+  image_size: 224
+  look_at: 40                  # compare only the most similar photos in detail
+  min_points: 10               # agreeing local features; see `sift` in splits/pair_review.csv

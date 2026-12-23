@@ -44,6 +44,19 @@ these numbers are in [`reports/data_audit.md`](reports/data_audit.md).
 - No dentist has checked the labels. 19 photos look out of place to a non-specialist and are listed in
   the audit report. Their labels were not changed.
 
+## Photos from other sources, only for testing
+
+The model for the app is tested on two collections that other teams published. Nothing is trained on
+them, and none of their photos is in this repository.
+
+| Collection | Photos | Published by | Licence |
+|---|---|---|---|
+| [BMIOCD](https://data.mendeley.com/datasets/x4rkbb9zbk) | 330 of confirmed oral cancer and 470 without cancer (ulcers, benign tumours, cysts, healthy mouths), from four institutions in Bangladesh | Laila, Rahman and Islam, 2026, [doi:10.17632/x4rkbb9zbk.1](https://doi.org/10.17632/x4rkbb9zbk.1) | CC BY 4.0 |
+| [OralTriD](https://zenodo.org/records/15702341) | 293 of oral lichen planus, 227 of benign ulcers and 288 of leukoplakia, which is not one of our classes | Cheng et al., 2025, [doi:10.5281/zenodo.15702341](https://doi.org/10.5281/zenodo.15702341) | CC BY 4.0 |
+
+Some of our own photos come from websites, so a photo could be in both. Such photos are found by
+matching (`oralcls.outside`) and don't count in the test.
+
 ## Known limits
 
 - **Few photos.** One fold has about 9 oral cancer photos, so one photo more or less changes that

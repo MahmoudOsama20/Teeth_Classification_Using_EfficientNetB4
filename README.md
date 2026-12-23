@@ -56,7 +56,7 @@ about a third of the cancer photos at one false alarm in ten. Details: [models](
 | 1. Data audit and leakage-free splits | ✅ done |
 | 2. Honest baseline (PyTorch) | ✅ done |
 | 3. Model development (pretrained networks, one picked for the app) | ✅ done |
-| 4. Evaluation and calibration | ⬜ |
+| 4. Evaluation and calibration | 🔄 in progress |
 | 5. Explainability (Grad-CAM) | ⬜ |
 | 6. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
 | 7. Optimization and ONNX export | ⬜ |
@@ -69,8 +69,8 @@ about a third of the cancer photos at one false alarm in ten. Details: [models](
 ## Repository layout
 
 ```
-configs/            data.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
-src/oralcls/        the Python package (data/, models/, jobs, train, probe, metrics, compare, ...)
+configs/            data.yaml, app.yaml, outside.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
+src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, ...)
 app/                FastAPI + Gradio app (Phase 8)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
@@ -108,18 +108,33 @@ python -m oralcls.train --config configs/train/models.yaml --data-root local_ass
 # compares them and picks one
 python -m oralcls.compare
 ```
+
+**Test of the picked model (Phase 4):**
+```bash
+# how far its confidence can be trusted, and the limit of the cancer alarm
+python -m oralcls.confidence
+# the model for the app, trained on all photos, 2 minutes on a T4
+python -m oralcls.app_model --data-root local_assets/Teeth_Dataset
+# 25 models that are also asked about blurry, dark, tilted ... photos, 20 minutes on 2× T4
+python -m oralcls.train --config configs/train/evaluation.yaml --data-root local_assets/Teeth_Dataset
+# photos from another source, see configs/outside.yaml for the download
+python -m oralcls.outside oraltrid --zip OralTriD.zip --model outputs/evaluation/app --data-root local_assets/Teeth_Dataset
+# all tables
+python -m oralcls.evaluation
+```
 Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
 `--trial` to `oralcls.train` for a quick check and a time estimate.
 
-**Kaggle (2× T4):** import `notebooks/kaggle_launcher.ipynb` and follow the steps at its top. It
-clones this repo, runs a short trial and then the full training.
+**Kaggle (2× T4):** import `notebooks/kaggle_launcher.ipynb` (training) or
+`notebooks/kaggle_evaluation.ipynb` (test of the picked model) and follow the steps at the top. Both
+clone this repo and run a short trial first.
 
 ## Data
 
 The data is **not stored in git**. It lives as a Kaggle dataset (`teeth-dataset`) and locally in
 `local_assets/` (git-ignored). Source: the MOD dataset (Rashid et al., 2024). Read the
 [data card](DATA_CARD.md) before using it: the photo rights are unclear, so no dataset photo is shown
-in this repo.
+in this repo. The data card also credits the two outside collections that the model is tested on.
 
 ## Repo history cleanup (optional, do once)
 

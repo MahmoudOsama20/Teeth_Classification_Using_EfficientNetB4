@@ -9,11 +9,13 @@ if the full training would take longer than `--max-hours`.
 The full training writes to `outputs/<experiment>/`: `predictions.csv` with one row per scored photo
 and model, `loss.csv` and `info.json`. The number of images a model trains on is fixed in the
 config, and it is scored once, at the end, so nothing is chosen by looking at the scored photos.
+Runs with the option `changes` also write `changed/<kind>.csv`, with the same photos made worse.
 """
 
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import math
 import multiprocessing
@@ -33,6 +35,7 @@ import torch
 from torch.utils.data import DataLoader
 
 from oralcls.config import load_config
+from oralcls.data.changes import CHANGES
 from oralcls.data.dataset import PhotoDataset, scoring_loader, to_input, training_loader
 from oralcls.data.index import check_files
 from oralcls.data.transforms import eval_transform, train_transform, v1_transform
@@ -54,6 +57,7 @@ class Result:
     losses: list[float]  # one per step
     images_per_second: float
     seconds: float  # the whole job, with loading and scoring
+    changed: pd.DataFrame | None = None  # like `predictions`, with the name of the change as run
 
 
 # --- one model --------------------------------------------------------------------------------
@@ -143,40 +147,58 @@ def predict(
     return torch.cat(chances).numpy()
 
 
-def train_job(job: Job, config: dict, device: str) -> Result:
-    """Train one model and score it once."""
-    start = time.perf_counter()
-    options, root = run_options(job, config), config["data"]["root"]
-    splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
-    train_files, scored_files = job_files(job, config, splits)
-    seed = config["seed"] + 100 * job.repeat + job.fold
+def train_model(
+    files: pd.DataFrame, options: dict, config: dict, seed: int, device: str
+) -> tuple[torch.nn.Module, list[float], float]:
+    """Train one model on these files. Returns it, its losses and the images per second."""
     seed_everything(seed, deterministic=True)
-
-    size, batch_size = options["image_size"], options["batch_size"]
-    learn = training_loader(
-        PhotoDataset(root, train_files, AUGMENT[options["augment"]](size, normalize=False)),
-        train_files,
+    augment = AUGMENT[options["augment"]](options["image_size"], normalize=False)
+    loader = training_loader(
+        PhotoDataset(config["data"]["root"], files, augment),
+        files,
         n_images=options["images"],
         balanced=options.get("balanced", False),
         seed=seed,
-        batch_size=batch_size,
+        batch_size=options["batch_size"],
         num_workers=options["workers"],
     )
-    score = scoring_loader(
-        PhotoDataset(root, scored_files, eval_transform(size, normalize=False)),
-        batch_size=batch_size,
-    )
     model = make_model(options, config).to(device, memory_format=torch.channels_last)
-    losses, speed = fit(model, learn, options, torch.device(device))
-    chances = predict(model, score, torch.device(device), options.get("mirror", False))
+    losses, speed = fit(model, loader, options, torch.device(device))
+    return model, losses, speed
 
-    predictions = pd.DataFrame(chances, columns=list(PROBABILITY_COLUMNS))
-    predictions.insert(0, "label", scored_files["label"].to_numpy())
-    predictions.insert(0, "path", scored_files["path"].to_numpy())
-    predictions.insert(0, "fold", job.fold)
-    predictions.insert(0, "repeat", job.repeat)
-    predictions.insert(0, "run", job.run)
-    return Result(job, predictions, losses, speed, time.perf_counter() - start)
+
+def train_job(job: Job, config: dict, device: str) -> Result:
+    """Train one model and score it once."""
+    start = time.perf_counter()
+    options = run_options(job, config)
+    splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
+    train_files, scored_files = job_files(job, config, splits)
+    seed = config["seed"] + 100 * job.repeat + job.fold
+    model, losses, speed = train_model(train_files, options, config, seed, device)
+
+    prepare = eval_transform(options["image_size"], normalize=False)
+    photos = PhotoDataset(config["data"]["root"], scored_files, prepare)
+
+    def score(dataset: PhotoDataset, run: str) -> pd.DataFrame:
+        loader = scoring_loader(dataset, batch_size=options["batch_size"])
+        chances = predict(model, loader, torch.device(device), options.get("mirror", False))
+        table = pd.DataFrame(chances, columns=list(PROBABILITY_COLUMNS))
+        table.insert(0, "label", scored_files["label"].to_numpy())
+        table.insert(0, "path", scored_files["path"].to_numpy())
+        table.insert(0, "fold", job.fold)
+        table.insert(0, "repeat", job.repeat)
+        table.insert(0, "run", run)
+        return table
+
+    predictions, changed = score(photos, job.run), None
+    if options.get("changes"):
+        tables = []
+        for name, change in CHANGES.items():
+            worse = copy.copy(photos)
+            worse.images = [change(image) for image in photos.images]
+            tables.append(score(worse, name))
+        changed = pd.concat(tables)
+    return Result(job, predictions, losses, speed, time.perf_counter() - start, changed)
 
 
 # --- all models -------------------------------------------------------------------------------
@@ -257,6 +279,16 @@ def save(results: Sequence[Result], order: Sequence[Job], out: Path) -> None:
     predictions.to_csv(
         out / "predictions.csv", index=False, float_format="%.5f", lineterminator="\n"
     )
+    if tables := [r.changed for r in ready if r.changed is not None]:
+        (out / "changed").mkdir(exist_ok=True)
+        changed = pd.concat(tables)
+        for kind, part in changed.groupby(changed["run"].str.split("_").str[0]):
+            part.to_csv(
+                out / "changed" / f"{kind}.csv",
+                index=False,
+                float_format="%.4f",
+                lineterminator="\n",
+            )
     curves = [
         {"run": r.job.run, "repeat": r.job.repeat, "fold": r.job.fold, "part": i + 1, "loss": part}
         for r in ready

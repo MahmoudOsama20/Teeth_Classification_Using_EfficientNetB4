@@ -17,7 +17,7 @@ same repeat.
 from __future__ import annotations
 
 import argparse
-from collections.abc import Iterable, Sequence
+from collections.abc import Callable, Iterable, Sequence
 from pathlib import Path
 
 import numpy as np
@@ -71,7 +71,9 @@ def missing_reviews(candidates: pd.DataFrame, pair_review: pd.DataFrame) -> list
 # --- groups and folds -------------------------------------------------------------------------
 
 
-def connected_ids(ids: Iterable[str], pairs: Iterable[tuple[str, str]]) -> dict[str, str]:
+def connected_ids(
+    ids: Iterable[str], pairs: Iterable[tuple[str, str]], key: Callable = source_key
+) -> dict[str, str]:
     """Map every ID to the smallest ID it is linked to, directly or through other IDs."""
     parent = {i: i for i in ids}
 
@@ -82,7 +84,7 @@ def connected_ids(ids: Iterable[str], pairs: Iterable[tuple[str, str]]) -> dict[
         return i
 
     for a, b in pairs:
-        root_a, root_b = sorted((find(a), find(b)), key=source_key)
+        root_a, root_b = sorted((find(a), find(b)), key=key)
         parent[root_b] = root_a
     return {i: find(i) for i in parent}
 

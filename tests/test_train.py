@@ -11,12 +11,14 @@ import yaml
 torch = pytest.importorskip("torch")
 cv2 = pytest.importorskip("cv2")
 
+from oralcls import app_model  # noqa: E402
 from oralcls.constants import CLASS_NAMES  # noqa: E402
 from oralcls.data.dataset import PhotoDataset, to_input, training_loader  # noqa: E402
 from oralcls.data.index import file_hash  # noqa: E402
 from oralcls.data.transforms import eval_transform, train_transform  # noqa: E402
-from oralcls.jobs import Job  # noqa: E402
+from oralcls.jobs import Job, all_photos  # noqa: E402
 from oralcls.metrics import PROBABILITY_COLUMNS  # noqa: E402
+from oralcls.models.pretrained import load_classifier  # noqa: E402
 from oralcls.models.small_cnn import SmallCNN  # noqa: E402
 from oralcls.train import (  # noqa: E402
     Result,
@@ -108,6 +110,39 @@ def test_one_command_trains_scores_and_saves_every_model(made_up, tmp_path, run)
     assert len(loss) == 2 * 20
     assert loss["loss"].iloc[19] < loss["loss"].iloc[0]
     assert json.loads((out / "info.json").read_text())["devices"] == ["cpu"]
+
+
+def test_held_out_photos_are_also_scored_when_they_look_worse(made_up, tmp_path, monkeypatch):
+    changes = {"same_mild": lambda photo: photo, "grey_mild": lambda photo: photo * 0 + 128}
+    monkeypatch.setattr("oralcls.train.CHANGES", changes)
+    arguments = ["--config", str(made_up / "config.yaml"), "--run", "new_folds"]
+    arguments += [f"output_dir={tmp_path}", "runs.new_folds.changes=true", "train.images=160"]
+    assert main(arguments) == 0
+    out = tmp_path / "made_up"
+    before = pd.read_csv(out / "predictions.csv")
+    same, grey = (pd.read_csv(out / "changed" / f"{kind}.csv") for kind in ("same", "grey"))
+    assert (set(same["run"]), set(grey["run"])) == ({"same_mild"}, {"grey_mild"})
+    where, numbers = ["repeat", "fold", "path", "label"], list(PROBABILITY_COLUMNS)
+    for table in (same, grey):
+        assert table[where].to_numpy().tolist() == before[where].to_numpy().tolist()
+    np.testing.assert_allclose(same[numbers], before[numbers], atol=1e-4)
+    assert before.groupby("fold")[numbers].std().to_numpy().max() > 0.01
+    assert grey.groupby("fold")[numbers].std().to_numpy().max() < 1e-3  # they all look the same
+
+
+def test_the_app_model_learns_from_all_photos_and_is_saved(made_up, tmp_path, capsys):
+    arguments = ["--config", str(made_up / "config.yaml"), "--device", "cpu", "picked=further"]
+    assert app_model.main([*arguments, f"output_dir={tmp_path}"]) == 0
+    files = all_photos(pd.read_csv(made_up / "splits.csv", keep_default_na=False))
+    assert f"Learned from {len(files)} files" in capsys.readouterr().out
+    _, about = load_classifier(tmp_path / "made_up" / "app")
+    assert about["training_files"] == len(files) == 8 * len(CLASS_NAMES)
+    assert about["training_fingerprint"] == app_model.fingerprint(files.sample(frac=1))
+    other = files.assign(label=files["label"].replace("OT", "OC"))
+    assert about["training_fingerprint"] != app_model.fingerprint(other)
+    # A model that learned nothing is not something to go on with.
+    with pytest.raises(RuntimeError, match="too low"):
+        app_model.main([*arguments, f"output_dir={tmp_path}", "train.images=16"])
 
 
 def test_trial_checks_every_run_and_respects_the_time_limit(made_up, tmp_path, capsys):

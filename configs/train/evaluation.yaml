@@ -1,0 +1,11 @@
+# Phase 4, test the model that Phase 3 picked. The recipe is not changed.
+#   python -m oralcls.train --config configs/train/evaluation.yaml       (25 models, needs a GPU)
+#   python -m oralcls.app_model --config configs/train/evaluation.yaml   (the one for the app)
+_base_: models.yaml
+
+experiment: evaluation
+picked: dinov2_small_tuned
+
+runs:
+  dinov2_small_tuned:
+    changes: true              # also score the held-out photos as bad phone photos

@@ -2,6 +2,19 @@
 
 ## [Unreleased] - v2
 
+### Phase 4: Test of the picked model (in progress)
+- `oralcls.app_model`: trains the model for the app, which is the picked recipe on all photos, and saves it
+  with everything needed to repeat it.
+- `oralcls.outside`: asks this model about photos from two other collections. Photos that are also in our
+  own collection are found first and don't count.
+- `oralcls.data.changes`: the held-out photos made blurry, dark, too bright, yellow, tilted or heavily
+  compressed, each in a mild and a strong version.
+- `oralcls.confidence`: checks how far the confidence can be trusted, and sets the limit of the cancer
+  alarm on our own photos. A correction of the confidence didn't help, so there is none.
+- `oralcls.evaluation`: the tables of the test, and the rule for the app, fixed before any outside photo
+  was opened: with an AUC below 0.75 for cancer on BMIOCD, the app waits.
+- `notebooks/kaggle_evaluation.ipynb`: does the GPU part in one run and stops after an hour and a half.
+
 ### Phase 3: Stronger models (2026-12-23)
 - `reports/models.md`: DINOv2 small, fine-tuned, is picked for the app. It scores 70% on new people, against
   62% before, and catches 66% of the cancer photos at 10% false alarms, against 52%.

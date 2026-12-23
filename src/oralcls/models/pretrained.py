@@ -5,10 +5,13 @@ Needs torch and timm (the `train` extra). The weights are downloaded once and th
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 import torch
 from torch import Tensor, nn
 
-from oralcls.constants import NUM_CLASSES
+from oralcls.constants import CLASS_NAMES, NUM_CLASSES
 from oralcls.data.transforms import IMAGENET_MEAN, IMAGENET_STD
 
 
@@ -85,3 +88,30 @@ def learning_rate_groups(
         rate = lr * first_layer ** (1 - layer / last)
         groups.setdefault(layer, {"params": [], "lr": rate})["params"].append(weights)
     return [*groups.values(), {"params": list(model.head.parameters()), "lr": head_lr}]
+
+
+def save_classifier(model: PretrainedClassifier, folder: str | Path, about: dict) -> None:
+    """Write `model.safetensors`, and `model.json` with what is needed to use and repeat it.
+
+    `about` has to name the `network` and the `image_size`.
+    """
+    from safetensors.torch import save_file
+
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    weights = {name: w.detach().cpu().contiguous() for name, w in model.state_dict().items()}
+    save_file(weights, folder / "model.safetensors")
+    text = json.dumps({"classes": list(CLASS_NAMES), **about}, indent=2)
+    (folder / "model.json").write_text(text + "\n", encoding="utf-8")
+
+
+def load_classifier(folder: str | Path) -> tuple[PretrainedClassifier, dict]:
+    """The model that `save_classifier` wrote, ready to use, and what was written about it."""
+    from safetensors.torch import load_file
+
+    about = json.loads((Path(folder) / "model.json").read_text(encoding="utf-8"))
+    if about["classes"] != list(CLASS_NAMES):
+        raise ValueError(f"The model in {folder} was trained for other classes")
+    model = PretrainedClassifier(about["network"], about["image_size"], pretrained=False)
+    model.load_state_dict(load_file(Path(folder) / "model.safetensors"))
+    return model.eval(), about

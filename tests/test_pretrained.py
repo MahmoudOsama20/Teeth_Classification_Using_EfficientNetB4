@@ -14,6 +14,8 @@ from oralcls.models.pretrained import (  # noqa: E402
     describe_photos,
     learning_rate_groups,
     load_body,
+    load_classifier,
+    save_classifier,
 )
 from oralcls.train import predict  # noqa: E402
 
@@ -88,3 +90,18 @@ def test_the_networks_of_the_config_exist_and_have_the_listed_sizes():
         if name in networks:
             assert size == pytest.approx(sizes[networks[name]], abs=0.05)
     assert SIZES["average"] == pytest.approx(sum(SIZES[name] for name in AVERAGE_OF), abs=0.11)
+
+
+def test_a_saved_model_gives_the_same_answers(model, request, tmp_path):
+    torch.nn.init.normal_(model.head.weight)
+    network = request.node.callspec.params["model"]
+    save_classifier(model, tmp_path, {"network": network, "image_size": 32, "mirror": True})
+    saved, about = load_classifier(tmp_path)
+    assert (about["network"], about["image_size"], about["mirror"]) == (network, 32, True)
+    photos = torch.rand(4, 3, 32, 32)
+    torch.testing.assert_close(saved(photos), model.eval()(photos))
+    # A model for other classes, or in another order, must never be used by accident.
+    text = (tmp_path / "model.json").read_text(encoding="utf-8")
+    (tmp_path / "model.json").write_text(text.replace('"CaS"', '"XXX"'), encoding="utf-8")
+    with pytest.raises(ValueError, match="other classes"):
+        load_classifier(tmp_path)
