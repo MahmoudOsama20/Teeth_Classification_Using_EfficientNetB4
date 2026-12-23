@@ -2,7 +2,9 @@
 
 ## [Unreleased] - v2
 
-### Phase 3: Stronger models (in progress)
+### Phase 3: Stronger models (2026-12-23)
+- `reports/models.md`: DINOv2 small, fine-tuned, is picked for the app. It scores 70% on new people, against
+  62% before, and catches 66% of the cancer photos at 10% false alarms, against 52%.
 - `configs/train/models.yaml`: DINOv2 small, ConvNeXt-Tiny and EfficientNet-B0 are trained further on
   the mouth photos, and DINOv2 base is scored with a simple classifier.
 - `oralcls.models.pretrained`: pretrained networks with a new last layer. The first layers learn more
@@ -10,6 +12,7 @@
 - `oralcls.compare`: compares every model with the current one on the same photos and picks one, by a
   rule that was fixed before the training.
 - Every run can set its own network and training options.
+- The Kaggle notebook says so if a result is missing from the zip file.
 
 ### Phase 2: Honest baseline (2026-12-23)
 - `reports/baseline.md`: the same CNN scores 99% on the old split and 48% on new people. DINOv2

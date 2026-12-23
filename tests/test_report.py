@@ -6,9 +6,11 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
+from oralcls.compare import candidates, gain_table, pick, pick_for_every_fold
 from oralcls.metrics import score_draws
 from oralcls.report import (
     BASELINE,
+    MODELS,
     RANDOM_LABELS,
     check_run,
     confusion_table,
@@ -65,12 +67,35 @@ def test_tables_have_a_row_for_every_run_and_class(runs, baseline):
     ]
 
 
+def without_ranges(text: str) -> str:
+    """The scores alone, because their ranges can shift a little with the NumPy version."""
+    return re.sub(r" \([+-]?[\d.]+ to [+-]?[\d.]+\)", "", text)
+
+
 def test_the_baseline_report_matches_the_predictions(runs, baseline):
-    """Compares the scores without their ranges, which can shift with the NumPy version."""
-
-    def without_ranges(text: str) -> str:
-        return re.sub(r" \(\d+ to \d+\)", "", text)
-
     written = without_ranges((ROOT / "reports/baseline.md").read_text(encoding="utf-8"))
     for line in score_table(baseline, BASELINE, n_draws=20) + confusion_table(runs["dinov2"]):
         assert without_ranges(line) in written
+
+
+@pytest.fixture(scope="module")
+def models(runs) -> dict[str, pd.DataFrame]:
+    return candidates(runs)
+
+
+def test_the_models_report_matches_the_predictions(runs, models):
+    written = without_ranges((ROOT / "reports/models.md").read_text(encoding="utf-8"))
+    alarms = {name: runs[name] for name in MODELS if name in RANDOM_LABELS}
+    assert len(alarms) == 2
+    for line in score_table(models | alarms, MODELS, n_draws=20) + gain_table(models):
+        assert without_ranges(line) in written
+    for line in confusion_table(models[pick(models)]):
+        assert line in written
+
+
+def test_the_models_report_names_the_model_that_the_rule_picks(models):
+    written = (ROOT / "reports/models.md").read_text(encoding="utf-8")
+    assert f"**The rule picks: {MODELS[pick(models)]}.**" in written
+    honest, _ = pick_for_every_fold(models, n_draws=300)
+    score = 100 * score_draws(honest, n_draws=1)["macro_f1"][0]
+    assert f"**{score:.0f}%" in written

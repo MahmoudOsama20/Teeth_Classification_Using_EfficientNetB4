@@ -33,18 +33,20 @@ dataset, however, holds only 434 distinct photos, **augmented to 5,143 files bef
 Every one of the 1,028 test images shows a photo that is also in Training. On that split, simply
 copying the label of the most similar 16x16 thumbnail scores 69%. On the new folds it scores 25%.
 
-v2 rebuilds everything on **cross-validation folds grouped by person and photo**. The same CNN on both:
+v2 rebuilds everything on **cross-validation folds grouped by person and photo**. The same CNN on both,
+and the models that came after it:
 
 | Model | Scored on | Macro-F1 |
 |---|---|---:|
 | Small CNN from scratch, v1 recipe | old split, same photos in training | 99% |
 | Small CNN from scratch, v1 recipe | people it never saw | 48% (43 to 52) |
 | Small CNN from scratch, new recipe | people it never saw | 49% (45 to 52) |
-| **DINOv2 features, simple classifier** | people it never saw | **62% (58 to 66)** |
+| DINOv2 features, simple classifier | people it never saw | 62% (58 to 66) |
+| **DINOv2 small, fine-tuned (picked for the app)** | people it never saw | **70% (67 to 74)** |
 
-Guessing gives about 14%. None of these is good enough to screen for cancer yet: the best one misses
-about half of the cancer photos at one false alarm in ten. Details: [baseline](reports/baseline.md),
-[data card](DATA_CARD.md) and [data audit](reports/data_audit.md).
+Guessing gives about 14%. None of these is good enough to screen for cancer yet: the picked one misses
+about a third of the cancer photos at one false alarm in ten. Details: [models](reports/models.md),
+[baseline](reports/baseline.md), [data card](DATA_CARD.md) and [data audit](reports/data_audit.md).
 
 ## Roadmap
 
@@ -53,7 +55,7 @@ about half of the cancer photos at one false alarm in ten. Details: [baseline](r
 | 0. Foundations and repo cleanup | ✅ done |
 | 1. Data audit and leakage-free splits | ✅ done |
 | 2. Honest baseline (PyTorch) | ✅ done |
-| 3. Model development (pretrained networks, one picked for the app) | ⏳ in progress |
+| 3. Model development (pretrained networks, one picked for the app) | ✅ done |
 | 4. Evaluation and calibration | ⬜ |
 | 5. Explainability (Grad-CAM) | ⬜ |
 | 6. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
@@ -74,7 +76,7 @@ tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline, predictions of every model and figures
+reports/            data audit, baseline, models, predictions of every model and figures
 docker/             Dockerfile (Phase 9)
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -99,9 +101,12 @@ python -m oralcls.report                                         # tables from r
 
 **Stronger models (Phase 3), the same way:**
 ```bash
+# DINOv2 base, 10 minutes on a CPU
 python -m oralcls.probe --config configs/train/models.yaml --data-root local_assets/Teeth_Dataset
+# three fine-tuned networks, 40 minutes on 2× T4
 python -m oralcls.train --config configs/train/models.yaml --data-root local_assets/Teeth_Dataset
-python -m oralcls.compare                                        # compares them and picks one
+# compares them and picks one
+python -m oralcls.compare
 ```
 Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
 `--trial` to `oralcls.train` for a quick check and a time estimate.
