@@ -45,6 +45,7 @@ runs:
     repeats: 1
 
 probe:
-  model: vit_small_patch14_dinov2.lvd142m
+  name: dinov2               # of the run in reports/predictions/
+  network: vit_small_patch14_dinov2.lvd142m
   image_size: 252            # the multiple of 14 that is closest to the 256 px of the photos
   C: [0.0001, 0.001, 0.01, 0.1, 1.0]   # regularisation, chosen on the inner folds only

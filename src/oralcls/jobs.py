@@ -7,9 +7,11 @@ The `runs` section of a config describes the runs. The options of a run:
 - `repeats`: how many of the 5 repeats of the folds to train. For `old_folders` it is the number of
   models, each with another seed.
 - `augment`: `live` or `v1`, both in `oralcls.data.transforms`.
-- `images`: how many images each model trains on, if it is not the `train.images` of the config.
+- `network`: a pretrained timm network to train further. Without it, the small CNN is trained.
 - `balanced`: draw every class equally often, and every photo of a class equally often.
 - `shuffle_labels`: give people random labels. Such a run must score like guessing.
+
+A run can also set any option of the `train` section for itself, such as `images` or `lr`.
 """
 
 from __future__ import annotations
@@ -31,7 +33,11 @@ class Job:
 
 
 def list_jobs(config: dict, runs: Sequence[str] | None = None) -> list[Job]:
-    """Every model of the chosen runs, or of all runs."""
+    """Every model of the chosen runs, or of all runs.
+
+    They are ordered by repeat. So if a training is cut off, the repeats that it finished are
+    complete for every run, and the runs can still be compared.
+    """
     if unknown := set(runs or []) - set(config["runs"]):
         raise ValueError(f"Runs that are not in the config: {sorted(unknown)}")
     jobs = []
@@ -41,7 +47,7 @@ def list_jobs(config: dict, runs: Sequence[str] | None = None) -> list[Job]:
         jobs += [
             Job(name, repeat, fold) for repeat in range(run["repeats"]) for fold in range(folds)
         ]
-    return jobs
+    return sorted(jobs, key=lambda job: job.repeat)
 
 
 def check_separate(train: pd.DataFrame, scored: pd.DataFrame) -> None:

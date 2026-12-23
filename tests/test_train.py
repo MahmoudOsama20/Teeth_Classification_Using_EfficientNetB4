@@ -23,6 +23,7 @@ from oralcls.train import (  # noqa: E402
     check_result,
     learning_rate,
     main,
+    run_options,
     train_all,
     train_job,
 )
@@ -69,6 +70,17 @@ def made_up(tmp_path_factory) -> Path:
             "new_folds": run,
             "random": {**run, "shuffle_labels": True},
             "old_folders": {"files": "old_folders", "augment": "v1", "repeats": 1},
+            "further": {  # the recipe for pretrained networks, but from random weights
+                **run,
+                "network": "test_efficientnet.r160_in1k",
+                "pretrained": False,
+                "head_lr": 0.01,
+                "first_layer": 0.5,
+                "dropout": 0.1,
+                "drop_path": 0.1,
+                "label_smoothing": 0.1,
+                "mirror": True,
+            },
         },
     }
     (root / "config.yaml").write_text(yaml.safe_dump(config))
@@ -80,9 +92,11 @@ def config(made_up) -> dict:
     return yaml.safe_load((made_up / "config.yaml").read_text())
 
 
-def test_one_command_trains_scores_and_saves_every_model(made_up):
-    assert main(["--config", str(made_up / "config.yaml"), "--run", "new_folds"]) == 0
-    out = made_up / "outputs/made_up"
+@pytest.mark.parametrize("run", ["new_folds", "further"])
+def test_one_command_trains_scores_and_saves_every_model(made_up, tmp_path, run):
+    arguments = ["--config", str(made_up / "config.yaml"), "--run", run, f"output_dir={tmp_path}"]
+    assert main(arguments) == 0
+    out = tmp_path / "made_up"
     predictions = pd.read_csv(out / "predictions.csv")
     assert predictions["path"].is_unique
     assert len(predictions) == 8 * len(CLASS_NAMES)
@@ -100,7 +114,7 @@ def test_trial_checks_every_run_and_respects_the_time_limit(made_up, tmp_path, c
     arguments = ["--config", str(made_up / "config.yaml"), "--trial", f"output_dir={tmp_path}"]
     assert main(arguments) == 0
     printed = capsys.readouterr().out
-    assert all(f"{run}: OK" in printed for run in ("new_folds", "random", "old_folders"))
+    assert all(f"{run}: OK" in printed for run in ("new_folds", "random", "old_folders", "further"))
     assert not list(tmp_path.iterdir())  # a trial leaves no results behind
     assert main([*arguments, "--run", "new_folds", "--max-hours", "0"]) == 1
 
@@ -114,6 +128,15 @@ def test_trial_stops_when_training_goes_wrong(config):
     check_result(flat, must_learn=False)
     with pytest.raises(RuntimeError, match="did not go down"):
         check_result(flat, must_learn=True)
+
+
+def test_a_run_can_change_the_settings_of_the_training(config):
+    job = Job("further", 0, 0)
+    options = run_options(job, config)
+    assert options["images"] == config["train"]["images"]
+    config = {**config, "runs": {"further": {**config["runs"]["further"], "images": 32}}}
+    assert run_options(job, config)["images"] == 32
+    assert len(train_job(job, config, "cpu").losses) == 32 // config["train"]["batch_size"]
 
 
 def test_learning_rate_climbs_and_then_falls_to_zero():

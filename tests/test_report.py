@@ -8,8 +8,8 @@ import pytest
 
 from oralcls.metrics import score_draws
 from oralcls.report import (
+    BASELINE,
     RANDOM_LABELS,
-    TITLES,
     check_run,
     confusion_table,
     load_predictions,
@@ -50,22 +50,27 @@ def test_wrong_predictions_are_refused(runs, splits):
         check_run("dinov2", pd.concat([good, good.iloc[:1]]), splits)
 
 
-def test_tables_have_a_row_for_every_run_and_class(runs):
-    table = score_table(runs, n_draws=20)
-    assert len(table) == 2 + len(runs)
-    assert table[2].startswith(f"| {TITLES[next(iter(runs))]} |")
+@pytest.fixture(scope="module")
+def baseline(runs) -> dict[str, pd.DataFrame]:
+    return {name: runs[name] for name in BASELINE}
+
+
+def test_tables_have_a_row_for_every_run_and_class(runs, baseline):
+    table = score_table(baseline, BASELINE, n_draws=20)
+    assert len(table) == 2 + len(baseline)
+    assert table[2].startswith(f"| {BASELINE['old_split']} |")
     matrix = confusion_table(runs["dinov2"])
     assert [line.split(" | ")[0] for line in matrix[2:]] == [
         f"| {name}" for name in ("CaS", "CoS", "Gum", "MC", "OC", "OLP", "OT")
     ]
 
 
-def test_the_written_report_matches_the_predictions(runs):
+def test_the_baseline_report_matches_the_predictions(runs, baseline):
     """Compares the scores without their ranges, which can shift with the NumPy version."""
 
     def without_ranges(text: str) -> str:
         return re.sub(r" \(\d+ to \d+\)", "", text)
 
     written = without_ranges((ROOT / "reports/baseline.md").read_text(encoding="utf-8"))
-    for line in score_table(runs, n_draws=20) + confusion_table(runs["dinov2"]):
+    for line in score_table(baseline, BASELINE, n_draws=20) + confusion_table(runs["dinov2"]):
         assert without_ranges(line) in written

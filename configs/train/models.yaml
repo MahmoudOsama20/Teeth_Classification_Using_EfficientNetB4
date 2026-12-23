@@ -1,0 +1,65 @@
+# Phase 3, stronger models against the current best (DINOv2 small, frozen). Every model gets one
+# recipe, fixed before it is scored on the new folds.
+#   python -m oralcls.train --config configs/train/models.yaml                (needs a GPU)
+#   python -m oralcls.probe --config configs/train/models.yaml --device cuda  (or on a CPU)
+#   python -m oralcls.compare                                                 (picks the winner)
+_base_: ../data.yaml
+
+experiment: models
+
+train:                       # the same for every model
+  images: 9600               # images that a model trains on, about 23 rounds; no early stopping
+  batch_size: 32
+  head_lr: 1.0e-3            # highest learning rate of the new last layer
+  first_layer: 0.03          # the first layers learn at 3% of the rate of the last pretrained one
+  weight_decay: 5.0e-2
+  warmup: 0.1                # share of the training
+  dropout: 0.2               # before the last layer
+  drop_path: 0.1             # share of blocks that are skipped at random
+  label_smoothing: 0.1
+  mirror: true               # score the mean of the photo and its mirror image, like the probe
+  workers: 2                 # loading processes per GPU; Kaggle has 4 CPU cores for 2 GPUs
+  trial_images: 1600         # for the short check before the full training
+
+# `lr` is the highest learning rate of the last pretrained layer. The values are common ones for
+# these networks: transformers and ConvNeXt need small steps, EfficientNet larger ones.
+runs:
+  dinov2_small_tuned:
+    network: vit_small_patch14_dinov2.lvd142m
+    image_size: 252          # the multiple of 14 that is closest to the 256 px of the photos
+    lr: 5.0e-5
+    files: originals
+    augment: live
+    balanced: true
+    repeats: 5
+  convnext_tiny_tuned:
+    network: convnext_tiny.fb_in22k
+    image_size: 256
+    lr: 1.0e-4
+    files: originals
+    augment: live
+    balanced: true
+    repeats: 5
+  efficientnet_b0_tuned:
+    network: efficientnet_b0.ra_in1k
+    image_size: 256
+    lr: 5.0e-4
+    files: originals
+    augment: live
+    balanced: true
+    repeats: 5
+  dinov2_small_tuned_shuffled:  # alarm: random labels must score like guessing
+    network: vit_small_patch14_dinov2.lvd142m
+    image_size: 252
+    lr: 5.0e-5
+    files: originals
+    augment: live
+    balanced: true
+    shuffle_labels: true
+    repeats: 1
+
+probe:                       # frozen features with a simple classifier, as in Phase 2
+  name: dinov2_base
+  network: vit_base_patch14_dinov2.lvd142m
+  image_size: 252
+  C: [0.0001, 0.001, 0.01, 0.1, 1.0]   # regularisation, chosen on the inner folds only

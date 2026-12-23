@@ -1,10 +1,12 @@
-"""Turn the saved predictions into the tables of `reports/baseline.md`.
+"""Turn the saved predictions into the tables of the reports.
 
     python -m oralcls.report
 
-Reads every CSV file in `reports/predictions/`. Before anything is scored, the predictions are
-checked against `splits/splits.csv`: a run on the new folds has to hold every photo once per repeat,
-in the fold where its person was kept out of the training, and with the right label.
+This prints the tables of `reports/baseline.md`. `oralcls.compare` does the same for the models of
+Phase 3. Both read the CSV files in `reports/predictions/`. Before anything is scored, the
+predictions are checked against `splits/splits.csv`: a run on the new folds has to hold every photo
+once per repeat, in the fold where its person was kept out of the training, and with the right
+label.
 """
 
 from __future__ import annotations
@@ -18,8 +20,8 @@ from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES
 from oralcls.metrics import PROBABILITY_COLUMNS, score_draws, with_range
 
-# Runs in the order of the report. Runs with random labels come last.
-TITLES = {
+# Runs in the order of each report. Runs with random labels come last.
+BASELINE = {
     "old_split": "Small CNN, v1 recipe, old folders (leaks)",
     "leak_removed": "Small CNN, v1 recipe, new folds",
     "new_recipe": "Small CNN, new recipe, new folds",
@@ -27,8 +29,23 @@ TITLES = {
     "shuffled_labels": "Small CNN, random labels",
     "dinov2_shuffled": "DINOv2, random labels",
 }
+MODELS = {
+    "dinov2": "DINOv2 small, frozen (current)",
+    "dinov2_small_tuned": "DINOv2 small, fine-tuned",
+    "convnext_tiny_tuned": "ConvNeXt-Tiny, fine-tuned",
+    "efficientnet_b0_tuned": "EfficientNet-B0, fine-tuned",
+    "dinov2_base": "DINOv2 base, frozen",
+    "average": "Average of DINOv2 small, fine-tuned, and DINOv2 base, frozen",
+    "dinov2_small_tuned_shuffled": "DINOv2 small, fine-tuned, random labels",
+    "dinov2_base_shuffled": "DINOv2 base, frozen, random labels",
+}
 OLD_FOLDERS = "old_split"
-RANDOM_LABELS = ("shuffled_labels", "dinov2_shuffled")
+RANDOM_LABELS = (
+    "shuffled_labels",
+    "dinov2_shuffled",
+    "dinov2_small_tuned_shuffled",
+    "dinov2_base_shuffled",
+)
 SCORES = {
     "macro_f1": "Macro-F1",
     "balanced_accuracy": "Balanced accuracy",
@@ -63,16 +80,19 @@ def load_predictions(folder: str | Path, splits: pd.DataFrame) -> dict[str, pd.D
     if not files:
         raise ValueError(f"No predictions in {folder}")
     table = pd.concat([pd.read_csv(f, keep_default_na=False) for f in files], ignore_index=True)
-    if unknown := set(table["run"]) - set(TITLES):
+    known = BASELINE | MODELS
+    if unknown := set(table["run"]) - set(known):
         raise ValueError(f"Runs without a title: {sorted(unknown)}")
     table = table.merge(splits[["path", "group_id", "is_original"]], on="path", how="left")
-    runs = {name: table[table["run"] == name] for name in TITLES if (table["run"] == name).any()}
+    runs = {name: table[table["run"] == name] for name in known if (table["run"] == name).any()}
     for name, run in runs.items():
         check_run(name, run, splits)
     return runs
 
 
-def score_table(runs: dict[str, pd.DataFrame], n_draws: int = 2000) -> list[str]:
+def score_table(
+    runs: dict[str, pd.DataFrame], titles: dict[str, str], n_draws: int = 2000
+) -> list[str]:
     """Markdown lines: one row per run, every score with its 95% range."""
     lines = [
         "| Run | " + " | ".join(SCORES.values()) + " |",
@@ -81,7 +101,7 @@ def score_table(runs: dict[str, pd.DataFrame], n_draws: int = 2000) -> list[str]
     for name, run in runs.items():
         scores = (100 * with_range(score_draws(run, n_draws))).round().astype(int)
         cells = [f"{s.value}% ({s.low} to {s.high})" for s in scores.loc[list(SCORES)].itertuples()]
-        lines.append(f"| {TITLES[name]} | " + " | ".join(cells) + " |")
+        lines.append(f"| {titles[name]} | " + " | ".join(cells) + " |")
     return lines
 
 
@@ -109,11 +129,12 @@ def main(argv: list[str] | None = None) -> int:
 
     data = load_config(args.config)["data"]
     splits = pd.read_csv(data["splits_csv"], keep_default_na=False)
-    runs = load_predictions(args.predictions, splits)
-    print("\n".join(score_table(runs)))
+    everything = load_predictions(args.predictions, splits)
+    runs = {name: everything[name] for name in BASELINE if name in everything}
+    print("\n".join(score_table(runs, BASELINE)))
     for name, run in runs.items():
         if name not in RANDOM_LABELS:
-            print(f"\n{TITLES[name]}:\n\n" + "\n".join(confusion_table(run)))
+            print(f"\n{BASELINE[name]}:\n\n" + "\n".join(confusion_table(run)))
     return 0
 
 

@@ -24,6 +24,7 @@ from collections.abc import Iterator, Sequence
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from dataclasses import dataclass
 from functools import partial
+from importlib.metadata import version
 from pathlib import Path
 
 import numpy as np
@@ -37,6 +38,7 @@ from oralcls.data.index import check_files
 from oralcls.data.transforms import eval_transform, train_transform, v1_transform
 from oralcls.jobs import Job, job_files, list_jobs
 from oralcls.metrics import PROBABILITY_COLUMNS
+from oralcls.models.pretrained import PretrainedClassifier, learning_rate_groups, load_body
 from oralcls.models.small_cnn import SmallCNN
 from oralcls.utils.seed import seed_everything
 
@@ -65,13 +67,41 @@ def learning_rate(step: int, steps: int, warmup: float) -> float:
     return 0.5 * (1 + math.cos(math.pi * (step - climb) / max(1, steps - climb)))
 
 
+def run_options(job: Job, config: dict) -> dict:
+    """The `train` settings of the config, with those that the run sets for itself on top."""
+    return {**config["train"], **config["runs"][job.run]}
+
+
+def make_model(options: dict, config: dict) -> torch.nn.Module:
+    """The pretrained network that the run names, or else the small CNN."""
+    if "network" not in options:
+        return SmallCNN(**config["model"])
+    return PretrainedClassifier(
+        options["network"],
+        options["image_size"],
+        dropout=options["dropout"],
+        drop_path=options["drop_path"],
+        pretrained=options.get("pretrained", True),
+    )
+
+
+def weight_groups(model: torch.nn.Module, options: dict) -> list[dict]:
+    """The weights of a model with their highest learning rates."""
+    if isinstance(model, PretrainedClassifier):
+        return learning_rate_groups(
+            model, options["lr"], options["head_lr"], options["first_layer"]
+        )
+    return [{"params": list(model.parameters()), "lr": options["lr"]}]
+
+
 def fit(
     model: torch.nn.Module, loader: DataLoader, options: dict, device: torch.device
 ) -> tuple[list[float], float]:
     """Train on all the loader gives. Returns the loss of every step, and images per second."""
     optimizer = torch.optim.AdamW(
-        model.parameters(), lr=options["lr"], weight_decay=options["weight_decay"]
+        weight_groups(model, options), weight_decay=options["weight_decay"]
     )
+    smoothing = options.get("label_smoothing", 0.0)
     schedule = torch.optim.lr_scheduler.LambdaLR(
         optimizer, partial(learning_rate, steps=len(loader), warmup=options["warmup"])
     )
@@ -82,7 +112,9 @@ def fit(
     for images, labels in loader:
         images, labels = to_input(images, device), labels.to(device, non_blocking=True)
         with torch.autocast(device.type, torch.float16, enabled=half_precision):
-            loss = torch.nn.functional.cross_entropy(model(images), labels)
+            loss = torch.nn.functional.cross_entropy(
+                model(images), labels, label_smoothing=smoothing
+            )
         optimizer.zero_grad(set_to_none=True)
         scaler.scale(loss).backward()
         scaler.step(optimizer)
@@ -98,17 +130,23 @@ def fit(
 
 
 @torch.inference_mode()
-def predict(model: torch.nn.Module, loader: DataLoader, device: torch.device) -> np.ndarray:
-    """Class probabilities, one row per photo."""
+def predict(
+    model: torch.nn.Module, loader: DataLoader, device: torch.device, mirror: bool = False
+) -> np.ndarray:
+    """Class probabilities, one row per photo. `mirror` averages with those of its mirror image."""
     model.eval()
-    chances = [model(to_input(images, device)).softmax(dim=1).cpu() for images, _ in loader]
+    chances = []
+    for images, _ in loader:
+        images = to_input(images, device)
+        views = [images, images.flip(3)] if mirror else [images]
+        chances.append(torch.stack([model(x).softmax(dim=1) for x in views]).mean(dim=0).cpu())
     return torch.cat(chances).numpy()
 
 
 def train_job(job: Job, config: dict, device: str) -> Result:
-    """Train one model from scratch and score it once."""
+    """Train one model and score it once."""
     start = time.perf_counter()
-    options, run, root = config["train"], config["runs"][job.run], config["data"]["root"]
+    options, root = run_options(job, config), config["data"]["root"]
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
     train_files, scored_files = job_files(job, config, splits)
     seed = config["seed"] + 100 * job.repeat + job.fold
@@ -116,10 +154,10 @@ def train_job(job: Job, config: dict, device: str) -> Result:
 
     size, batch_size = options["image_size"], options["batch_size"]
     learn = training_loader(
-        PhotoDataset(root, train_files, AUGMENT[run["augment"]](size, normalize=False)),
+        PhotoDataset(root, train_files, AUGMENT[options["augment"]](size, normalize=False)),
         train_files,
-        n_images=run.get("images", options["images"]),
-        balanced=run.get("balanced", False),
+        n_images=options["images"],
+        balanced=options.get("balanced", False),
         seed=seed,
         batch_size=batch_size,
         num_workers=options["workers"],
@@ -128,9 +166,9 @@ def train_job(job: Job, config: dict, device: str) -> Result:
         PhotoDataset(root, scored_files, eval_transform(size, normalize=False)),
         batch_size=batch_size,
     )
-    model = SmallCNN(**config["model"]).to(device, memory_format=torch.channels_last)
+    model = make_model(options, config).to(device, memory_format=torch.channels_last)
     losses, speed = fit(model, learn, options, torch.device(device))
-    chances = predict(model, score, torch.device(device))
+    chances = predict(model, score, torch.device(device), options.get("mirror", False))
 
     predictions = pd.DataFrame(chances, columns=list(PROBABILITY_COLUMNS))
     predictions.insert(0, "label", scored_files["label"].to_numpy())
@@ -200,7 +238,7 @@ def trial(jobs: Sequence[Job], config: dict, devices: Sequence[str]) -> float:
         run = result.job.run
         check_result(result, must_learn=not config["runs"][run].get("shuffle_labels"))
         around = max(0.0, result.seconds - images / result.images_per_second)
-        planned = config["runs"][run].get("images", config["train"]["images"])
+        planned = run_options(result.job, config)["images"]
         full = around + planned / result.images_per_second
         models = sum(job.run == run for job in jobs)
         hours += models * full / len(devices) / 3600
@@ -229,6 +267,19 @@ def save(results: Sequence[Result], order: Sequence[Job], out: Path) -> None:
     )
 
 
+def download_networks(jobs: Sequence[Job], config: dict) -> None:
+    """Get the pretrained networks once, so that the training processes find them on the disk."""
+    options = [run_options(job, config) for job in jobs]
+    wanted = {
+        (o["network"], o["image_size"])
+        for o in options
+        if "network" in o and o.get("pretrained", True)
+    }
+    for network, image_size in sorted(wanted):
+        load_body(network, image_size)
+        print(f"{network} is ready", flush=True)
+
+
 def describe(config: dict, devices: Sequence[str]) -> dict:
     """What is needed to repeat the training: code version, libraries, hardware and settings."""
     commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True)
@@ -236,6 +287,7 @@ def describe(config: dict, devices: Sequence[str]) -> dict:
         "commit": commit.stdout.strip(),
         "python": platform.python_version(),
         "torch": torch.__version__,
+        "timm": version("timm"),
         "devices": [torch.cuda.get_device_name(d) if d != "cpu" else "cpu" for d in devices],
         "config": config,
     }
@@ -260,6 +312,7 @@ def main(argv: list[str] | None = None) -> int:
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
     check_files(config["data"]["root"], splits)
     print(f"All {len(splits)} photos are the ones that the folds were made for.")
+    download_networks(jobs, config)
     print(f"{len(jobs)} models on {', '.join(devices)}", flush=True)
 
     if args.trial:

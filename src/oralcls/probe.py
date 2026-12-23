@@ -1,14 +1,15 @@
-"""Score DINOv2 features with a simple classifier. Runs on a CPU in a few minutes.
+"""Score the features of a pretrained network with a simple classifier. Works on a CPU.
 
     python -m oralcls.probe --data-root local_assets/Teeth_Dataset
 
-DINOv2 learned to describe images from millions of other photos, and nothing of it is trained here.
-A logistic regression learns the classes from its 768 numbers per photo. How strongly that model is
-held back is chosen with the other four folds of the same repeat, so the scored photos play no part
-in it.
+The network, such as DINOv2, learned to describe images from millions of other photos, and nothing
+of it is trained here. A logistic regression learns the classes from its numbers for every photo.
+How strongly that model is held back is chosen with the other four folds of the same repeat, so the
+scored photos play no part in it.
 
-Writes the predictions of two runs: `dinov2`, and `dinov2_shuffled` with random labels, which has to
-score like guessing. Needs timm (the `train` extra).
+Writes the predictions of two runs: the name in the `probe` section of the config, such as `dinov2`,
+and the same name with `_shuffled`, which has random labels and has to score like guessing. Needs
+timm (the `train` extra).
 """
 
 from __future__ import annotations
@@ -32,25 +33,27 @@ from oralcls.metrics import PROBABILITY_COLUMNS
 
 
 def photo_features(
-    images: Sequence[np.ndarray], model_name: str, size: int, batch_size: int = 16
+    images: Sequence[np.ndarray],
+    network: str,
+    size: int,
+    batch_size: int = 16,
+    device: str = "cpu",
 ) -> np.ndarray:
-    """Class token and mean patch of every photo, averaged with those of its mirror image."""
-    import timm
+    """The numbers of every photo, averaged with those of its mirror image."""
     import torch
 
     from oralcls.data.transforms import eval_transform
+    from oralcls.models.pretrained import describe_photos, load_body
 
-    model = timm.create_model(model_name, pretrained=True, num_classes=0, img_size=size).eval()
-    prepare = eval_transform(size, model.pretrained_cfg["mean"], model.pretrained_cfg["std"])
+    body = load_body(network, size).eval().to(device)
+    prepare = eval_transform(size)
     batches = []
     with torch.inference_mode():
         for start in range(0, len(images), batch_size):
             batch = [prepare(image=im)["image"] for im in images[start : start + batch_size]]
-            x = torch.from_numpy(np.stack(batch)).permute(0, 3, 1, 2)
-            tokens = model.forward_features(torch.cat([x, x.flip(3)]))
-            patches = tokens[:, model.num_prefix_tokens :].mean(dim=1)
-            both = torch.cat([tokens[:, 0], patches], dim=1)
-            batches.append(both.reshape(2, len(x), -1).mean(dim=0).numpy())
+            x = torch.from_numpy(np.stack(batch)).permute(0, 3, 1, 2).to(device)
+            both = describe_photos(body, torch.cat([x, x.flip(3)]))
+            batches.append(both.reshape(2, len(x), -1).mean(dim=0).cpu().numpy())
     return np.concatenate(batches)
 
 
@@ -95,10 +98,11 @@ def probe(
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Score DINOv2 features on the new folds.")
+    parser = argparse.ArgumentParser(description="Score pretrained features on the new folds.")
     parser.add_argument("--config", default="configs/train/baseline.yaml")
     parser.add_argument("--data-root", default=None, help="overrides data.root in the config")
-    parser.add_argument("--out", default="reports/predictions/dinov2.csv")
+    parser.add_argument("--out", default=None, help="default: reports/predictions/<name>.csv")
+    parser.add_argument("--device", default="cpu", help="for the network, e.g. cuda")
     args = parser.parse_args(argv)
 
     config = load_config(args.config)
@@ -108,16 +112,17 @@ def main(argv: list[str] | None = None) -> int:
     root = Path(args.data_root or data["root"])
     check_files(root, photos)
     images = [read_rgb(root / path) for path in photos["path"]]
-    features = photo_features(images, options["model"], options["image_size"])
-    print(f"{features.shape[1]} features of {len(photos)} photos", flush=True)
+    name = options["name"]
+    features = photo_features(images, options["network"], options["image_size"], device=args.device)
+    print(f"{name}: {features.shape[1]} features of {len(photos)} photos", flush=True)
 
     random = photos.assign(label=shuffle_labels(photos, config["seed"]))
     tables = []
-    for name, labelled in (("dinov2", photos), ("dinov2_shuffled", random)):
-        table, chosen = probe(name, labelled, features, options["C"])
+    for run, labelled in ((name, photos), (f"{name}_shuffled", random)):
+        table, chosen = probe(run, labelled, features, options["C"])
         tables.append(table)
-        print(f"{name}: C chosen {dict(sorted(chosen.items()))}", flush=True)
-    out = Path(args.out)
+        print(f"{run}: C chosen {dict(sorted(chosen.items()))}", flush=True)
+    out = Path(args.out or f"reports/predictions/{name}.csv")
     out.parent.mkdir(parents=True, exist_ok=True)
     pd.concat(tables).to_csv(out, index=False, float_format="%.5f", lineterminator="\n")
     print(f"written to {out}")

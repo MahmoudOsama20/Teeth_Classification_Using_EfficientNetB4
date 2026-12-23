@@ -27,7 +27,9 @@ def new_fold_runs(config: dict) -> list[str]:
     return [name for name, run in config["runs"].items() if run["files"] != "old_folders"]
 
 
-def test_every_photo_is_scored_once_per_repeat_by_a_model_that_never_saw_the_person(config, splits):
+@pytest.mark.parametrize("name", ["baseline", "models"])
+def test_every_photo_is_scored_once_per_repeat_by_a_model_that_never_saw_the_person(name, splits):
+    config = load_config(ROOT / f"configs/train/{name}.yaml")
     photos = sorted(splits[splits["use_for_scoring"]]["path"])
     for run in new_fold_runs(config):
         scored = {}
@@ -83,6 +85,13 @@ def test_shuffled_labels_stay_together_per_person(splits):
     people = [f.drop_duplicates("group_id")["label"] for f in (files, shuffled)]
     assert Counter(people[0]) == Counter(people[1])
     assert (people[0] == people[1]).mean() < 0.3
+
+
+def test_a_training_that_is_cut_off_leaves_complete_repeats(config):
+    jobs = list_jobs(config)
+    assert [job.repeat for job in jobs] == sorted(job.repeat for job in jobs)
+    assert len(jobs) == len(set(jobs)) == 3 + 5 + 25 + 5
+    assert list_jobs(config, ["leak_removed"]) == [Job("leak_removed", 0, f) for f in range(5)]
 
 
 def test_unknown_runs_and_options_are_refused(config, splits):

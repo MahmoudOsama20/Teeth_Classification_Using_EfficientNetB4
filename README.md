@@ -53,7 +53,7 @@ about half of the cancer photos at one false alarm in ten. Details: [baseline](r
 | 0. Foundations and repo cleanup | ✅ done |
 | 1. Data audit and leakage-free splits | ✅ done |
 | 2. Honest baseline (PyTorch) | ✅ done |
-| 3. Model development (pretrained sweep, CV, distillation) | ⏳ next |
+| 3. Model development (pretrained networks, one picked for the app) | ⏳ in progress |
 | 4. Evaluation and calibration | ⬜ |
 | 5. Explainability (Grad-CAM) | ⬜ |
 | 6. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
@@ -68,13 +68,13 @@ about half of the cancer photos at one false alarm in ten. Details: [baseline](r
 
 ```
 configs/            data.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
-src/oralcls/        the Python package (data/, models/, jobs, train, probe, metrics, report, ...)
+src/oralcls/        the Python package (data/, models/, jobs, train, probe, metrics, compare, ...)
 app/                FastAPI + Gradio app (Phase 8)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline predictions and figures
+reports/            data audit, baseline, predictions of every model and figures
 docker/             Dockerfile (Phase 9)
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -96,8 +96,15 @@ python -m oralcls.probe --data-root local_assets/Teeth_Dataset   # DINOv2 featur
 python -m oralcls.train --data-root local_assets/Teeth_Dataset   # small CNNs, about 3 hours on 2× T4
 python -m oralcls.report                                         # tables from reports/predictions/
 ```
-Any setting of `configs/train/baseline.yaml` can be changed on the command line, for example
-`train.images=1000`. Add `--trial` to `oralcls.train` for a quick check and a time estimate.
+
+**Stronger models (Phase 3), the same way:**
+```bash
+python -m oralcls.probe --config configs/train/models.yaml --data-root local_assets/Teeth_Dataset
+python -m oralcls.train --config configs/train/models.yaml --data-root local_assets/Teeth_Dataset
+python -m oralcls.compare                                        # compares them and picks one
+```
+Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
+`--trial` to `oralcls.train` for a quick check and a time estimate.
 
 **Kaggle (2× T4):** import `notebooks/kaggle_launcher.ipynb` and follow the steps at its top. It
 clones this repo, runs a short trial and then the full training.

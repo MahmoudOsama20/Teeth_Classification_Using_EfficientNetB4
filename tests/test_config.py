@@ -14,6 +14,12 @@ def test_baseline_inherits_data_config():
     assert "_base_" not in cfg
 
 
+def test_the_random_label_run_repeats_the_recipe_of_the_real_one():
+    runs = load_config(ROOT / "configs/train/models.yaml")["runs"]
+    real, random = runs["dinov2_small_tuned"], runs["dinov2_small_tuned_shuffled"]
+    assert random == {**real, "shuffle_labels": True, "repeats": 1}
+
+
 def test_dotted_overrides_are_typed():
     cfg = load_config(
         ROOT / "configs/train/baseline.yaml",
