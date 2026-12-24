@@ -44,18 +44,27 @@ these numbers are in [`reports/data_audit.md`](reports/data_audit.md).
 - No dentist has checked the labels. 19 photos look out of place to a non-specialist and are listed in
   the audit report. Their labels were not changed.
 
-## Photos from other sources, only for testing
+## Photos from other sources
 
-The model for the app is tested on two collections that other teams published. Nothing is trained on
-them, and none of their photos is in this repository.
+Other teams published these collections. None of their photos is in this repository.
 
-| Collection | Photos | Published by | Licence |
-|---|---|---|---|
-| [BMIOCD](https://data.mendeley.com/datasets/x4rkbb9zbk) | 330 files of confirmed oral cancer and 470 without cancer (ulcers, benign tumours, cysts, healthy mouths), from Bangladesh. They show only 45 mouths, see below | Laila, Rahman and Islam, 2026, [doi:10.17632/x4rkbb9zbk.1](https://doi.org/10.17632/x4rkbb9zbk.1) | CC BY 4.0 |
-| [OralTriD](https://zenodo.org/records/15702341) | 293 of oral lichen planus, 227 of benign ulcers and 288 of leukoplakia, which is not one of our classes | Cheng et al., 2025, [doi:10.5281/zenodo.15702341](https://doi.org/10.5281/zenodo.15702341) | CC BY 4.0 |
+| Collection | Used for | Photos | Published by | Licence |
+|---|---|---|---|---|
+| [BMIOCD](https://data.mendeley.com/datasets/x4rkbb9zbk) | Testing only | 330 files of confirmed oral cancer and 470 without cancer (ulcers, benign tumours, cysts, healthy mouths), from Bangladesh. They show only 45 mouths, see below | Laila, Rahman and Islam, 2026, [doi:10.17632/x4rkbb9zbk.1](https://doi.org/10.17632/x4rkbb9zbk.1) | CC BY 4.0 |
+| [OralTriD](https://zenodo.org/records/15702341) | Testing in Phase 4. Since Phase 5, the ulcers and lichen planus also for training | 293 of oral lichen planus, 227 of benign ulcers and 288 of leukoplakia, which is not one of our classes, from two hospitals in Shanghai | Cheng et al., 2025, [doi:10.5281/zenodo.15702341](https://doi.org/10.5281/zenodo.15702341) | CC BY 4.0 |
+| [Autooral](https://github.com/wurenkai/HF-UNet-and-Autooral-dataset) | Testing only | 420 of ulcers from 80 people, 16 of the photos cancerous. The article names a hospital in Nanjing in one place and one in Shanghai in another, neither of them one of OralTriD's | Jiang et al., 2024, [doi:10.1038/s41598-024-69125-9](https://doi.org/10.1038/s41598-024-69125-9) | Not stated for the photos |
 
 Some of our own photos come from websites, so a photo could be in both. Such photos would be found by
-matching (`oralcls.outside`) and wouldn't count in the test. There are none.
+matching (`oralcls.outside`) and wouldn't count in the test. There are none in BMIOCD and OralTriD.
+
+**What the photos of OralTriD teach.** The lichen planus photos count as OLP. The benign ulcers are canker sores
+and injuries, and nothing says which is which. So they only teach "this is not cancer" and get none of the
+seven classes. The leukoplakia photos are never used for training.
+
+**Which photos of OralTriD belong together.** The collection doesn't say which photos show the same person.
+Matching alone misses most of them: it finds 80 of the 888 pairs of photos from the same day. So photos from the
+same day, or with close numbers in their original names, stay in one fold too (`splits/oraltrid.csv`). For 40 of
+the 227 ulcers neither is known.
 
 **Count the mouths in BMIOCD, not the files.** It is described as 800 original photos from four institutions.
 The matching shows about 50 photos of 45 mouths, each there 13 to 19 times: turned, mirrored or stretched.

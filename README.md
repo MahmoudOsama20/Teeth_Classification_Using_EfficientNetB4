@@ -56,7 +56,8 @@ teams. The rules were fixed before any of these photos was opened.
 - **Cancer (BMIOCD, Bangladesh):** a cancer photo gets a higher cancer score than another photo in 91% of the
   cases (range 83 to 97), against 89% on our own photos. The app needed at least 75% to go on. It was an easy
   test: the collection shows only 45 mouths, and most of those without cancer have no visible sore.
-- **Harmless ulcers (OralTriD):** 49% of them set off the cancer alarm. This is the biggest weakness.
+- **Harmless ulcers (OralTriD):** 49% of them set off the cancer alarm. This is the biggest weakness, and
+  Phase 5 works on it: a new model also learns from these ulcers and is tested on photos from two other places.
 - **Lichen planus (OralTriD):** recognised in 78% of the photos.
 
 Blurry, sideways and heavily compressed photos hurt, dark ones hardly. Details:
@@ -71,27 +72,28 @@ Blurry, sideways and heavily compressed photos hurt, dark ones hardly. Details:
 | 2. Honest baseline (PyTorch) | ✅ done |
 | 3. Model development (pretrained networks, one picked for the app) | ✅ done |
 | 4. Evaluation and calibration | ✅ done |
-| 5. Explainability (Grad-CAM) | ⬜ |
-| 6. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
-| 7. Optimization and ONNX export | ⬜ |
-| 8. FastAPI + Gradio app | ⬜ |
-| 9. Docker, tests, CI/CD | ⬜ |
-| 10. Deployment (HF Spaces + Docker Hub) | ⬜ |
-| 11. Monitoring and improvement loop | ⬜ |
-| 12. Documentation and launch | ⬜ |
+| 5. Fewer false cancer alarms | 🔄 in progress |
+| 6. Explainability (Grad-CAM) | ⬜ |
+| 7. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
+| 8. Optimization and ONNX export | ⬜ |
+| 9. FastAPI + Gradio app | ⬜ |
+| 10. Docker, tests, CI/CD | ⬜ |
+| 11. Deployment (HF Spaces + Docker Hub) | ⬜ |
+| 12. Monitoring and improvement loop | ⬜ |
+| 13. Documentation and launch | ⬜ |
 
 ## Repository layout
 
 ```
 configs/            data.yaml, app.yaml, outside.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
 src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, ...)
-app/                FastAPI + Gradio app (Phase 8)
+app/                FastAPI + Gradio app (Phase 9)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
 reports/            data audit, baseline, models, evaluation, predictions of every model and figures
-docker/             Dockerfile (Phase 9)
+docker/             Dockerfile (Phase 10)
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
 
@@ -137,19 +139,33 @@ python -m oralcls.outside bmiocd --zip "Dataset 1.zip" --model outputs/evaluatio
 # all tables
 python -m oralcls.evaluation
 ```
+
+**Fewer false cancer alarms (Phase 5):**
+```bash
+# small copies of the photos of OralTriD, see configs/outside.yaml for the download
+python -m oralcls.data.extra --zip OralTriD.zip extra.folder=local_assets/oraltrid
+# the same recipe, also with harmless ulcers and lichen planus from there, 25 minutes on 2× T4
+python -m oralcls.train --config configs/train/ulcers.yaml --data-root local_assets/Teeth_Dataset extra.folder=local_assets/oraltrid
+# a new model for the app
+python -m oralcls.app_model --config configs/train/ulcers.yaml --data-root local_assets/Teeth_Dataset extra.folder=local_assets/oraltrid
+# asked about photos from other places, without those that it learned from
+python -m oralcls.outside bmiocd --zip "Dataset 1.zip" --model outputs/ulcers/app --data-root local_assets/Teeth_Dataset --learned local_assets/oraltrid/training --out reports/predictions/ulcers/outside
+# whether it replaces the current one, by four rules that were fixed before the training
+python -m oralcls.decision
+```
 Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
 `--trial` to `oralcls.train` for a quick check and a time estimate.
 
-**Kaggle (2× T4):** import `notebooks/kaggle_launcher.ipynb` (training) or
-`notebooks/kaggle_evaluation.ipynb` (test of the picked model) and follow the steps at the top. Both
-clone this repo and run a short trial first.
+**Kaggle (2× T4):** import `notebooks/kaggle_launcher.ipynb` (training),
+`notebooks/kaggle_evaluation.ipynb` (test of the picked model) or `notebooks/kaggle_ulcers.ipynb` (fewer
+false alarms) and follow the steps at the top. They clone this repo and run a short trial first.
 
 ## Data
 
 The data is **not stored in git**. It lives as a Kaggle dataset (`teeth-dataset`) and locally in
 `local_assets/` (git-ignored). Source: the MOD dataset (Rashid et al., 2024). Read the
 [data card](DATA_CARD.md) before using it: the photo rights are unclear, so no dataset photo is shown
-in this repo. The data card also credits the two outside collections that the model is tested on.
+in this repo. The data card also credits the outside collections.
 
 ## Repo history cleanup (optional, do once)
 

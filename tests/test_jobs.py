@@ -7,17 +7,21 @@ import pandas as pd
 import pytest
 
 from oralcls.config import load_config
-from oralcls.constants import CLASS_NAMES
+from oralcls.constants import CLASS_NAMES, NOT_CANCER
 from oralcls.jobs import (
     Job,
+    add_extra,
     all_photos,
+    extra_files,
     job_files,
     list_jobs,
+    load_extra,
     sampling_weights,
     shuffle_labels,
 )
 
 ROOT = Path(__file__).parents[1]
+EXTRA = (ROOT / "splits/oraltrid.csv").as_posix()
 
 
 @pytest.fixture(scope="module")
@@ -34,7 +38,7 @@ def new_fold_runs(config: dict) -> list[str]:
     return [name for name, run in config["runs"].items() if run["files"] != "old_folders"]
 
 
-@pytest.mark.parametrize("name", ["baseline", "models", "evaluation"])
+@pytest.mark.parametrize("name", ["baseline", "models", "evaluation", "ulcers"])
 def test_every_photo_is_scored_once_per_repeat_by_a_model_that_never_saw_the_person(name, splits):
     config = load_config(ROOT / f"configs/train/{name}.yaml")
     photos = sorted(splits[splits["use_for_scoring"]]["path"])
@@ -130,3 +134,74 @@ def test_the_app_model_learns_from_every_real_photo(splits):
     assert (files["drop_reason"] == "").all()
     scored = splits[splits["use_for_scoring"]]
     assert set(scored["photo_id"]) == set(files["photo_id"])
+
+
+# --- photos of another collection -------------------------------------------------------------
+
+
+@pytest.fixture(scope="module")
+def ulcers() -> dict:
+    return load_config(ROOT / "configs/train/ulcers.yaml", [f"extra.splits_csv={EXTRA}"])
+
+
+@pytest.fixture(scope="module")
+def extra(ulcers) -> pd.DataFrame:
+    return load_extra(ulcers)
+
+
+def test_the_recipe_with_ulcers_only_has_more_photos():
+    models = load_config(ROOT / "configs/train/models.yaml")
+    config = load_config(ROOT / "configs/train/ulcers.yaml")
+    old, new = models["runs"]["dinov2_small_tuned"], config["runs"][config["picked"]]
+    assert {k: v for k, v in new.items() if k not in ("extra", "images")} == old
+    same = ("seed", "data", "train")
+    assert {k: config[k] for k in same} == {k: models[k] for k in same}
+    # Eight kinds of photos instead of seven, in full batches, and none is seen less often.
+    batch = config["train"]["batch_size"]
+    assert new["images"] % batch == 0
+    assert 0 <= new["images"] - config["train"]["images"] * 8 / 7 < batch
+    assert len(list_jobs(config)) == 25
+
+
+def test_no_model_is_asked_about_an_extra_photo_it_could_know(ulcers, extra):
+    for repeat in range(ulcers["data"]["n_repeats"]):
+        asked = []
+        for fold in range(ulcers["data"]["n_folds"]):
+            train, scored = extra_files(Job("dinov2_small_ulcers", repeat, fold), extra)
+            assert not set(train["group_id"]) & set(scored["group_id"])
+            assert set(train["kind"]) == {"Benign ulcers", "Lichen planus"}
+            assert set(scored["kind"]) == {"Benign ulcers", "Lichen planus", "Leukoplakia"}
+            asked += scored["file"].tolist()
+        assert sorted(asked) == sorted(extra["file"])
+
+
+def test_the_extra_photos_teach_what_the_config_says(extra):
+    taught = extra.groupby("kind")["label"].agg(lambda labels: set(labels.dropna()))
+    expected = {"Benign ulcers": {NOT_CANCER}, "Lichen planus": {"OLP"}, "Leukoplakia": set()}
+    assert taught.to_dict() == expected
+    assert extra["path"].str.contains("training").all()
+    assert extra["scoring_path"].str.contains("scoring").all()
+    assert extra["path"].is_unique and extra["scoring_path"].is_unique
+
+
+def test_a_kind_of_photo_that_is_not_there_is_refused(ulcers):
+    labels = {**ulcers["extra"]["labels"], "Ulcer": "CaS"}
+    with pytest.raises(ValueError, match=r"No photos of these kinds: \['Ulcer'\]"):
+        load_extra({"extra": {**ulcers["extra"], "labels": labels}})
+
+
+def test_every_kind_is_drawn_equally_often_also_with_two_sources(ulcers, extra, splits):
+    job = Job("dinov2_small_ulcers", 0, 0)
+    own, _ = job_files(job, ulcers, splits)
+    learned, _ = extra_files(job, extra)
+    files = add_extra(own, learned)
+    drawn = files.assign(weight=sampling_weights(files))
+    kinds = drawn.groupby("label")["weight"].sum()
+    assert kinds.to_dict() == pytest.approx(dict.fromkeys([*CLASS_NAMES, NOT_CANCER], 1 / 8))
+    halves = drawn[drawn["label"] == "OLP"].groupby("source")["weight"].sum()
+    assert halves.to_dict() == pytest.approx({"own": 1 / 16, "extra": 1 / 16})
+    # Within a source, every photo of a class counts the same.
+    photos = drawn.groupby(["label", "source", "photo_id"])["weight"].sum().groupby(level=[0, 1])
+    assert (photos.max() / photos.min()).max() < 1.0001
+    # Our own files alone are drawn like before.
+    assert (sampling_weights(own.assign(source="own")) == sampling_weights(own)).all()

@@ -10,6 +10,7 @@ The full training writes to `outputs/<experiment>/`: `predictions.csv` with one 
 and model, `loss.csv` and `info.json`. The number of images a model trains on is fixed in the
 config, and it is scored once, at the end, so nothing is chosen by looking at the scored photos.
 Runs with the option `changes` also write `changed/<kind>.csv`, with the same photos made worse.
+Runs with the option `extra` also write `extra.csv`, with held-out photos of another collection.
 """
 
 from __future__ import annotations
@@ -35,11 +36,12 @@ import torch
 from torch.utils.data import DataLoader
 
 from oralcls.config import load_config
+from oralcls.constants import LABEL_TO_INDEX, MALIGNANT_INDICES, NOT_CANCER, NUM_CLASSES
 from oralcls.data.changes import CHANGES
 from oralcls.data.dataset import PhotoDataset, scoring_loader, to_input, training_loader
 from oralcls.data.index import check_files
 from oralcls.data.transforms import eval_transform, train_transform, v1_transform
-from oralcls.jobs import Job, job_files, list_jobs
+from oralcls.jobs import Job, add_extra, extra_files, job_files, list_jobs, load_extra
 from oralcls.metrics import PROBABILITY_COLUMNS
 from oralcls.models.pretrained import PretrainedClassifier, learning_rate_groups, load_body
 from oralcls.models.small_cnn import SmallCNN
@@ -58,6 +60,7 @@ class Result:
     images_per_second: float
     seconds: float  # the whole job, with loading and scoring
     changed: pd.DataFrame | None = None  # like `predictions`, with the name of the change as run
+    extra: pd.DataFrame | None = None  # for the held-out photos of the other collection
 
 
 # --- one model --------------------------------------------------------------------------------
@@ -98,6 +101,23 @@ def weight_groups(model: torch.nn.Module, options: dict) -> list[dict]:
     return [{"params": list(model.parameters()), "lr": options["lr"]}]
 
 
+def loss_with_not_cancer(
+    scores: torch.Tensor, labels: torch.Tensor, label_smoothing: float = 0.0
+) -> torch.Tensor:
+    """Cross-entropy that also understands the label `NOT_CANCER`.
+
+    For such a photo, every class without cancer is right: only what they get together counts. For
+    the other labels this is the usual cross-entropy.
+    """
+    # Which classes (columns) are right for every label (rows).
+    right = torch.eye(len(LABEL_TO_INDEX), NUM_CLASSES, dtype=torch.bool, device=scores.device)
+    right[LABEL_TO_INDEX[NOT_CANCER]] = True
+    right[LABEL_TO_INDEX[NOT_CANCER], list(MALIGNANT_INDICES)] = False
+    logs = scores.float().log_softmax(dim=1)
+    together = logs.masked_fill(~right[labels], -torch.inf).logsumexp(dim=1)
+    return -((1 - label_smoothing) * together + label_smoothing * logs.mean(dim=1)).mean()
+
+
 def fit(
     model: torch.nn.Module, loader: DataLoader, options: dict, device: torch.device
 ) -> tuple[list[float], float]:
@@ -106,6 +126,7 @@ def fit(
         weight_groups(model, options), weight_decay=options["weight_decay"]
     )
     smoothing = options.get("label_smoothing", 0.0)
+    loss_of = loss_with_not_cancer if options.get("extra") else torch.nn.functional.cross_entropy
     schedule = torch.optim.lr_scheduler.LambdaLR(
         optimizer, partial(learning_rate, steps=len(loader), warmup=options["warmup"])
     )
@@ -116,9 +137,7 @@ def fit(
     for images, labels in loader:
         images, labels = to_input(images, device), labels.to(device, non_blocking=True)
         with torch.autocast(device.type, torch.float16, enabled=half_precision):
-            loss = torch.nn.functional.cross_entropy(
-                model(images), labels, label_smoothing=smoothing
-            )
+            loss = loss_of(model(images), labels, label_smoothing=smoothing)
         optimizer.zero_grad(set_to_none=True)
         scaler.scale(loss).backward()
         scaler.step(optimizer)
@@ -173,32 +192,39 @@ def train_job(job: Job, config: dict, device: str) -> Result:
     options = run_options(job, config)
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
     train_files, scored_files = job_files(job, config, splits)
+    if options.get("extra"):
+        learned, held_out = extra_files(job, load_extra(config))
+        train_files = add_extra(train_files, learned)
     seed = config["seed"] + 100 * job.repeat + job.fold
     model, losses, speed = train_model(train_files, options, config, seed, device)
 
     prepare = eval_transform(options["image_size"], normalize=False)
-    photos = PhotoDataset(config["data"]["root"], scored_files, prepare)
 
-    def score(dataset: PhotoDataset, run: str) -> pd.DataFrame:
+    def score(dataset: PhotoDataset, about: pd.DataFrame, run: str) -> pd.DataFrame:
+        """One row per photo: the job, the columns of `about` and the probabilities."""
         loader = scoring_loader(dataset, batch_size=options["batch_size"])
         chances = predict(model, loader, torch.device(device), options.get("mirror", False))
-        table = pd.DataFrame(chances, columns=list(PROBABILITY_COLUMNS))
-        table.insert(0, "label", scored_files["label"].to_numpy())
-        table.insert(0, "path", scored_files["path"].to_numpy())
-        table.insert(0, "fold", job.fold)
-        table.insert(0, "repeat", job.repeat)
-        table.insert(0, "run", run)
+        table = about.reset_index(drop=True)
+        table[list(PROBABILITY_COLUMNS)] = chances
+        for name, value in (("fold", job.fold), ("repeat", job.repeat), ("run", run)):
+            table.insert(0, name, value)
         return table
 
-    predictions, changed = score(photos, job.run), None
+    photos = PhotoDataset(config["data"]["root"], scored_files, prepare)
+    about = scored_files[["path", "label"]]
+    predictions, changed, extra = score(photos, about, job.run), None, None
     if options.get("changes"):
         tables = []
         for name, change in CHANGES.items():
             worse = copy.copy(photos)
             worse.images = [change(image) for image in photos.images]
-            tables.append(score(worse, name))
+            tables.append(score(worse, about, name))
         changed = pd.concat(tables)
-    return Result(job, predictions, losses, speed, time.perf_counter() - start, changed)
+    if options.get("extra"):
+        copies = held_out.assign(path=held_out["scoring_path"])
+        photos = PhotoDataset(config["extra"]["folder"], copies, prepare)
+        extra = score(photos, held_out[["file", "kind"]], job.run)
+    return Result(job, predictions, losses, speed, time.perf_counter() - start, changed, extra)
 
 
 # --- all models -------------------------------------------------------------------------------
@@ -289,6 +315,10 @@ def save(results: Sequence[Result], order: Sequence[Job], out: Path) -> None:
                 float_format="%.4f",
                 lineterminator="\n",
             )
+    if tables := [r.extra for r in ready if r.extra is not None]:
+        pd.concat(tables).to_csv(
+            out / "extra.csv", index=False, float_format="%.5f", lineterminator="\n"
+        )
     curves = [
         {"run": r.job.run, "repeat": r.job.repeat, "fold": r.job.fold, "part": i + 1, "loss": part}
         for r in ready

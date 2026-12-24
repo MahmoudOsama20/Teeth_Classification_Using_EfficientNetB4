@@ -18,7 +18,7 @@ from torch.utils.data import (
     get_worker_info,
 )
 
-from oralcls.constants import CODE_TO_INDEX
+from oralcls.constants import LABEL_TO_INDEX
 from oralcls.data.dedup import read_rgb
 from oralcls.data.transforms import IMAGENET_MEAN, IMAGENET_STD
 from oralcls.jobs import sampling_weights
@@ -33,7 +33,7 @@ class PhotoDataset(Dataset):
     def __init__(self, root: str | Path, files: pd.DataFrame, transform: Callable) -> None:
         with ThreadPoolExecutor(8) as pool:
             self.images = list(pool.map(lambda path: read_rgb(Path(root) / path), files["path"]))
-        self.labels = files["label"].map(CODE_TO_INDEX).tolist()
+        self.labels = files["label"].map(LABEL_TO_INDEX).tolist()
         self.transform = transform
 
     def __len__(self) -> int:

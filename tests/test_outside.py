@@ -1,6 +1,7 @@
 """Checks how photos from other sources are read, and that photos we already have are found."""
 
 import hashlib
+import io
 import zipfile
 from pathlib import Path
 
@@ -88,6 +89,62 @@ def test_every_photo_has_exactly_one_kind():
         outside.list_photos(names[:4], kinds)
 
 
+def excel(rows: list[dict]) -> bytes:
+    data = io.BytesIO()
+    pd.DataFrame(rows).to_excel(data, index=False)
+    return data.getvalue()
+
+
+def test_kinds_can_come_from_excel_tables(tmp_path):
+    pytest.importorskip("openpyxl")
+    kinds = {"Cancer": "Cancerous Ulcers", "Mild": "Mild aphthous ulcers"}
+    row = {"Patient ID": "1", "Image Number": "0000", "Cancerous Ulcers": "1"}
+    row["Mild aphthous ulcers "] = "0"  # with a space at the end, like in many such files
+    other = {**row, "Image Number": "0001", "Cancerous Ulcers": "0", "Mild aphthous ulcers ": "1"}
+    files = {
+        "set/train.xlsx": excel(
+            [row, {**other, "Patient ID": "2"}, {**other, "Image Number": "2"}]
+        ),
+        "set/test.xlsx": excel([other]),
+        "set/Train/": b"",
+        "set/Train/0000.png": b"",
+        "set/Train/0001.png": b"",
+        "set/Train/2.png": b"",
+        "set/Test/0001.png": b"",
+        "set/masks/0001.png": b"",
+    }
+    tables = {"set/Train": "set/train.xlsx", "set/Test": "set/test.xlsx"}
+
+    def listed(files: dict[str, bytes]) -> pd.DataFrame:
+        with zipfile.ZipFile(tmp_path / "tables.zip", "w") as archive:
+            for name, data in files.items():
+                archive.writestr(name, data)
+        with zipfile.ZipFile(tmp_path / "tables.zip") as archive:
+            return outside.list_from_tables(archive, tables, kinds)
+
+    assert listed(files).to_numpy().tolist() == [
+        ["set/Test/0001.png", "Mild", "set/Test/1"],  # person 1 of another table is somebody else
+        ["set/Train/0000.png", "Cancer", "set/Train/1"],
+        ["set/Train/0001.png", "Mild", "set/Train/2"],
+        ["set/Train/2.png", "Mild", "set/Train/1"],
+    ]
+    with pytest.raises(ValueError, match="exactly the photos"):
+        listed({**files, "set/Train/0003.png": b""})
+    both = excel([{**row, "Mild aphthous ulcers ": "1"}])
+    with pytest.raises(ValueError, match="exactly one kind"):
+        listed({**files, "set/test.xlsx": both})
+
+
+def test_autooral_is_not_opened_before_its_file_is_known(tmp_path):
+    collection = load_config(ROOT / "configs/outside.yaml")["outside"]["autooral"]
+    if collection["checksum"] is None:
+        zip_with(tmp_path / "photos.zip", {"a.png": texture(0)})
+        with pytest.raises(ValueError, match="no checksum"):
+            outside.check_zip(tmp_path / "photos.zip", collection["checksum"])
+    assert "Cancer" in collection["photos"]
+    assert len(collection["tables"]) == 3
+
+
 def test_photos_become_squares_like_those_of_the_dataset(tmp_path):
     wide = np.zeros((300, 900, 3), np.uint8)
     wide[:, :300] = (200, 30, 60)
@@ -127,6 +184,11 @@ def test_photos_that_we_already_have_are_found(no_network):
     assert marked["twin"].tolist() == ["mc_4", "", "mc_1", "", ""]
     # The second and the last outside photo show the same, so they count as one person.
     assert marked["group_id"].tolist() == ["a", "b", "c", "d", "b"]
+    # Photos of the same person belong together too, also if they show something else.
+    known = photos.assign(person=["1", "2", "1", "3", "3"])
+    marked = outside.mark_matches(known, images, [f"mc_{i}" for i in range(6)], own, MATCH, "cpu")
+    assert marked["group_id"].tolist() == ["a", "b", "a", "b", "b"]
+    assert "person" not in marked
 
 
 def test_one_command_saves_the_answers(no_network, tmp_path, monkeypatch, capsys):
@@ -166,10 +228,20 @@ def test_one_command_saves_the_answers(no_network, tmp_path, monkeypatch, capsys
     arguments = ["made_up", "--zip", str(tmp_path / "photos.zip"), "--out", str(tmp_path / "out")]
     arguments += ["--model", str(tmp_path / "model"), "--config", str(tmp_path / "config.yaml")]
     assert outside.main(arguments) == 0
-    assert "1 of 3 photos are also in our own collection" in capsys.readouterr().out
+    assert "1 of 3 photos are also among the 3 to learn from" in capsys.readouterr().out
     saved = pd.read_csv(tmp_path / "out" / "made_up.csv", keep_default_na=False)
     assert saved["file"].tolist() == sorted(images)
     assert saved["kind"].tolist() == ["No cancer", "Cancer", "Cancer"]
     assert saved["twin"].tolist() == ["", "a_2", ""]
     chances = saved[list(PROBABILITY_COLUMNS)].to_numpy()
     np.testing.assert_allclose(chances, 1 / len(CLASS_NAMES), atol=1e-4)  # it learned nothing yet
+
+    # The photos of another collection that the model learned from don't count either.
+    (tmp_path / "learned").mkdir()
+    with pytest.raises(ValueError, match="No JPEG files"):
+        outside.main([*arguments, "--learned", str(tmp_path / "learned")])
+    cv2.imwrite(str(tmp_path / "learned" / "OBU-n7.jpg"), texture(10)[:, :, ::-1])
+    assert outside.main([*arguments, "--learned", str(tmp_path / "learned")]) == 0
+    assert "2 of 3 photos are also among the 4 to learn from" in capsys.readouterr().out
+    saved = pd.read_csv(tmp_path / "out" / "made_up.csv", keep_default_na=False)
+    assert saved["twin"].tolist() == ["OBU-n7", "a_2", ""]

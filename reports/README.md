@@ -11,6 +11,6 @@
   same models for the photos as they are in `unchanged.csv`. `predictions/outside/` holds the answers for photos
   from other collections. Both are for `python -m oralcls.evaluation`.
 - `figures/`: charts without dataset photos. Figures that show photos stay local, in `local_assets/`.
-- Later: explainability (Phase 5).
+- Later: fewer false cancer alarms (Phase 5) and explainability (Phase 6).
 
 Other CSV files here are git-ignored.

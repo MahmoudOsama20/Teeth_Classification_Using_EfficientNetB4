@@ -1,4 +1,5 @@
-# Photos from other sources, only to test the app's model. They are never used for training.
+# Photos from other sources, to test the app's model. Since Phase 5, the ulcers and the lichen planus
+# photos of OralTriD are also used for training, see configs/train/ulcers.yaml. The rest never is.
 #   python -m oralcls.outside oraltrid --zip OralTriD.zip --model outputs/evaluation/app
 _base_: app.yaml
 
@@ -22,6 +23,21 @@ outside:
     right_answers:                                # leukoplakia is not one of our classes
       Lichen planus: OLP
       Benign ulcers: CaS                          # the closest class, but not every one is a CaS
+
+  autooral:
+    title: Autooral
+    page: https://github.com/wurenkai/HF-UNet-and-Autooral-dataset   # `Autooral_dataset.zip`, 33 MB
+    checksum: null                                # added after the training, with the download
+    tables:                                       # the table that describes the photos of a folder
+      Autooral_dataset/Train/data_train: Autooral_dataset/Training Set disease classification.xlsx
+      Autooral_dataset/Val/data_val: Autooral_dataset/Validation Set Disease Classification.xlsx
+      Autooral_dataset/Test/data_test: Autooral_dataset/Test Set Disease Classification.xlsx
+    photos:                                       # the column of every kind in these tables
+      Cancer: Cancerous Ulcers
+      Injuries: Traumatic Ulcers and Traumatic Blood Blisters
+      Herpes-like canker sores: Herpes-like Aphthous Ulcers
+      Mild canker sores: Mild aphthous ulcers
+      Severe canker sores: Severe aphthous ulcers
 
 match:                         # which outside photos show the same as another photo
   network: vit_small_patch14_dinov2.lvd142m

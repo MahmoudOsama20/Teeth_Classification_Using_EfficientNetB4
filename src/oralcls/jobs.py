@@ -11,6 +11,8 @@ The `runs` section of a config describes the runs. The options of a run:
 - `balanced`: draw every class equally often, and every photo of a class equally often.
 - `shuffle_labels`: give people random labels. Such a run must score like guessing.
 - `changes`: also score the held-out photos as bad phone photos, see `oralcls.data.changes`.
+- `extra`: also learn from the photos of another collection. The `extra` section of the config says
+  which ones, and what each kind of photo teaches.
 
 A run can also set any option of the `train` section for itself, such as `images` or `lr`. If the
 config names a `picked` run, only that one is trained by default.
@@ -20,6 +22,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass
+from pathlib import Path, PurePosixPath
 
 import numpy as np
 import pandas as pd
@@ -94,9 +97,50 @@ def all_photos(splits: pd.DataFrame) -> pd.DataFrame:
     return splits[(splits["drop_reason"] == "") & splits["is_original"]]
 
 
+def load_extra(config: dict) -> pd.DataFrame:
+    """The photos of the other collection, with their folds and the small copies to use.
+
+    `path` is the copy to learn from and `scoring_path` the one to be scored on, both made by
+    `oralcls.data.extra`. The label is missing if a kind of photo is not for learning.
+    """
+    extra = config["extra"]
+    photos = pd.read_csv(extra["splits_csv"], keep_default_na=False)
+    if unknown := set(extra["labels"]) - set(photos["kind"]):
+        raise ValueError(f"No photos of these kinds: {sorted(unknown)}")
+    # Full paths, because they are not in the folder of our own photos.
+    folder = Path(extra["folder"]).resolve()
+    names = [PurePosixPath(file).stem for file in photos["file"]]
+    return photos.assign(
+        label=photos["kind"].map(extra["labels"]),
+        photo_id=photos["file"],
+        path=[str(folder / "training" / f"{name}.jpg") for name in names],
+        scoring_path=[str(folder / "scoring" / f"{name}.png") for name in names],
+    )
+
+
+def extra_files(job: Job, extra: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The extra photos that a model learns from, and all those that it is scored on."""
+    held_out = extra[f"fold_r{job.repeat}"] == job.fold
+    train, scored = extra[~held_out & extra["label"].notna()], extra[held_out]
+    check_separate(train, scored)
+    return train, scored
+
+
+def add_extra(own: pd.DataFrame, extra: pd.DataFrame) -> pd.DataFrame:
+    """Our own photos and the extra ones, to learn from both."""
+    return pd.concat([own.assign(source="own"), extra.assign(source="extra")], ignore_index=True)
+
+
 def sampling_weights(files: pd.DataFrame) -> np.ndarray:
-    """Chance to draw each file, so that classes count equally, and photos within a class too."""
+    """Chance to draw each file, so that classes count equally, and photos within a class too.
+
+    If a class has photos from two sources, each source gets half of its draws.
+    """
     versions = files.groupby("photo_id")["path"].transform("count")
-    photos = files.groupby("label")["photo_id"].transform("nunique")
+    if "source" in files:
+        photos = files.groupby(["label", "source"])["photo_id"].transform("nunique")
+        photos *= files.groupby("label")["source"].transform("nunique")
+    else:
+        photos = files.groupby("label")["photo_id"].transform("nunique")
     weights = 1 / (versions * photos)
     return (weights / weights.sum()).to_numpy()

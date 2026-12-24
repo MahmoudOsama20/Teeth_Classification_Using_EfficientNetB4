@@ -36,5 +36,10 @@ NUM_CLASSES: int = len(CLASS_NAMES)
 CODE_TO_INDEX: dict[str, int] = {c: i for i, c in enumerate(CLASS_NAMES)}
 MALIGNANT_INDICES: tuple[int, ...] = tuple(i for i, c in enumerate(CLASS_INFO) if c.malignant)
 
+# Not a class: the label of a photo of which we only know that it doesn't show cancer. A model can
+# learn from such a photo, but it can never give this answer.
+NOT_CANCER = "not cancer"
+LABEL_TO_INDEX: dict[str, int] = {**CODE_TO_INDEX, NOT_CANCER: NUM_CLASSES}
+
 SPLIT_DIRS: tuple[str, ...] = ("Training", "Validation", "Testing")
 IMAGE_EXTENSIONS: frozenset[str] = frozenset({".jpg", ".jpeg", ".png", ".bmp", ".webp"})

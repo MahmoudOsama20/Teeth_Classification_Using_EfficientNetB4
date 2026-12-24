@@ -1,4 +1,4 @@
-"""Train the model for the app: the picked recipe on all of our photos.
+"""Train the model for the app: the picked recipe on all photos that it may learn from.
 
     python -m oralcls.app_model --config configs/train/evaluation.yaml
 
@@ -18,21 +18,28 @@ import pandas as pd
 import torch
 
 from oralcls.config import load_config
-from oralcls.constants import CODE_TO_INDEX
+from oralcls.constants import CODE_TO_INDEX, MALIGNANT_INDICES, NOT_CANCER
 from oralcls.data.dataset import PhotoDataset, scoring_loader
 from oralcls.data.index import check_files
 from oralcls.data.transforms import eval_transform
-from oralcls.jobs import Job, all_photos
+from oralcls.jobs import Job, add_extra, all_photos, load_extra
 from oralcls.models.pretrained import load_classifier, save_classifier
 from oralcls.train import describe, predict, run_options, train_model
 
 MUST_KNOW = 0.8  # share of its own training photos that a healthy training gets right
 
 
-def fingerprint(files: pd.DataFrame) -> str:
+def fingerprint(files: pd.DataFrame, columns: tuple = ("path", "label", "file_hash")) -> str:
     """Changes if any photo or label of the training changes."""
-    rows = files.sort_values("path")[["path", "label", "file_hash"]].to_csv(index=False)
+    rows = files.sort_values(columns[0])[list(columns)].to_csv(index=False)
     return hashlib.sha256(rows.replace("\r\n", "\n").encode()).hexdigest()
+
+
+def is_right(chances: np.ndarray, labels: pd.Series) -> np.ndarray:
+    """Whether the first answer fits the label. `NOT_CANCER` fits every class without cancer."""
+    best = chances.argmax(axis=1)
+    harmless = ~np.isin(best, MALIGNANT_INDICES)
+    return np.where(labels == NOT_CANCER, harmless, best == labels.map(CODE_TO_INDEX))
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -49,14 +56,19 @@ def main(argv: list[str] | None = None) -> int:
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
     files = all_photos(splits)
     check_files(config["data"]["root"], files)
+    learned = {"training_files": len(files), "training_fingerprint": fingerprint(files)}
+    if options.get("extra"):
+        extra = load_extra(config).dropna(subset="label")
+        learned["extra_files"] = len(extra)
+        learned["extra_fingerprint"] = fingerprint(extra, ("file", "label"))
+        files = add_extra(files, extra)
     model, losses, _ = train_model(files, options, config, config["seed"], args.device)
 
     about = {
         "network": options["network"],
         "image_size": options["image_size"],
         "mirror": options.get("mirror", False),
-        "training_files": len(files),
-        "training_fingerprint": fingerprint(files),
+        **learned,
         "last_loss": round(float(np.mean(losses[-len(losses) // 20 :])), 4),
         **describe(config, [args.device]),
     }
@@ -75,7 +87,7 @@ def main(argv: list[str] | None = None) -> int:
     ]
     if not np.allclose(*answers, atol=1e-3):
         raise RuntimeError("The saved model gives other answers than the trained one")
-    right = np.mean(answers[1].argmax(axis=1) == files["label"].map(CODE_TO_INDEX))
+    right = is_right(answers[1], files["label"]).mean()
     print(f"Learned from {len(files)} files and gets {right:.0%} of these right.")
     if right < MUST_KNOW:
         raise RuntimeError("That is too low, so something went wrong in the training")

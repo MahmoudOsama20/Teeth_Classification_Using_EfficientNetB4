@@ -1,0 +1,29 @@
+# Phase 5, fewer false cancer alarms. The picked recipe also learns from harmless ulcers and lichen
+# planus photos of another collection, OralTriD (CC BY 4.0, configs/outside.yaml).
+#   python -m oralcls.data.extra --zip OralTriD.zip                (small copies of its photos, once)
+#   python -m oralcls.train --config configs/train/ulcers.yaml     (25 models, needs a GPU)
+#   python -m oralcls.app_model --config configs/train/ulcers.yaml (the one for the app)
+#   python -m oralcls.decision                                     (new model or current one)
+_base_: models.yaml
+
+experiment: ulcers
+picked: dinov2_small_ulcers
+
+extra:
+  splits_csv: splits/oraltrid.csv
+  folder: /tmp/oraltrid        # the small copies; not on the results page of Kaggle
+  labels:                      # what a kind of photo teaches; leukoplakia is not used
+    Lichen planus: OLP
+    Benign ulcers: not cancer  # not all of them are canker sores, so only that
+
+runs:
+  dinov2_small_ulcers:         # `dinov2_small_tuned` with the extra photos
+    network: vit_small_patch14_dinov2.lvd142m
+    image_size: 252
+    lr: 5.0e-5
+    files: originals
+    augment: live
+    balanced: true
+    repeats: 5
+    extra: true
+    images: 10976              # 8/7 of 9,600: one kind of photo more, the others as often as before

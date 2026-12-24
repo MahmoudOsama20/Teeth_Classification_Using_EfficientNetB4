@@ -8,7 +8,8 @@ them into scores.
 
 A part of our own photos comes from websites, so an outside photo may be one that the model learned
 from. Such photos are found with the local features of Phase 1 and named in the column `twin`, so
-that they don't count. Photos of one collection that match each other share a `group_id`.
+that they don't count. If the model also learned from another collection, `--learned` takes the
+folder with those photos. Photos of one collection that match each other share a `group_id`.
 
 Needs torch and timm (the `train` extra).
 """
@@ -17,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import threading
 import zipfile
 from collections.abc import Iterator, Sequence
@@ -40,8 +42,10 @@ from oralcls.probe import photo_features
 ENDINGS = (".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff")
 
 
-def check_zip(path: str | Path, checksum: str) -> None:
+def check_zip(path: str | Path, checksum: str | None) -> None:
     """Raise an error if this is not the file that the test was planned for."""
+    if checksum is None:
+        raise ValueError(f"The config has no checksum for {path} yet")
     kind, expected = checksum.split(":")
     with open(path, "rb") as file:
         found = hashlib.new(kind)
@@ -64,6 +68,31 @@ def list_photos(names: Sequence[str], kinds: dict[str, str]) -> pd.DataFrame:
     photos = pd.DataFrame(rows, columns=["file", "kind"])
     if missing := set(kinds) - set(photos["kind"]):
         raise ValueError(f"No photos of these kinds: {sorted(missing)}")
+    return photos
+
+
+def list_from_tables(
+    archive: zipfile.ZipFile, tables: dict[str, str], kinds: dict[str, str]
+) -> pd.DataFrame:
+    """The photos of a collection that keeps their kinds in Excel tables, one table per folder.
+
+    A row holds the number of the person, the name of the photo and a 1 in the column of its kind.
+    `kinds` says which column that is.
+    """
+    parts = []
+    for folder, table in tables.items():
+        rows = pd.read_excel(io.BytesIO(archive.read(table)), dtype=str)
+        rows = rows.rename(columns=str.strip)
+        marks = rows[list(kinds.values())].set_axis(list(kinds), axis=1) == "1"
+        if (marks.sum(axis=1) != 1).any():
+            raise ValueError(f"{table}: not every photo has exactly one kind")
+        file = folder + "/" + rows["Image Number"] + ".png"
+        person = folder + "/" + rows["Patient ID"]
+        parts.append(pd.DataFrame({"file": file, "kind": marks.idxmax(axis=1), "person": person}))
+    photos = pd.concat(parts).sort_values("file", ignore_index=True)
+    there = [n for n in archive.namelist() if n.startswith(tuple(f"{f}/" for f in tables))]
+    if sorted(n for n in there if not n.endswith("/")) != photos["file"].tolist():
+        raise ValueError("The tables don't list exactly the photos that are in the folders")
     return photos
 
 
@@ -124,7 +153,10 @@ def mark_matches(
     options: dict,
     device: str,
 ) -> pd.DataFrame:
-    """Add the columns `twin` (our own photo that shows the same, or empty) and `group_id`."""
+    """Add the columns `twin` (a photo to learn from that shows the same, or empty) and `group_id`.
+
+    If a collection says which photos are of the same `person`, they are one group too.
+    """
     network, size = options["network"], options["image_size"]
     features = photo_features(images, network, size, device=device)
     own_features = photo_features(own_images, network, size, device=device)
@@ -146,6 +178,10 @@ def mark_matches(
         for j, p in zip(j_row, p_row, strict=True)
         if i != j and p >= options["min_points"]
     ]
+    if "person" in photos:
+        for _, group in photos.groupby("person")["file"]:
+            pairs += [(group.iloc[0], file) for file in group.iloc[1:]]
+        photos = photos.drop(columns="person")
     return photos.assign(group_id=photos["file"].map(connected_ids(files, pairs, key=str)))
 
 
@@ -177,6 +213,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--model", required=True, help="folder with the saved model")
     parser.add_argument("--config", default="configs/outside.yaml")
     parser.add_argument("--data-root", default=None, help="overrides data.root in the config")
+    parser.add_argument("--learned", default=None, help="folder with other photos it learned from")
     parser.add_argument("--out", default=None, help="folder for the answers")
     parser.add_argument("--device", default="cpu", help="e.g. cuda")
     args = parser.parse_args(argv)
@@ -186,12 +223,21 @@ def main(argv: list[str] | None = None) -> int:
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
     check_files(root, splits)
     own = images_to_compare(splits)
-    own_images = [read_rgb(root / path) for path in own["path"]]
+    names, own_images = own["source_id"].tolist(), [read_rgb(root / path) for path in own["path"]]
+    if args.learned:
+        others = sorted(Path(args.learned).glob("*.jpg"))
+        if not others:
+            raise ValueError(f"No JPEG files in {args.learned}")
+        names += [file.stem for file in others]
+        own_images += [read_rgb(file) for file in others]
 
     collection = config["outside"][args.collection]
     check_zip(args.zip, collection["checksum"])
     with zipfile.ZipFile(args.zip) as archive:
-        photos = list_photos(archive.namelist(), collection["photos"])
+        if "tables" in collection:
+            photos = list_from_tables(archive, collection["tables"], collection["photos"])
+        else:
+            photos = list_photos(archive.namelist(), collection["photos"])
     print(f"{collection['title']}: {photos['kind'].value_counts().to_dict()}", flush=True)
 
     images = read_photos(args.zip, photos["file"])
@@ -201,13 +247,11 @@ def main(argv: list[str] | None = None) -> int:
     photos = photos[readable].reset_index(drop=True)
     images = [image for image in images if image is not None]
     chances = ask_model(images, args.model, args.device)
-    photos = mark_matches(
-        photos, images, own["source_id"].tolist(), own_images, config["match"], args.device
-    )
+    photos = mark_matches(photos, images, names, own_images, config["match"], args.device)
     left = photos[photos["twin"] == ""]
     print(
-        f"{len(photos) - len(left)} of {len(photos)} photos are also in our own collection. "
-        f"The others show {left['group_id'].nunique()} different things."
+        f"{len(photos) - len(left)} of {len(photos)} photos are also among the {len(names)} to "
+        f"learn from. The others show {left['group_id'].nunique()} different things."
     )
     photos[list(PROBABILITY_COLUMNS)] = chances
     photos.insert(0, "collection", args.collection)

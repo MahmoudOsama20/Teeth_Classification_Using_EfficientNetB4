@@ -12,6 +12,7 @@ from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES, CODE_TO_INDEX, NUM_CLASSES
 from oralcls.data.changes import CHANGES
 from oralcls.evaluation import (
+    COLLECTIONS,
     STOP_BELOW,
     answer_table,
     cancer_table,
@@ -130,7 +131,7 @@ def test_the_report_matches_the_predictions(run):
     splits = pd.read_csv(ROOT / "splits/splits.csv", keep_default_na=False)
     names = ("dinov2_small_tuned", *CHANGES)
     changed = load_predictions(folder / "changed", splits, {name: name for name in names})
-    outside = {name: load_outside(folder / "outside" / f"{name}.csv") for name in collections}
+    outside = {name: load_outside(folder / "outside" / f"{name}.csv") for name in COLLECTIONS}
 
     table, outside_auc = cancer_table(run, outside["bmiocd"], "BMIOCD", limit, n_draws=20)
     each = "BMIOCD, one vote per mouth"

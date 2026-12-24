@@ -38,6 +38,7 @@ from oralcls.metrics import (
 from oralcls.report import load_predictions
 
 STOP_BELOW = 0.75
+COLLECTIONS = ("bmiocd", "oraltrid")  # the outside photos of this report
 CANCER_TEST = "bmiocd"  # its kind of photo with cancer has to be called `Cancer`
 
 
@@ -191,8 +192,9 @@ def answer_table(outside: pd.DataFrame, limit: float) -> list[str]:
     for kind in outside["kind"].unique():
         here = (outside["kind"] == kind).to_numpy()
         shares = [f"{(best[here] == name).mean():.0%}" for name in CLASS_NAMES]
+        photos = outside["path"][here].nunique()  # with several models, a photo has several rows
         lines.append(
-            f"| {kind} | {here.sum()} | " + " | ".join(shares) + f" | {alarm[here].mean():.0%} |"
+            f"| {kind} | {photos} | " + " | ".join(shares) + f" | {alarm[here].mean():.0%} |"
         )
     return lines
 
@@ -245,7 +247,8 @@ def main(argv: list[str] | None = None) -> int:
             "\nPhotos made worse:\n\n"
             + "\n".join(changed_table(changed.pop(app["picked"]), changed))
         )
-    for name, collection in config["outside"].items():
+    for name in COLLECTIONS:
+        collection = config["outside"][name]
         file, title = folder / "outside" / f"{name}.csv", collection["title"]
         if not file.exists():
             continue

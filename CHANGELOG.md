@@ -2,6 +2,18 @@
 
 ## [Unreleased] - v2
 
+### Phase 5: Fewer false cancer alarms (in progress)
+- `configs/train/ulcers.yaml`: the picked recipe also learns from 227 harmless ulcers and 293 lichen planus
+  photos of OralTriD. The ulcers only teach "this is not cancer", because not all of them are canker sores.
+- `splits/oraltrid.csv`: folds for these photos. Photos that match, or that seem to be from the same visit,
+  stay together.
+- `oralcls.data.extra`: saves the new photos like our own, with the same compression. Otherwise a model could
+  learn that a photo without its traces is never cancer.
+- `oralcls.decision`: four rules, fixed before the training, decide whether the new model replaces the current
+  one. Two of them use photos from places that no model learned from.
+- `oralcls.outside`: reads collections that keep their labels in Excel tables, for the test on Autooral.
+- `notebooks/kaggle_ulcers.ipynb`: does the GPU part in one run and stops after an hour and a half.
+
 ### Phase 4: Test of the picked model (2026-12-24)
 - `reports/evaluation.md`: on photos from another country, a cancer photo gets a higher cancer score than
   another photo in 91% of the cases, so the app goes on. Benign ulcers are the biggest weakness: 49% of them

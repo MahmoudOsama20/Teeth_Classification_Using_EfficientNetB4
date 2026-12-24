@@ -1,0 +1,809 @@
+file,kind,group_id,visit_known,fold_r0,fold_r1,fold_r2,fold_r3,fold_r4
+OralTriD/OBU/Images/OBU-n1.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n1.jpg,True,0,3,2,1,0
+OralTriD/OBU/Images/OBU-n10.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n10.jpg,False,3,2,2,2,0
+OralTriD/OBU/Images/OBU-n100.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n100.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n101.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n101.jpg,False,3,3,2,4,2
+OralTriD/OBU/Images/OBU-n102.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n102.jpg,True,4,4,3,0,1
+OralTriD/OBU/Images/OBU-n103.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n104.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n104.jpg,True,3,2,1,1,3
+OralTriD/OBU/Images/OBU-n105.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n106.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n106.jpg,True,1,1,3,4,1
+OralTriD/OBU/Images/OBU-n107.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n108.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n108.jpg,True,2,4,3,0,1
+OralTriD/OBU/Images/OBU-n109.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n109.jpg,True,1,3,2,4,1
+OralTriD/OBU/Images/OBU-n11.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n110.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n110.jpg,False,2,3,4,3,4
+OralTriD/OBU/Images/OBU-n111.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n111.jpg,False,3,1,3,3,0
+OralTriD/OBU/Images/OBU-n112.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n112.jpg,True,4,0,0,1,0
+OralTriD/OBU/Images/OBU-n113.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n113.jpg,False,4,0,1,0,3
+OralTriD/OBU/Images/OBU-n114.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n109.jpg,True,1,3,2,4,1
+OralTriD/OBU/Images/OBU-n115.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n106.jpg,True,1,1,3,4,1
+OralTriD/OBU/Images/OBU-n116.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n116.jpg,True,0,0,2,3,0
+OralTriD/OBU/Images/OBU-n117.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n117.jpg,False,4,1,0,0,3
+OralTriD/OBU/Images/OBU-n118.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n119.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n119.jpg,True,2,4,0,0,1
+OralTriD/OBU/Images/OBU-n12.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n12.jpg,True,1,4,3,2,1
+OralTriD/OBU/Images/OBU-n120.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n120.jpg,True,2,2,4,1,3
+OralTriD/OBU/Images/OBU-n121.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n121.jpg,True,0,0,1,1,0
+OralTriD/OBU/Images/OBU-n122.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n122.jpg,True,2,1,3,2,1
+OralTriD/OBU/Images/OBU-n123.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n123.jpg,False,1,4,3,4,0
+OralTriD/OBU/Images/OBU-n124.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n124.jpg,True,2,2,2,2,2
+OralTriD/OBU/Images/OBU-n125.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n125.jpg,True,3,1,2,1,0
+OralTriD/OBU/Images/OBU-n126.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n126.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n127.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n127.jpg,True,1,4,2,1,3
+OralTriD/OBU/Images/OBU-n128.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n128.jpg,False,3,2,1,3,1
+OralTriD/OBU/Images/OBU-n129.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n13.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n130.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n131.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n131.jpg,False,0,0,0,1,3
+OralTriD/OBU/Images/OBU-n132.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n122.jpg,True,2,1,3,2,1
+OralTriD/OBU/Images/OBU-n133.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n134.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n134.jpg,True,4,3,1,0,4
+OralTriD/OBU/Images/OBU-n135.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n136.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n136.jpg,False,1,2,2,3,3
+OralTriD/OBU/Images/OBU-n137.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n104.jpg,True,3,2,1,1,3
+OralTriD/OBU/Images/OBU-n138.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n138.jpg,False,4,2,4,0,3
+OralTriD/OBU/Images/OBU-n139.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n139.jpg,True,1,1,4,2,3
+OralTriD/OBU/Images/OBU-n14.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n14.jpg,False,1,0,3,0,2
+OralTriD/OBU/Images/OBU-n140.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n141.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n141.jpg,True,1,0,0,2,1
+OralTriD/OBU/Images/OBU-n142.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n142.jpg,True,4,1,4,3,3
+OralTriD/OBU/Images/OBU-n143.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n143.jpg,False,2,3,1,2,4
+OralTriD/OBU/Images/OBU-n144.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n144.jpg,True,3,3,0,4,4
+OralTriD/OBU/Images/OBU-n145.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n145.jpg,True,2,4,2,4,0
+OralTriD/OBU/Images/OBU-n146.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n146.jpg,True,0,4,1,4,4
+OralTriD/OBU/Images/OBU-n147.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n147.jpg,False,3,0,4,0,2
+OralTriD/OBU/Images/OBU-n148.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n148.jpg,True,2,1,2,0,2
+OralTriD/OBU/Images/OBU-n149.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n149.jpg,True,4,3,3,3,2
+OralTriD/OBU/Images/OBU-n15.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n150.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n151.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n151.jpg,False,1,4,4,3,3
+OralTriD/OBU/Images/OBU-n152.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n153.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n154.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OBU/Images/OBU-n155.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n156.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n157.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n144.jpg,True,3,3,0,4,4
+OralTriD/OBU/Images/OBU-n158.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n159.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n16.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n16.jpg,False,4,3,4,0,4
+OralTriD/OBU/Images/OBU-n160.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n160.jpg,False,0,2,3,1,4
+OralTriD/OBU/Images/OBU-n161.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n162.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n162.jpg,True,1,0,2,0,2
+OralTriD/OBU/Images/OBU-n163.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n164.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n164.jpg,True,0,0,4,2,2
+OralTriD/OBU/Images/OBU-n165.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n165.jpg,True,0,0,0,4,4
+OralTriD/OBU/Images/OBU-n166.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n167.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n167.jpg,True,3,4,3,3,1
+OralTriD/OBU/Images/OBU-n168.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n169.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n169.jpg,False,4,3,4,4,2
+OralTriD/OBU/Images/OBU-n17.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n170.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n171.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n172.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n172.jpg,True,1,3,0,2,0
+OralTriD/OBU/Images/OBU-n173.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n174.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n126.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n175.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n176.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n177.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n177.jpg,True,3,0,0,1,3
+OralTriD/OBU/Images/OBU-n178.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n100.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n179.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n149.jpg,True,4,3,3,3,2
+OralTriD/OBU/Images/OBU-n18.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n180.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n181.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n182.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n182.jpg,True,0,1,1,0,1
+OralTriD/OBU/Images/OBU-n183.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n108.jpg,True,2,4,3,0,1
+OralTriD/OBU/Images/OBU-n184.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n184.jpg,False,0,3,2,0,4
+OralTriD/OBU/Images/OBU-n185.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n185.jpg,False,1,2,1,2,0
+OralTriD/OBU/Images/OBU-n186.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n186.jpg,True,4,2,1,3,2
+OralTriD/OBU/Images/OBU-n187.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n188.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n106.jpg,True,1,1,3,4,1
+OralTriD/OBU/Images/OBU-n189.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n19.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n190.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n190.jpg,True,3,1,0,2,4
+OralTriD/OBU/Images/OBU-n191.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n192.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n193.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n144.jpg,True,3,3,0,4,4
+OralTriD/OBU/Images/OBU-n194.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n102.jpg,True,4,4,3,0,1
+OralTriD/OBU/Images/OBU-n195.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n148.jpg,True,2,1,2,0,2
+OralTriD/OBU/Images/OBU-n196.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n197.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n197.jpg,False,3,0,1,0,2
+OralTriD/OBU/Images/OBU-n198.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n198.jpg,True,3,3,3,1,1
+OralTriD/OBU/Images/OBU-n199.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n199.jpg,True,3,2,0,3,3
+OralTriD/OBU/Images/OBU-n2.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n148.jpg,True,2,1,2,0,2
+OralTriD/OBU/Images/OBU-n20.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n104.jpg,True,3,2,1,1,3
+OralTriD/OBU/Images/OBU-n200.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n200.jpg,False,2,4,4,4,1
+OralTriD/OBU/Images/OBU-n201.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n202.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n202.jpg,False,1,1,1,1,0
+OralTriD/OBU/Images/OBU-n203.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n203.jpg,True,2,1,0,1,2
+OralTriD/OBU/Images/OBU-n204.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n204.jpg,True,1,1,2,2,2
+OralTriD/OBU/Images/OBU-n205.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n139.jpg,True,1,1,4,2,3
+OralTriD/OBU/Images/OBU-n206.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n206.jpg,True,2,2,4,0,0
+OralTriD/OBU/Images/OBU-n207.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n208.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n208.jpg,True,3,4,1,3,1
+OralTriD/OBU/Images/OBU-n209.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n21.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n21.jpg,True,4,4,4,1,4
+OralTriD/OBU/Images/OBU-n210.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n106.jpg,True,1,1,3,4,1
+OralTriD/OBU/Images/OBU-n211.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n206.jpg,True,2,2,4,0,0
+OralTriD/OBU/Images/OBU-n212.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n213.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n214.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n215.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n216.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,False,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n217.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n218.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n219.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n22.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n100.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n220.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n220.jpg,True,2,1,0,4,2
+OralTriD/OBU/Images/OBU-n221.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n222.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n223.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n148.jpg,True,2,1,2,0,2
+OralTriD/OBU/Images/OBU-n224.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n225.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n226.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n100.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n227.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n126.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n23.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n24.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n164.jpg,True,0,0,4,2,2
+OralTriD/OBU/Images/OBU-n25.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n146.jpg,True,0,4,1,4,4
+OralTriD/OBU/Images/OBU-n26.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n27.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n28.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n28.jpg,True,4,4,0,3,0
+OralTriD/OBU/Images/OBU-n29.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n29.jpg,True,0,0,0,3,2
+OralTriD/OBU/Images/OBU-n3.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n30.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n31.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n31.jpg,False,1,3,1,1,3
+OralTriD/OBU/Images/OBU-n32.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n33.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n34.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n120.jpg,True,2,2,4,1,3
+OralTriD/OBU/Images/OBU-n35.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n36.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n37.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n186.jpg,True,4,2,1,3,2
+OralTriD/OBU/Images/OBU-n38.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n39.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n4.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n40.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n40.jpg,False,0,2,4,3,1
+OralTriD/OBU/Images/OBU-n41.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n206.jpg,True,2,2,4,0,0
+OralTriD/OBU/Images/OBU-n42.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n121.jpg,True,0,0,1,1,0
+OralTriD/OBU/Images/OBU-n43.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n44.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n44.jpg,True,0,2,2,4,4
+OralTriD/OBU/Images/OBU-n45.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n45.jpg,True,3,1,0,2,4
+OralTriD/OBU/Images/OBU-n46.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n47.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n48.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n49.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n164.jpg,True,0,0,4,2,2
+OralTriD/OBU/Images/OBU-n5.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n5.jpg,False,2,2,1,3,0
+OralTriD/OBU/Images/OBU-n50.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n51.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n51.jpg,False,0,0,2,1,3
+OralTriD/OBU/Images/OBU-n52.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n126.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n53.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n29.jpg,True,0,0,0,3,2
+OralTriD/OBU/Images/OBU-n54.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n54.jpg,False,1,0,3,2,1
+OralTriD/OBU/Images/OBU-n55.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n56.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OBU/Images/OBU-n57.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n28.jpg,True,4,4,0,3,0
+OralTriD/OBU/Images/OBU-n58.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n59.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n59.jpg,False,0,1,2,2,4
+OralTriD/OBU/Images/OBU-n6.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n190.jpg,True,3,1,0,2,4
+OralTriD/OBU/Images/OBU-n60.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n61.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OBU/Images/OBU-n62.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n63.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n64.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n64.jpg,True,0,3,3,3,4
+OralTriD/OBU/Images/OBU-n65.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n66.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n66.jpg,False,3,2,3,1,0
+OralTriD/OBU/Images/OBU-n67.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n28.jpg,True,4,4,0,3,0
+OralTriD/OBU/Images/OBU-n68.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n69.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n7.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n7.jpg,False,4,1,1,4,4
+OralTriD/OBU/Images/OBU-n70.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n10.jpg,False,3,2,2,2,0
+OralTriD/OBU/Images/OBU-n71.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n71.jpg,False,0,4,3,4,3
+OralTriD/OBU/Images/OBU-n72.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n73.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n28.jpg,True,4,4,0,3,0
+OralTriD/OBU/Images/OBU-n74.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n142.jpg,True,4,1,4,3,3
+OralTriD/OBU/Images/OBU-n75.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n75.jpg,False,4,0,2,4,0
+OralTriD/OBU/Images/OBU-n76.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n100.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n77.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n77.jpg,True,4,4,1,3,0
+OralTriD/OBU/Images/OBU-n78.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n107.jpg,True,1,3,1,3,3
+OralTriD/OBU/Images/OBU-n79.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n79.jpg,False,4,3,2,0,1
+OralTriD/OBU/Images/OBU-n8.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n8.jpg,True,2,3,0,4,4
+OralTriD/OBU/Images/OBU-n80.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n80.jpg,False,2,0,4,2,2
+OralTriD/OBU/Images/OBU-n81.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n81.jpg,True,2,2,4,4,4
+OralTriD/OBU/Images/OBU-n82.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n82.jpg,False,3,0,4,4,3
+OralTriD/OBU/Images/OBU-n83.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n127.jpg,True,1,4,2,1,3
+OralTriD/OBU/Images/OBU-n84.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n84.jpg,True,1,4,0,2,0
+OralTriD/OBU/Images/OBU-n85.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n86.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n126.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n87.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n87.jpg,True,0,3,3,1,0
+OralTriD/OBU/Images/OBU-n88.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n89.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n127.jpg,True,1,4,2,1,3
+OralTriD/OBU/Images/OBU-n9.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OBU/Images/OBU-n90.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n134.jpg,True,4,3,1,0,4
+OralTriD/OBU/Images/OBU-n91.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n100.jpg,True,3,1,0,4,2
+OralTriD/OBU/Images/OBU-n92.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n164.jpg,True,0,0,4,2,2
+OralTriD/OBU/Images/OBU-n93.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n103.jpg,True,2,4,2,0,0
+OralTriD/OBU/Images/OBU-n94.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n104.jpg,True,3,2,1,1,3
+OralTriD/OBU/Images/OBU-n95.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n162.jpg,True,1,0,2,0,2
+OralTriD/OBU/Images/OBU-n96.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n96.jpg,False,2,4,1,2,2
+OralTriD/OBU/Images/OBU-n97.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OBU/Images/OBU-n98.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n98.jpg,False,0,1,4,4,2
+OralTriD/OBU/Images/OBU-n99.jpg,Benign ulcers,OralTriD/OBU/Images/OBU-n11.jpg,True,4,2,4,1,4
+OralTriD/OLK/Images/OLK-n1.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n1.jpg,True,4,0,2,1,4
+OralTriD/OLK/Images/OLK-n10.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n10.jpg,True,3,3,0,0,3
+OralTriD/OLK/Images/OLK-n100.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n100.jpg,True,1,2,2,2,0
+OralTriD/OLK/Images/OLK-n101.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n101.jpg,True,2,0,2,1,1
+OralTriD/OLK/Images/OLK-n102.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n102.jpg,True,3,1,1,2,1
+OralTriD/OLK/Images/OLK-n103.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n103.jpg,True,4,4,1,3,0
+OralTriD/OLK/Images/OLK-n104.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n104.jpg,True,0,0,0,1,2
+OralTriD/OLK/Images/OLK-n105.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n106.jpg,True,1,1,3,4,1
+OralTriD/OLK/Images/OLK-n106.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n107.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n107.jpg,True,2,4,0,4,0
+OralTriD/OLK/Images/OLK-n108.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n109.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n109.jpg,True,2,0,3,0,3
+OralTriD/OLK/Images/OLK-n11.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OLK/Images/OLK-n110.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n111.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n111.jpg,True,2,2,0,1,2
+OralTriD/OLK/Images/OLK-n112.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n112.jpg,True,4,2,1,3,1
+OralTriD/OLK/Images/OLK-n113.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n114.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n115.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OLK/Images/OLK-n116.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n116.jpg,True,0,4,2,2,0
+OralTriD/OLK/Images/OLK-n117.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n117.jpg,True,0,1,2,3,4
+OralTriD/OLK/Images/OLK-n118.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n118.jpg,True,3,4,4,1,2
+OralTriD/OLK/Images/OLK-n119.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n116.jpg,True,0,4,2,2,0
+OralTriD/OLK/Images/OLK-n12.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n12.jpg,True,2,2,3,4,1
+OralTriD/OLK/Images/OLK-n120.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n120.jpg,True,4,1,2,1,4
+OralTriD/OLK/Images/OLK-n121.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n121.jpg,True,4,2,2,2,3
+OralTriD/OLK/Images/OLK-n122.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n122.jpg,True,0,3,0,2,4
+OralTriD/OLK/Images/OLK-n123.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n112.jpg,True,4,2,1,3,1
+OralTriD/OLK/Images/OLK-n124.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n125.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n125.jpg,True,0,0,2,2,2
+OralTriD/OLK/Images/OLK-n126.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n126.jpg,True,2,4,0,4,2
+OralTriD/OLK/Images/OLK-n127.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n118.jpg,True,3,4,4,1,2
+OralTriD/OLK/Images/OLK-n128.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n129.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n129.jpg,True,2,3,3,4,0
+OralTriD/OLK/Images/OLK-n13.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLK/Images/OLK-n130.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n112.jpg,True,4,2,1,3,1
+OralTriD/OLK/Images/OLK-n131.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n131.jpg,True,0,0,3,4,3
+OralTriD/OLK/Images/OLK-n132.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n132.jpg,True,1,0,1,0,1
+OralTriD/OLK/Images/OLK-n133.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n112.jpg,True,4,2,1,3,1
+OralTriD/OLK/Images/OLK-n134.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n134.jpg,True,4,4,1,0,2
+OralTriD/OLK/Images/OLK-n135.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n136.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n136.jpg,True,2,1,3,1,1
+OralTriD/OLK/Images/OLK-n137.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n137.jpg,True,2,1,1,2,3
+OralTriD/OLK/Images/OLK-n138.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n139.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n14.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n204.jpg,True,1,1,2,2,2
+OralTriD/OLK/Images/OLK-n140.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n103.jpg,True,4,4,1,3,0
+OralTriD/OLK/Images/OLK-n141.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n142.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n142.jpg,True,4,2,4,0,0
+OralTriD/OLK/Images/OLK-n143.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n125.jpg,True,3,1,2,1,0
+OralTriD/OLK/Images/OLK-n144.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n144.jpg,True,0,2,4,0,0
+OralTriD/OLK/Images/OLK-n145.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n186.jpg,True,4,2,1,3,2
+OralTriD/OLK/Images/OLK-n146.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n146.jpg,True,0,2,1,3,2
+OralTriD/OLK/Images/OLK-n147.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n125.jpg,True,0,0,2,2,2
+OralTriD/OLK/Images/OLK-n148.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n148.jpg,True,1,0,1,2,4
+OralTriD/OLK/Images/OLK-n149.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n15.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n150.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n112.jpg,True,4,2,1,3,1
+OralTriD/OLK/Images/OLK-n151.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n151.jpg,True,1,2,3,4,4
+OralTriD/OLK/Images/OLK-n152.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLK/Images/OLK-n153.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n153.jpg,True,1,1,1,0,2
+OralTriD/OLK/Images/OLK-n154.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n154.jpg,True,0,3,4,1,1
+OralTriD/OLK/Images/OLK-n155.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n155.jpg,True,2,3,3,3,4
+OralTriD/OLK/Images/OLK-n156.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OLK/Images/OLK-n157.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n157.jpg,True,2,4,3,0,2
+OralTriD/OLK/Images/OLK-n158.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n158.jpg,True,2,2,2,0,3
+OralTriD/OLK/Images/OLK-n159.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n16.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n160.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n125.jpg,True,0,0,2,2,2
+OralTriD/OLK/Images/OLK-n161.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n161.jpg,True,1,2,0,1,0
+OralTriD/OLK/Images/OLK-n162.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n158.jpg,True,2,2,2,0,3
+OralTriD/OLK/Images/OLK-n163.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n109.jpg,True,2,0,3,0,3
+OralTriD/OLK/Images/OLK-n164.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n102.jpg,True,3,1,1,2,1
+OralTriD/OLK/Images/OLK-n165.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n165.jpg,True,2,4,4,4,1
+OralTriD/OLK/Images/OLK-n166.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n166.jpg,True,1,2,0,4,4
+OralTriD/OLK/Images/OLK-n167.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n118.jpg,True,3,4,4,1,2
+OralTriD/OLK/Images/OLK-n168.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n109.jpg,True,2,0,3,0,3
+OralTriD/OLK/Images/OLK-n169.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n169.jpg,True,3,0,1,2,1
+OralTriD/OLK/Images/OLK-n17.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n170.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n103.jpg,True,4,4,1,3,0
+OralTriD/OLK/Images/OLK-n171.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n172.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n173.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n173.jpg,True,1,2,4,1,4
+OralTriD/OLK/Images/OLK-n174.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n175.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n101.jpg,True,2,0,2,1,1
+OralTriD/OLK/Images/OLK-n176.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n176.jpg,True,3,2,4,3,4
+OralTriD/OLK/Images/OLK-n177.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n177.jpg,True,0,1,1,4,4
+OralTriD/OLK/Images/OLK-n178.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n178.jpg,True,3,3,4,4,4
+OralTriD/OLK/Images/OLK-n179.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n179.jpg,True,1,3,4,1,1
+OralTriD/OLK/Images/OLK-n18.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n18.jpg,True,3,4,3,0,0
+OralTriD/OLK/Images/OLK-n180.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n177.jpg,True,3,0,0,1,3
+OralTriD/OLK/Images/OLK-n181.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n144.jpg,True,0,2,4,0,0
+OralTriD/OLK/Images/OLK-n182.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n119.jpg,True,2,4,0,0,1
+OralTriD/OLK/Images/OLK-n183.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n183.jpg,True,3,1,4,4,3
+OralTriD/OLK/Images/OLK-n184.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OLK/Images/OLK-n185.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n185.jpg,True,2,2,1,0,4
+OralTriD/OLK/Images/OLK-n186.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n186.jpg,True,1,3,4,3,4
+OralTriD/OLK/Images/OLK-n187.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n116.jpg,True,0,4,2,2,0
+OralTriD/OLK/Images/OLK-n188.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n173.jpg,True,1,2,4,1,4
+OralTriD/OLK/Images/OLK-n189.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n87.jpg,True,0,3,3,1,0
+OralTriD/OLK/Images/OLK-n19.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n19.jpg,True,0,0,0,0,1
+OralTriD/OLK/Images/OLK-n190.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLK/Images/OLK-n191.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n192.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n192.jpg,True,2,3,0,1,0
+OralTriD/OLK/Images/OLK-n193.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n193.jpg,True,1,0,1,1,1
+OralTriD/OLK/Images/OLK-n194.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n194.jpg,True,4,2,1,1,3
+OralTriD/OLK/Images/OLK-n195.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n106.jpg,True,1,1,3,4,1
+OralTriD/OLK/Images/OLK-n196.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n197.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n198.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n199.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n131.jpg,True,0,0,3,4,3
+OralTriD/OLK/Images/OLK-n2.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n2.jpg,True,1,2,4,0,1
+OralTriD/OLK/Images/OLK-n20.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n200.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n200.jpg,True,3,3,1,2,3
+OralTriD/OLK/Images/OLK-n201.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n202.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n202.jpg,True,3,4,2,3,2
+OralTriD/OLK/Images/OLK-n203.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n194.jpg,True,4,2,1,1,3
+OralTriD/OLK/Images/OLK-n204.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n204.jpg,True,3,3,1,0,1
+OralTriD/OLK/Images/OLK-n205.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n173.jpg,True,1,2,4,1,4
+OralTriD/OLK/Images/OLK-n206.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n206.jpg,True,3,4,3,3,2
+OralTriD/OLK/Images/OLK-n207.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n208.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n209.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n21.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n210.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OLK/Images/OLK-n211.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n212.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n213.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n214.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n214.jpg,True,2,3,0,0,3
+OralTriD/OLK/Images/OLK-n215.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n215.jpg,True,0,4,2,0,4
+OralTriD/OLK/Images/OLK-n216.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n10.jpg,True,3,3,0,0,3
+OralTriD/OLK/Images/OLK-n217.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n217.jpg,True,4,3,4,3,2
+OralTriD/OLK/Images/OLK-n218.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n144.jpg,True,0,2,4,0,0
+OralTriD/OLK/Images/OLK-n219.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n22.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n12.jpg,True,2,2,3,4,1
+OralTriD/OLK/Images/OLK-n220.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n221.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n155.jpg,True,2,3,3,3,4
+OralTriD/OLK/Images/OLK-n222.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLK/Images/OLK-n223.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n134.jpg,True,4,4,1,0,2
+OralTriD/OLK/Images/OLK-n224.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n224.jpg,True,2,4,4,2,0
+OralTriD/OLK/Images/OLK-n225.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n225.jpg,True,0,0,3,0,4
+OralTriD/OLK/Images/OLK-n226.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n227.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n227.jpg,True,3,4,4,3,3
+OralTriD/OLK/Images/OLK-n228.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n229.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n229.jpg,True,4,3,2,4,4
+OralTriD/OLK/Images/OLK-n23.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n224.jpg,True,2,4,4,2,0
+OralTriD/OLK/Images/OLK-n230.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n153.jpg,True,1,1,1,0,2
+OralTriD/OLK/Images/OLK-n231.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n232.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n192.jpg,True,2,3,0,1,0
+OralTriD/OLK/Images/OLK-n233.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n234.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n234.jpg,True,4,3,0,3,0
+OralTriD/OLK/Images/OLK-n235.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n235.jpg,True,0,3,2,2,0
+OralTriD/OLK/Images/OLK-n236.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n236.jpg,True,4,2,4,2,3
+OralTriD/OLK/Images/OLK-n237.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n121.jpg,True,4,2,2,2,3
+OralTriD/OLK/Images/OLK-n238.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n239.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n239.jpg,True,1,1,0,3,2
+OralTriD/OLK/Images/OLK-n24.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n24.jpg,True,3,1,4,2,0
+OralTriD/OLK/Images/OLK-n240.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n103.jpg,True,4,4,1,3,0
+OralTriD/OLK/Images/OLK-n241.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n242.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n242.jpg,True,4,1,0,3,3
+OralTriD/OLK/Images/OLK-n243.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n244.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n204.jpg,True,3,3,1,0,1
+OralTriD/OLK/Images/OLK-n245.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n192.jpg,True,2,3,0,1,0
+OralTriD/OLK/Images/OLK-n246.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n126.jpg,True,2,4,0,4,2
+OralTriD/OLK/Images/OLK-n247.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n239.jpg,True,1,1,0,3,2
+OralTriD/OLK/Images/OLK-n248.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n249.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n249.jpg,True,1,2,2,1,1
+OralTriD/OLK/Images/OLK-n25.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n192.jpg,True,2,3,0,1,0
+OralTriD/OLK/Images/OLK-n250.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n250.jpg,False,2,1,3,2,0
+OralTriD/OLK/Images/OLK-n251.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n252.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n252.jpg,True,2,1,3,4,0
+OralTriD/OLK/Images/OLK-n253.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OLK/Images/OLK-n254.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n254.jpg,True,4,0,2,1,3
+OralTriD/OLK/Images/OLK-n255.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n206.jpg,True,3,4,3,3,2
+OralTriD/OLK/Images/OLK-n256.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n257.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n257.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n258.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n120.jpg,True,4,1,2,1,4
+OralTriD/OLK/Images/OLK-n259.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n204.jpg,True,3,3,1,0,1
+OralTriD/OLK/Images/OLK-n26.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n260.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n260.jpg,True,4,0,2,3,4
+OralTriD/OLK/Images/OLK-n261.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n229.jpg,True,4,3,2,4,4
+OralTriD/OLK/Images/OLK-n262.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n87.jpg,True,0,3,3,1,0
+OralTriD/OLK/Images/OLK-n263.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n263.jpg,True,0,4,1,3,2
+OralTriD/OLK/Images/OLK-n264.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n265.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n266.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n173.jpg,True,1,2,4,1,4
+OralTriD/OLK/Images/OLK-n267.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n234.jpg,True,4,3,0,3,0
+OralTriD/OLK/Images/OLK-n268.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n268.jpg,True,0,3,0,4,3
+OralTriD/OLK/Images/OLK-n269.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n27.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n102.jpg,True,4,4,3,0,1
+OralTriD/OLK/Images/OLK-n270.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n100.jpg,True,1,2,2,2,0
+OralTriD/OLK/Images/OLK-n271.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n271.jpg,True,0,0,2,1,4
+OralTriD/OLK/Images/OLK-n272.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n157.jpg,True,2,4,3,0,2
+OralTriD/OLK/Images/OLK-n273.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n2.jpg,True,1,2,4,0,1
+OralTriD/OLK/Images/OLK-n274.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n274.jpg,True,1,2,1,3,3
+OralTriD/OLK/Images/OLK-n275.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n242.jpg,True,4,1,0,3,3
+OralTriD/OLK/Images/OLK-n276.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n158.jpg,True,2,2,2,0,3
+OralTriD/OLK/Images/OLK-n277.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n277.jpg,True,2,3,3,3,4
+OralTriD/OLK/Images/OLK-n278.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n161.jpg,True,1,2,0,1,0
+OralTriD/OLK/Images/OLK-n279.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n279.jpg,True,4,0,3,2,1
+OralTriD/OLK/Images/OLK-n28.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n280.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n280.jpg,True,4,0,3,3,1
+OralTriD/OLK/Images/OLK-n281.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n281.jpg,True,0,3,1,4,3
+OralTriD/OLK/Images/OLK-n282.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n148.jpg,True,1,0,1,2,4
+OralTriD/OLK/Images/OLK-n283.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n109.jpg,True,2,0,3,0,3
+OralTriD/OLK/Images/OLK-n284.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n126.jpg,True,2,4,0,4,2
+OralTriD/OLK/Images/OLK-n285.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n285.jpg,True,2,0,0,3,4
+OralTriD/OLK/Images/OLK-n286.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n286.jpg,True,3,4,0,4,0
+OralTriD/OLK/Images/OLK-n287.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n131.jpg,True,0,0,3,4,3
+OralTriD/OLK/Images/OLK-n288.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n288.jpg,True,3,3,1,1,1
+OralTriD/OLK/Images/OLK-n29.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n260.jpg,True,4,0,2,3,4
+OralTriD/OLK/Images/OLK-n3.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n3.jpg,True,4,1,2,4,2
+OralTriD/OLK/Images/OLK-n30.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n30.jpg,True,1,2,0,1,0
+OralTriD/OLK/Images/OLK-n31.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n31.jpg,True,4,4,3,2,4
+OralTriD/OLK/Images/OLK-n32.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n158.jpg,True,2,2,2,0,3
+OralTriD/OLK/Images/OLK-n33.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n34.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n117.jpg,True,0,1,2,3,4
+OralTriD/OLK/Images/OLK-n35.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n171.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n36.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n84.jpg,True,1,4,0,2,0
+OralTriD/OLK/Images/OLK-n37.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n106.jpg,True,1,1,3,4,1
+OralTriD/OLK/Images/OLK-n38.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n39.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OLK/Images/OLK-n4.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n158.jpg,True,2,2,2,0,3
+OralTriD/OLK/Images/OLK-n40.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n41.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n177.jpg,True,0,1,1,4,4
+OralTriD/OLK/Images/OLK-n42.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n176.jpg,True,3,2,4,3,4
+OralTriD/OLK/Images/OLK-n43.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n183.jpg,True,3,1,4,4,3
+OralTriD/OLK/Images/OLK-n44.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n204.jpg,True,1,1,2,2,2
+OralTriD/OLK/Images/OLK-n45.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n45.jpg,True,3,3,0,2,0
+OralTriD/OLK/Images/OLK-n46.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLK/Images/OLK-n47.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLK/Images/OLK-n48.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n274.jpg,True,1,2,1,3,3
+OralTriD/OLK/Images/OLK-n49.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n229.jpg,True,4,3,2,4,4
+OralTriD/OLK/Images/OLK-n5.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n5.jpg,True,0,4,3,4,3
+OralTriD/OLK/Images/OLK-n50.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n50.jpg,True,3,0,2,3,3
+OralTriD/OLK/Images/OLK-n51.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n116.jpg,True,0,4,2,2,0
+OralTriD/OLK/Images/OLK-n52.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n194.jpg,True,4,2,1,1,3
+OralTriD/OLK/Images/OLK-n53.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n227.jpg,True,3,4,4,3,3
+OralTriD/OLK/Images/OLK-n54.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n54.jpg,True,3,1,4,3,2
+OralTriD/OLK/Images/OLK-n55.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n56.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n57.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n57.jpg,True,1,4,4,0,2
+OralTriD/OLK/Images/OLK-n58.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n225.jpg,True,0,0,3,0,4
+OralTriD/OLK/Images/OLK-n59.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n164.jpg,True,0,0,4,2,2
+OralTriD/OLK/Images/OLK-n6.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n103.jpg,True,4,4,1,3,0
+OralTriD/OLK/Images/OLK-n60.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n153.jpg,True,1,1,1,0,2
+OralTriD/OLK/Images/OLK-n61.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n153.jpg,True,1,1,1,0,2
+OralTriD/OLK/Images/OLK-n62.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n155.jpg,True,2,3,3,3,4
+OralTriD/OLK/Images/OLK-n63.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n109.jpg,True,2,0,3,0,3
+OralTriD/OLK/Images/OLK-n64.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n65.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n66.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n66.jpg,True,4,2,0,4,3
+OralTriD/OLK/Images/OLK-n67.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n105.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n68.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n68.jpg,True,2,2,1,0,2
+OralTriD/OLK/Images/OLK-n69.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OLK/Images/OLK-n7.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n7.jpg,True,4,1,1,0,2
+OralTriD/OLK/Images/OLK-n70.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n158.jpg,True,2,2,2,0,3
+OralTriD/OLK/Images/OLK-n71.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n119.jpg,True,2,4,0,0,1
+OralTriD/OLK/Images/OLK-n72.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n229.jpg,True,4,3,2,4,4
+OralTriD/OLK/Images/OLK-n73.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n74.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n74.jpg,True,0,1,2,2,1
+OralTriD/OLK/Images/OLK-n75.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n76.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n154.jpg,True,3,3,0,4,4
+OralTriD/OLK/Images/OLK-n77.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n129.jpg,True,2,3,3,4,0
+OralTriD/OLK/Images/OLK-n78.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n227.jpg,True,3,4,4,3,3
+OralTriD/OLK/Images/OLK-n79.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n8.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n130.jpg,True,0,0,3,2,1
+OralTriD/OLK/Images/OLK-n80.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n193.jpg,True,1,0,1,1,1
+OralTriD/OLK/Images/OLK-n81.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n81.jpg,True,1,0,4,0,0
+OralTriD/OLK/Images/OLK-n82.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n103.jpg,True,4,4,1,3,0
+OralTriD/OLK/Images/OLK-n83.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n83.jpg,True,4,1,4,2,3
+OralTriD/OLK/Images/OLK-n84.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n141.jpg,True,4,2,1,3,3
+OralTriD/OLK/Images/OLK-n85.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n17.jpg,True,2,1,2,0,0
+OralTriD/OLK/Images/OLK-n86.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n100.jpg,True,1,2,2,2,0
+OralTriD/OLK/Images/OLK-n87.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n87.jpg,True,0,3,3,3,3
+OralTriD/OLK/Images/OLK-n88.jpg,Leukoplakia,OralTriD/OBU/Images/OBU-n177.jpg,True,3,0,0,1,3
+OralTriD/OLK/Images/OLK-n89.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n102.jpg,True,3,1,1,2,1
+OralTriD/OLK/Images/OLK-n9.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n116.jpg,True,0,4,2,2,0
+OralTriD/OLK/Images/OLK-n90.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n90.jpg,True,4,4,4,4,3
+OralTriD/OLK/Images/OLK-n91.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n227.jpg,True,3,4,4,3,3
+OralTriD/OLK/Images/OLK-n92.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n260.jpg,True,4,0,2,3,4
+OralTriD/OLK/Images/OLK-n93.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n90.jpg,True,4,4,4,4,3
+OralTriD/OLK/Images/OLK-n94.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n242.jpg,True,4,1,0,3,3
+OralTriD/OLK/Images/OLK-n95.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n45.jpg,True,3,3,0,2,0
+OralTriD/OLK/Images/OLK-n96.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLK/Images/OLK-n97.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n154.jpg,True,0,3,4,1,1
+OralTriD/OLK/Images/OLK-n98.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n110.jpg,True,3,4,0,4,2
+OralTriD/OLK/Images/OLK-n99.jpg,Leukoplakia,OralTriD/OLK/Images/OLK-n99.jpg,True,1,0,1,4,2
+OralTriD/OLP/Images/OLP-n1.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n1.jpg,True,1,0,0,3,0
+OralTriD/OLP/Images/OLP-n10.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n102.jpg,True,4,4,3,0,1
+OralTriD/OLP/Images/OLP-n100.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n101.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n101.jpg,False,1,4,1,1,4
+OralTriD/OLP/Images/OLP-n102.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n102.jpg,True,4,4,1,0,0
+OralTriD/OLP/Images/OLP-n103.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n103.jpg,True,2,1,2,0,0
+OralTriD/OLP/Images/OLP-n104.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n122.jpg,True,0,3,0,2,4
+OralTriD/OLP/Images/OLP-n105.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n122.jpg,True,0,3,0,2,4
+OralTriD/OLP/Images/OLP-n106.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n106.jpg,True,4,3,3,0,4
+OralTriD/OLP/Images/OLP-n107.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n107.jpg,True,1,0,0,2,1
+OralTriD/OLP/Images/OLP-n108.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n153.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n109.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n125.jpg,True,0,0,2,2,2
+OralTriD/OLP/Images/OLP-n11.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n122.jpg,True,0,3,0,2,4
+OralTriD/OLP/Images/OLP-n110.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n77.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n111.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n112.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n113.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n113.jpg,True,2,2,4,2,0
+OralTriD/OLP/Images/OLP-n114.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n114.jpg,True,0,2,2,1,3
+OralTriD/OLP/Images/OLP-n115.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n115.jpg,True,1,2,0,0,3
+OralTriD/OLP/Images/OLP-n116.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n117.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n118.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n118.jpg,True,4,2,4,1,0
+OralTriD/OLP/Images/OLP-n119.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n281.jpg,True,0,3,1,4,3
+OralTriD/OLP/Images/OLP-n12.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n12.jpg,True,3,0,0,3,0
+OralTriD/OLP/Images/OLP-n120.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n120.jpg,True,3,3,2,4,4
+OralTriD/OLP/Images/OLP-n121.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n121.jpg,True,4,1,3,1,0
+OralTriD/OLP/Images/OLP-n122.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n279.jpg,True,4,0,3,2,1
+OralTriD/OLP/Images/OLP-n123.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n124.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n125.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n125.jpg,True,2,3,1,4,2
+OralTriD/OLP/Images/OLP-n126.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n145.jpg,True,2,4,2,4,0
+OralTriD/OLP/Images/OLP-n127.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n128.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n128.jpg,True,3,4,0,4,2
+OralTriD/OLP/Images/OLP-n129.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n13.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n13.jpg,True,0,2,4,1,1
+OralTriD/OLP/Images/OLP-n130.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n130.jpg,True,3,3,0,2,1
+OralTriD/OLP/Images/OLP-n131.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n131.jpg,True,2,1,2,3,3
+OralTriD/OLP/Images/OLP-n132.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n133.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n133.jpg,True,0,0,1,2,2
+OralTriD/OLP/Images/OLP-n134.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n134.jpg,True,2,2,2,2,2
+OralTriD/OLP/Images/OLP-n135.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n135.jpg,True,0,4,4,4,2
+OralTriD/OLP/Images/OLP-n136.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n137.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n138.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n31.jpg,True,4,4,3,2,4
+OralTriD/OLP/Images/OLP-n139.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n139.jpg,True,0,2,1,2,1
+OralTriD/OLP/Images/OLP-n14.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n14.jpg,True,3,1,1,3,1
+OralTriD/OLP/Images/OLP-n140.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n140.jpg,True,2,1,1,0,2
+OralTriD/OLP/Images/OLP-n141.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n141.jpg,True,3,0,3,3,2
+OralTriD/OLP/Images/OLP-n142.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n143.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n144.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n145.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n145.jpg,True,0,1,1,3,4
+OralTriD/OLP/Images/OLP-n146.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n146.jpg,True,4,3,4,4,4
+OralTriD/OLP/Images/OLP-n147.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n147.jpg,False,3,0,2,4,2
+OralTriD/OLP/Images/OLP-n148.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,True,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n149.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n149.jpg,True,2,0,2,0,1
+OralTriD/OLP/Images/OLP-n15.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n149.jpg,True,2,0,2,0,1
+OralTriD/OLP/Images/OLP-n150.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n106.jpg,True,4,3,3,0,4
+OralTriD/OLP/Images/OLP-n151.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n152.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n152.jpg,True,2,1,2,0,2
+OralTriD/OLP/Images/OLP-n153.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n153.jpg,True,2,2,2,4,0
+OralTriD/OLP/Images/OLP-n154.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n154.jpg,True,2,2,3,1,3
+OralTriD/OLP/Images/OLP-n155.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,True,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n156.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n149.jpg,True,2,0,2,0,1
+OralTriD/OLP/Images/OLP-n157.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n157.jpg,True,4,0,4,1,1
+OralTriD/OLP/Images/OLP-n158.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n159.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n16.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n115.jpg,True,1,2,0,0,3
+OralTriD/OLP/Images/OLP-n160.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n103.jpg,True,2,1,2,0,0
+OralTriD/OLP/Images/OLP-n161.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n161.jpg,True,3,1,3,4,3
+OralTriD/OLP/Images/OLP-n162.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n162.jpg,True,2,2,0,1,2
+OralTriD/OLP/Images/OLP-n163.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n281.jpg,True,0,3,1,4,3
+OralTriD/OLP/Images/OLP-n164.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n176.jpg,True,3,2,4,3,4
+OralTriD/OLP/Images/OLP-n165.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n165.jpg,True,3,1,2,1,4
+OralTriD/OLP/Images/OLP-n166.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n167.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n168.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n169.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,False,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n17.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n286.jpg,True,3,4,0,4,0
+OralTriD/OLP/Images/OLP-n170.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n171.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n172.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n173.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n257.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n174.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n175.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n176.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLP/Images/OLP-n177.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n177.jpg,True,2,0,4,3,0
+OralTriD/OLP/Images/OLP-n178.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n179.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n179.jpg,True,0,3,0,0,0
+OralTriD/OLP/Images/OLP-n18.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n257.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n180.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n181.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n182.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n161.jpg,True,3,1,3,4,3
+OralTriD/OLP/Images/OLP-n183.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n183.jpg,True,4,3,1,2,2
+OralTriD/OLP/Images/OLP-n184.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n128.jpg,True,3,4,0,4,2
+OralTriD/OLP/Images/OLP-n185.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n185.jpg,True,1,3,2,0,4
+OralTriD/OLP/Images/OLP-n186.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,True,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n187.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n187.jpg,True,2,2,2,3,3
+OralTriD/OLP/Images/OLP-n188.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n189.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n135.jpg,True,0,4,4,4,2
+OralTriD/OLP/Images/OLP-n19.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n19.jpg,True,3,2,1,2,0
+OralTriD/OLP/Images/OLP-n190.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n190.jpg,True,3,4,3,4,2
+OralTriD/OLP/Images/OLP-n191.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n191.jpg,True,4,1,1,4,4
+OralTriD/OLP/Images/OLP-n192.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n192.jpg,True,0,4,3,4,0
+OralTriD/OLP/Images/OLP-n193.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n102.jpg,True,4,4,1,0,0
+OralTriD/OLP/Images/OLP-n194.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n195.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n195.jpg,True,1,4,4,1,4
+OralTriD/OLP/Images/OLP-n196.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n197.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n286.jpg,True,3,4,0,4,0
+OralTriD/OLP/Images/OLP-n198.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n199.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n125.jpg,True,2,3,1,4,2
+OralTriD/OLP/Images/OLP-n2.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n2.jpg,True,4,3,3,1,0
+OralTriD/OLP/Images/OLP-n20.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n20.jpg,True,1,2,3,3,3
+OralTriD/OLP/Images/OLP-n200.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n107.jpg,True,1,0,0,2,1
+OralTriD/OLP/Images/OLP-n201.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n201.jpg,True,1,0,2,0,2
+OralTriD/OLP/Images/OLP-n202.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n103.jpg,True,2,1,2,0,0
+OralTriD/OLP/Images/OLP-n203.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n286.jpg,True,3,4,0,4,0
+OralTriD/OLP/Images/OLP-n204.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n187.jpg,True,2,2,2,3,3
+OralTriD/OLP/Images/OLP-n205.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n204.jpg,True,3,3,1,0,1
+OralTriD/OLP/Images/OLP-n206.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n207.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n165.jpg,True,3,1,2,1,4
+OralTriD/OLP/Images/OLP-n208.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n114.jpg,True,0,2,2,1,3
+OralTriD/OLP/Images/OLP-n209.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n102.jpg,True,4,4,1,0,0
+OralTriD/OLP/Images/OLP-n21.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n157.jpg,True,4,0,4,1,1
+OralTriD/OLP/Images/OLP-n210.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n187.jpg,True,2,2,2,3,3
+OralTriD/OLP/Images/OLP-n211.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n211.jpg,True,1,2,3,0,3
+OralTriD/OLP/Images/OLP-n212.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n153.jpg,True,2,2,2,4,0
+OralTriD/OLP/Images/OLP-n213.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n113.jpg,True,2,2,4,2,0
+OralTriD/OLP/Images/OLP-n214.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n113.jpg,True,2,2,4,2,0
+OralTriD/OLP/Images/OLP-n215.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n141.jpg,True,1,0,0,2,1
+OralTriD/OLP/Images/OLP-n216.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n146.jpg,True,4,3,4,4,4
+OralTriD/OLP/Images/OLP-n217.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n165.jpg,True,3,1,2,1,4
+OralTriD/OLP/Images/OLP-n218.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n219.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n22.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n22.jpg,True,0,0,4,0,1
+OralTriD/OLP/Images/OLP-n220.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n221.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n20.jpg,True,1,2,3,3,3
+OralTriD/OLP/Images/OLP-n222.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n222.jpg,True,4,1,1,4,4
+OralTriD/OLP/Images/OLP-n223.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n161.jpg,True,3,1,3,4,3
+OralTriD/OLP/Images/OLP-n224.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n224.jpg,True,3,0,4,0,4
+OralTriD/OLP/Images/OLP-n225.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n226.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n13.jpg,True,0,2,4,1,1
+OralTriD/OLP/Images/OLP-n227.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n115.jpg,True,1,2,0,0,3
+OralTriD/OLP/Images/OLP-n228.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n228.jpg,True,2,1,3,0,3
+OralTriD/OLP/Images/OLP-n229.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n177.jpg,True,2,0,4,3,0
+OralTriD/OLP/Images/OLP-n23.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n77.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n230.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n128.jpg,True,3,4,0,4,2
+OralTriD/OLP/Images/OLP-n231.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n279.jpg,True,4,0,3,2,1
+OralTriD/OLP/Images/OLP-n232.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n232.jpg,True,4,2,4,3,3
+OralTriD/OLP/Images/OLP-n233.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n185.jpg,True,1,3,2,0,4
+OralTriD/OLP/Images/OLP-n234.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n234.jpg,True,3,1,4,2,3
+OralTriD/OLP/Images/OLP-n235.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n232.jpg,True,4,2,4,3,3
+OralTriD/OLP/Images/OLP-n236.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n236.jpg,True,2,3,0,1,1
+OralTriD/OLP/Images/OLP-n237.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n238.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n128.jpg,True,3,4,0,4,2
+OralTriD/OLP/Images/OLP-n239.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n24.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n187.jpg,True,2,2,2,3,3
+OralTriD/OLP/Images/OLP-n240.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n141.jpg,True,3,0,3,3,2
+OralTriD/OLP/Images/OLP-n241.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n234.jpg,True,3,1,4,2,3
+OralTriD/OLP/Images/OLP-n242.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n242.jpg,True,4,4,0,3,4
+OralTriD/OLP/Images/OLP-n243.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n124.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n244.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n195.jpg,True,1,4,4,1,4
+OralTriD/OLP/Images/OLP-n245.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n246.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n257.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n247.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n222.jpg,True,4,1,1,4,4
+OralTriD/OLP/Images/OLP-n248.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n249.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n25.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n183.jpg,True,4,3,1,2,2
+OralTriD/OLP/Images/OLP-n250.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n251.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n204.jpg,True,3,3,1,0,1
+OralTriD/OLP/Images/OLP-n252.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n152.jpg,True,2,1,2,0,2
+OralTriD/OLP/Images/OLP-n253.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n141.jpg,True,3,0,3,3,2
+OralTriD/OLP/Images/OLP-n254.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n254.jpg,True,3,3,2,0,2
+OralTriD/OLP/Images/OLP-n255.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n45.jpg,True,3,1,0,2,4
+OralTriD/OLP/Images/OLP-n256.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n103.jpg,True,2,1,2,0,0
+OralTriD/OLP/Images/OLP-n257.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n258.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n242.jpg,True,4,4,0,3,4
+OralTriD/OLP/Images/OLP-n259.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n259.jpg,True,1,4,0,0,2
+OralTriD/OLP/Images/OLP-n26.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n139.jpg,True,0,2,1,2,1
+OralTriD/OLP/Images/OLP-n260.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n260.jpg,True,2,1,1,1,0
+OralTriD/OLP/Images/OLP-n261.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n107.jpg,True,1,0,0,2,1
+OralTriD/OLP/Images/OLP-n262.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLP/Images/OLP-n263.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n263.jpg,True,3,1,0,1,2
+OralTriD/OLP/Images/OLP-n264.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n265.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n201.jpg,True,1,0,2,0,2
+OralTriD/OLP/Images/OLP-n266.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n131.jpg,True,2,1,2,3,3
+OralTriD/OLP/Images/OLP-n267.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n128.jpg,True,3,4,0,4,2
+OralTriD/OLP/Images/OLP-n268.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n179.jpg,True,0,3,0,0,0
+OralTriD/OLP/Images/OLP-n269.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n263.jpg,True,3,1,0,1,2
+OralTriD/OLP/Images/OLP-n27.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n187.jpg,True,2,2,2,3,3
+OralTriD/OLP/Images/OLP-n270.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n271.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n224.jpg,True,3,0,4,0,4
+OralTriD/OLP/Images/OLP-n272.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n273.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n106.jpg,True,4,3,3,0,4
+OralTriD/OLP/Images/OLP-n274.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,True,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n275.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n276.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n204.jpg,True,3,3,1,0,1
+OralTriD/OLP/Images/OLP-n277.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n277.jpg,True,4,3,3,0,1
+OralTriD/OLP/Images/OLP-n278.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n259.jpg,True,1,4,0,0,2
+OralTriD/OLP/Images/OLP-n279.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n279.jpg,True,1,4,0,3,1
+OralTriD/OLP/Images/OLP-n28.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n102.jpg,True,4,4,1,0,0
+OralTriD/OLP/Images/OLP-n280.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n281.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n286.jpg,True,3,4,0,4,0
+OralTriD/OLP/Images/OLP-n282.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n135.jpg,True,0,4,4,4,2
+OralTriD/OLP/Images/OLP-n283.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n135.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n284.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n285.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n286.jpg,True,3,4,0,4,0
+OralTriD/OLP/Images/OLP-n286.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n157.jpg,True,4,0,4,1,1
+OralTriD/OLP/Images/OLP-n287.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n288.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n122.jpg,True,0,3,0,2,4
+OralTriD/OLP/Images/OLP-n289.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n128.jpg,True,3,4,0,4,2
+OralTriD/OLP/Images/OLP-n29.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n102.jpg,True,4,4,1,0,0
+OralTriD/OLP/Images/OLP-n290.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n77.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n291.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n191.jpg,True,4,1,1,4,4
+OralTriD/OLP/Images/OLP-n292.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n292.jpg,True,2,0,0,4,1
+OralTriD/OLP/Images/OLP-n293.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n293.jpg,True,2,4,2,3,3
+OralTriD/OLP/Images/OLP-n3.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n222.jpg,True,4,1,1,4,4
+OralTriD/OLP/Images/OLP-n30.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n30.jpg,True,1,4,1,1,3
+OralTriD/OLP/Images/OLP-n31.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n30.jpg,True,1,4,1,1,3
+OralTriD/OLP/Images/OLP-n32.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n103.jpg,True,2,1,2,0,0
+OralTriD/OLP/Images/OLP-n33.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n12.jpg,True,3,0,0,3,0
+OralTriD/OLP/Images/OLP-n34.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n35.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n228.jpg,True,2,1,3,0,3
+OralTriD/OLP/Images/OLP-n36.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n37.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n121.jpg,True,4,1,3,1,0
+OralTriD/OLP/Images/OLP-n38.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n103.jpg,True,2,1,2,0,0
+OralTriD/OLP/Images/OLP-n39.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n128.jpg,True,3,4,0,4,2
+OralTriD/OLP/Images/OLP-n4.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n120.jpg,True,3,3,2,4,4
+OralTriD/OLP/Images/OLP-n40.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n279.jpg,True,1,4,0,3,1
+OralTriD/OLP/Images/OLP-n41.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n41.jpg,True,0,3,2,3,4
+OralTriD/OLP/Images/OLP-n42.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n42.jpg,True,0,4,2,3,0
+OralTriD/OLP/Images/OLP-n43.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n44.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n257.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n45.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n45.jpg,True,1,2,3,0,4
+OralTriD/OLP/Images/OLP-n46.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n47.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n48.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n257.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n49.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n211.jpg,True,1,2,3,0,3
+OralTriD/OLP/Images/OLP-n5.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n125.jpg,True,2,3,1,4,2
+OralTriD/OLP/Images/OLP-n50.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n139.jpg,True,1,1,4,2,3
+OralTriD/OLP/Images/OLP-n51.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n103.jpg,True,2,1,2,0,0
+OralTriD/OLP/Images/OLP-n52.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n52.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n53.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n53.jpg,True,1,2,4,1,4
+OralTriD/OLP/Images/OLP-n54.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n55.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n130.jpg,True,3,3,0,2,1
+OralTriD/OLP/Images/OLP-n56.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,True,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n57.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n58.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n77.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n59.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n6.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n6.jpg,False,1,1,4,4,1
+OralTriD/OLP/Images/OLP-n60.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,False,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n61.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n62.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n236.jpg,True,2,3,0,1,1
+OralTriD/OLP/Images/OLP-n63.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n217.jpg,True,3,1,0,4,2
+OralTriD/OLP/Images/OLP-n64.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n64.jpg,True,0,1,2,4,0
+OralTriD/OLP/Images/OLP-n65.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n152.jpg,True,2,1,2,0,2
+OralTriD/OLP/Images/OLP-n66.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n257.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n67.jpg,Lichen planus,OralTriD/OBU/Images/OBU-n145.jpg,True,2,4,2,4,0
+OralTriD/OLP/Images/OLP-n68.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n65.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n69.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n7.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n138.jpg,True,1,3,4,1,4
+OralTriD/OLP/Images/OLP-n70.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n232.jpg,True,4,2,4,3,3
+OralTriD/OLP/Images/OLP-n71.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n71.jpg,True,0,3,4,3,2
+OralTriD/OLP/Images/OLP-n72.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n73.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n73.jpg,True,2,4,1,0,3
+OralTriD/OLP/Images/OLP-n74.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n125.jpg,True,2,3,1,4,2
+OralTriD/OLP/Images/OLP-n75.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n20.jpg,True,1,2,3,3,3
+OralTriD/OLP/Images/OLP-n76.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n190.jpg,True,3,4,3,4,2
+OralTriD/OLP/Images/OLP-n77.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n187.jpg,True,2,2,2,3,3
+OralTriD/OLP/Images/OLP-n78.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n21.jpg,True,0,0,3,2,1
+OralTriD/OLP/Images/OLP-n79.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n260.jpg,True,2,1,1,1,0
+OralTriD/OLP/Images/OLP-n8.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n134.jpg,True,2,2,2,2,2
+OralTriD/OLP/Images/OLP-n80.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n30.jpg,True,1,4,1,1,3
+OralTriD/OLP/Images/OLP-n81.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n153.jpg,True,2,2,2,4,0
+OralTriD/OLP/Images/OLP-n82.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n83.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n117.jpg,True,1,2,2,0,3
+OralTriD/OLP/Images/OLP-n84.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n111.jpg,True,4,4,1,3,0
+OralTriD/OLP/Images/OLP-n85.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n85.jpg,True,3,1,3,1,0
+OralTriD/OLP/Images/OLP-n86.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n102.jpg,True,4,4,1,0,0
+OralTriD/OLP/Images/OLP-n87.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n232.jpg,True,4,2,4,3,3
+OralTriD/OLP/Images/OLP-n88.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n52.jpg,True,4,2,1,3,3
+OralTriD/OLP/Images/OLP-n89.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n111.jpg,True,2,2,0,1,2
+OralTriD/OLP/Images/OLP-n9.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n165.jpg,True,3,1,2,1,4
+OralTriD/OLP/Images/OLP-n90.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n192.jpg,True,0,4,3,4,0
+OralTriD/OLP/Images/OLP-n91.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n133.jpg,True,0,0,1,2,2
+OralTriD/OLP/Images/OLP-n92.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n92.jpg,True,4,4,2,3,3
+OralTriD/OLP/Images/OLP-n93.jpg,Lichen planus,OralTriD/OLK/Images/OLK-n13.jpg,True,1,1,4,1,2
+OralTriD/OLP/Images/OLP-n94.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n148.jpg,True,2,3,4,1,4
+OralTriD/OLP/Images/OLP-n95.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n42.jpg,True,0,4,2,3,0
+OralTriD/OLP/Images/OLP-n96.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n152.jpg,True,2,1,2,0,2
+OralTriD/OLP/Images/OLP-n97.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n263.jpg,True,3,1,0,1,2
+OralTriD/OLP/Images/OLP-n98.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n42.jpg,True,0,4,2,3,0
+OralTriD/OLP/Images/OLP-n99.jpg,Lichen planus,OralTriD/OLP/Images/OLP-n115.jpg,True,1,2,0,0,3

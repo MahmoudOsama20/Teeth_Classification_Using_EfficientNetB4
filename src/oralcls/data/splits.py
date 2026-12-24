@@ -24,7 +24,7 @@ import numpy as np
 import pandas as pd
 
 from oralcls.config import load_config
-from oralcls.constants import CLASS_NAMES, CODE_TO_INDEX, NUM_CLASSES
+from oralcls.constants import CLASS_NAMES
 from oralcls.data.index import parse_name, source_key
 
 VERDICTS = ("same_photo", "same_shoot", "different")
@@ -90,7 +90,12 @@ def connected_ids(
 
 
 def stratified_group_folds(
-    labels: Sequence[str], groups: Sequence[str], n_folds: int, seed: int
+    labels: Sequence[str],
+    groups: Sequence[str],
+    n_folds: int,
+    seed: int,
+    classes: Sequence[str] = CLASS_NAMES,
+    key: Callable = source_key,
 ) -> np.ndarray:
     """Fold per item: groups stay whole and every class is spread as evenly as possible.
 
@@ -98,17 +103,18 @@ def stratified_group_folds(
     shares stay most even. Only NumPy's frozen `RandomState` is used, so the same seed gives the
     same folds with any library version.
     """
-    names = sorted(set(groups), key=source_key)
+    names = sorted(set(groups), key=key)
     position = {g: i for i, g in enumerate(names)}
-    counts = np.zeros((len(names), NUM_CLASSES), dtype=int)
+    column = {c: i for i, c in enumerate(classes)}
+    counts = np.zeros((len(names), len(classes)), dtype=int)
     for label, group in zip(labels, groups, strict=True):
-        counts[position[group], CODE_TO_INDEX[label]] += 1
+        counts[position[group], column[label]] += 1
     total = np.maximum(counts.sum(axis=0), 1)
 
     rng = np.random.RandomState(seed)
     order = rng.permutation(len(names))
     order = order[np.argsort(-counts[order].std(axis=1), kind="stable")]
-    per_fold = np.zeros((n_folds, NUM_CLASSES), dtype=int)
+    per_fold = np.zeros((n_folds, len(classes)), dtype=int)
     fold_of = np.empty(len(names), dtype=int)
     for g in order:
         options = []
