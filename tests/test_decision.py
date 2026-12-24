@@ -1,24 +1,29 @@
-"""Checks the four rules of Phase 5 with made-up answers of a new model."""
+"""Checks the four rules of Phase 5 with made-up answers of a new model, and the report about it."""
 
+import re
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import pytest
 
+from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES, NUM_CLASSES
 from oralcls.decision import (
     CURRENT,
     NEW,
+    TITLES,
     alarm_table,
-    cancer_table,
     check_rules,
+    load_answers,
     load_held_out,
+    people_table,
     rule_table,
     verdict,
 )
+from oralcls.evaluation import answer_table, class_table
 from oralcls.metrics import PROBABILITY_COLUMNS
-from oralcls.report import load_predictions
+from oralcls.report import load_predictions, score_table
 
 ROOT = Path(__file__).parents[1]
 LIMITS = {CURRENT: 0.5, NEW: 0.5}
@@ -164,12 +169,38 @@ def test_the_tables_show_both_models(good):
         ["| Mild canker sores", "15"],
         ["| Injuries", "5"],
     ]
-    people = [0] * 5 + [1] * 5 + [2] * 15 + [3] * 5
+
+
+def test_every_person_has_one_vote_in_the_last_table(good):
+    # Two people with cancer, three with other sores. The last one has photos of two kinds.
+    people = ["a"] * 5 + ["b"] * 5 + ["c"] * 10 + ["d"] * 4 + ["e"] * 6
     for table in good["autooral"].values():
         table["group_id"] = people
-    table = cancer_table(good, LIMITS, n_draws=50)
-    assert len(table) == 2 + 2 * 2 * 2
-    assert table[2].startswith("| BMIOCD | Current model | 100% (")
+    now, new = good["autooral"].values()
+    now["p_MC"] = [0.9] * 10 + [0.7] * 14 + [0.1] * 6
+    new["p_MC"] = [0.9] * 5 + [0.3] * 5 + [0.7] * 10 + [0.1] * 10
+    lines = [line.split(" | ") for line in people_table(good, LIMITS, n_draws=50)[2:]]
+    assert [line[0].lstrip("| ") for line in lines[::3]] == [
+        "BMIOCD, 20 with cancer and 20 without",
+        "Autooral, 2 with cancer and 2 without",
+        "Both, 22 with cancer and 22 without",
+    ]
+    shares = [[cell.split("%")[0] for cell in line[2:4]] for line in lines]
+    assert shares[3:6] == [["100", "75"], ["100", "50"], ["100", "50"]]
+    assert shares[7:] == [["100", "95"], ["9", "5"]]  # 22 and 21 of 22, then 2 and 1 of 22
+    del good["autooral"]
+    assert len(people_table(good, LIMITS, n_draws=50)) == 2 + 3
+
+
+def test_a_class_can_count_like_an_alarm():
+    kinds = ["Cancer"] * 4 + ["Injuries"] * 2
+    table = photos(kinds, [0.9, 0.9, 0.2, 0.2, 0.2, 0.2])  # without cancer it is lichen planus
+    table.loc[[3, 4], ["p_OLP", "p_OT"]] = [0.1, 0.7]
+    both = {CURRENT: table, NEW: table}
+    for also, cancer, injuries in ((None, 50, 0), ("OLP", 75, 50)):
+        lines = alarm_table(both, LIMITS, n_draws=50, also=also)
+        assert lines[2].startswith(f"| Cancer | 4 | {cancer}% (")
+        assert lines[3].startswith(f"| Injuries | 2 | {injuries}% (")
 
 
 def test_answers_are_only_used_with_the_right_folds(tmp_path):
@@ -186,3 +217,42 @@ def test_answers_are_only_used_with_the_right_folds(tmp_path):
     table.assign(fold=0)[columns].to_csv(tmp_path / "folds.csv", index=False)
     with pytest.raises(ValueError, match="not those of the split file"):
         load_held_out(tmp_path / "folds.csv", extra)
+
+
+def without_ranges(text: str) -> str:
+    """The scores alone, because their ranges can shift a little with the NumPy version."""
+    return re.sub(r" \([-+]?[\d.]+ to [-+]?[\d.]+\)", "", text)
+
+
+def test_the_report_matches_the_answers():
+    config = load_config(ROOT / "configs/train/ulcers.yaml")
+    config["data"]["splits_csv"] = ROOT / config["data"]["splits_csv"]
+    config["extra"]["splits_csv"] = ROOT / config["extra"]["splits_csv"]
+    answers, limits = load_answers(config, ROOT / "reports/predictions")
+    # Both models were asked about the same outside photos, and the same ones count.
+    for name in ("bmiocd", "autooral"):
+        now, new = (answers[name][n][["path", "kind", "group_id"]] for n in (CURRENT, NEW))
+        pd.testing.assert_frame_equal(now, new)
+
+    # The first rule depends on the range of a change, but the change is far from zero.
+    rules = check_rules(answers, limits, n_draws=200)
+    lines = rule_table(rules) + people_table(answers, limits, n_draws=20)
+    lines += score_table(answers["own"], TITLES, n_draws=20)
+    lines += class_table(answers["own"][NEW], limits[NEW], n_draws=20)
+    lines += alarm_table(answers["autooral"], limits, n_draws=20)
+    for name in ("bmiocd", "autooral"):
+        lines += alarm_table(answers[name], limits, n_draws=20, also="OLP")
+    for name in ("oraltrid", "bmiocd", "autooral"):
+        for model, table in answers[name].items():
+            lines += answer_table(table, limits[model])
+    written = (ROOT / "reports/ulcers.md").read_text(encoding="utf-8")
+    for line in lines:
+        assert without_ranges(line) in without_ranges(written)
+    assert verdict(rules) in written
+
+    # The app uses the model that the rules name, with its own limit.
+    settings = load_config(ROOT / "configs/app.yaml")
+    for model, name in (("app", NEW), ("earlier", CURRENT)):
+        assert settings[model]["picked"] == name
+        assert settings[model]["cancer_limit"] == limits[name]
+    assert verdict(rules) == "By the rules, the new model replaces the current one."

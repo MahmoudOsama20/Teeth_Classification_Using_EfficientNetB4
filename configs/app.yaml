@@ -1,9 +1,16 @@
-# What the app needs besides the model file. Both numbers were set before the model saw any outside
-# photo. They come from photos that the models of the cross-validation had not seen:
+# What the app needs besides the model file. The numbers of a model come only from our own photos, from
+# the models of the cross-validation that had not seen them, never from photos of other sources:
 #   python -m oralcls.confidence
 _base_: data.yaml
 
 app:
-  picked: dinov2_small_tuned   # the recipe that Phase 3 picked, in configs/train/models.yaml
-  temperature: 1.00            # corrects the confidence that the app shows, 1 changes nothing
-  cancer_limit: 0.4941         # alarm if mouth and oral cancer together are above this
+  picked: dinov2_small_ulcers              # the recipe, in configs/train/ulcers.yaml
+  predictions: reports/predictions/ulcers  # what the models of its cross-validation answered
+  temperature: 1.00                        # corrects the confidence shown, 1 changes nothing
+  cancer_limit: 0.3761                     # alarm if mouth and oral cancer together are above this
+
+earlier:                                   # the app's model until Phase 5, see reports/evaluation.md
+  picked: dinov2_small_tuned               # in configs/train/models.yaml
+  predictions: reports/predictions
+  temperature: 1.00
+  cancer_limit: 0.4941

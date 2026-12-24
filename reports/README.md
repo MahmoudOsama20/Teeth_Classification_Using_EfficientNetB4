@@ -5,12 +5,15 @@
 - `models.md` (Phase 3): the stronger models, and which one was picked for the app.
 - `evaluation.md` (Phase 4): the test of the picked model on photos from elsewhere and on bad photos, how far
   its confidence can be trusted, and whether the app goes on.
+- `ulcers.md` (Phase 5): whether a model that also learned from harmless ulcers replaces the picked one, by four
+  rules that were fixed before the training.
 - `predictions/`: what every model said about every photo, as class probabilities. The tables come
   from these files: `python -m oralcls.report` for the baseline, `python -m oralcls.compare` for the
   models of Phase 3. `predictions/changed/` holds the answers for photos that were made worse, with those of the
   same models for the photos as they are in `unchanged.csv`. `predictions/outside/` holds the answers for photos
-  from other collections. Both are for `python -m oralcls.evaluation`.
+  from other collections. Both are for `python -m oralcls.evaluation`. `predictions/ulcers/` holds the answers of
+  the model of Phase 5 in the same layout, for `python -m oralcls.decision`.
 - `figures/`: charts without dataset photos. Figures that show photos stay local, in `local_assets/`.
-- Later: fewer false cancer alarms (Phase 5) and explainability (Phase 6).
+- Later: explainability (Phase 6).
 
 Other CSV files here are git-ignored.

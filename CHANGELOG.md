@@ -2,7 +2,13 @@
 
 ## [Unreleased] - v2
 
-### Phase 5: Fewer false cancer alarms (in progress)
+### Phase 5: Fewer false cancer alarms (2026-12-24)
+- `reports/ulcers.md`: all four rules hold, so the app uses a new model. In photos from China that no model learned
+  from, 8% of the harmless ulcers set off the cancer alarm instead of 20%. The price: in the photos from
+  Bangladesh the alarm catches 10 of 22 mouths with cancer instead of 15. These are called lichen planus now, so
+  the app has to send people with that answer to a dentist too.
+- `configs/app.yaml`: the new model and its alarm limit (0.3761). The numbers of the one before it are kept as
+  `earlier`, and `python -m oralcls.confidence --model earlier` checks them.
 - `configs/train/ulcers.yaml`: the picked recipe also learns from 227 harmless ulcers and 293 lichen planus
   photos of OralTriD. The ulcers only teach "this is not cancer", because not all of them are canker sores.
 - `splits/oraltrid.csv`: folds for these photos. Photos that match, or that seem to be from the same visit,

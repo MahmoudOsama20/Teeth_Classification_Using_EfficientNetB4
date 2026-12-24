@@ -7,4 +7,5 @@ Thin launchers only. All logic lives in `src/oralcls`, so notebooks just clone, 
 - `kaggle_evaluation.ipynb`: trains the model for the app and tests it (Phase 4). It takes about 45
   minutes and stops by itself after an hour and a half.
 - `kaggle_ulcers.ipynb`: trains the same recipe with harmless ulcers and lichen planus photos of another
-  collection (Phase 5). The time is about the same, with the same limit.
+  collection, and with it the model that the app uses now (Phase 5). The time is about the same, with the same
+  limit.

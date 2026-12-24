@@ -1,6 +1,7 @@
 """Train the model for the app: the picked recipe on all photos that it may learn from.
 
-    python -m oralcls.app_model --config configs/train/evaluation.yaml
+    python -m oralcls.app_model                                             (the one in use)
+    python -m oralcls.app_model --config configs/train/evaluation.yaml      (until Phase 5)
 
 It writes `model.safetensors` and `model.json` to `outputs/<experiment>/app/`. No photo is left to
 score this model on. How good the recipe is comes from the cross-validation, and `oralcls.outside`
@@ -44,7 +45,7 @@ def is_right(chances: np.ndarray, labels: pd.Series) -> np.ndarray:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Train the picked recipe on all photos.")
-    parser.add_argument("--config", default="configs/train/evaluation.yaml")
+    parser.add_argument("--config", default="configs/train/ulcers.yaml")
     parser.add_argument("--data-root", default=None, help="overrides data.root in the config")
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     parser.add_argument("overrides", nargs="*", help="settings to change, e.g. train.images=1000")

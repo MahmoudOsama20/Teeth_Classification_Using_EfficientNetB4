@@ -2,6 +2,9 @@
 
     python -m oralcls.evaluation
 
+This is the model that Phase 3 picked. Since Phase 5 the app uses another one, see
+`oralcls.decision`.
+
 1. Every class on our own photos, from the cross-validation.
 2. The same photos made worse, see `oralcls.data.changes`.
 3. Photos from other sources, see `oralcls.outside`. Photos that are also in our collection don't
@@ -234,7 +237,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     config, folder = load_config(args.config), Path(args.predictions)
-    app = config["app"]
+    app = config["earlier"]
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
     run = load_predictions(folder, splits)[app["picked"]]
     lines = class_table(run, app["cancer_limit"])

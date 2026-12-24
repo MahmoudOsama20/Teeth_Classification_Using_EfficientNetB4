@@ -95,6 +95,12 @@ def load_predictions(
     return runs
 
 
+def load_picked(model: dict, splits: pd.DataFrame) -> pd.DataFrame:
+    """The same for one model of `configs/app.yaml`, which names its folder and its run."""
+    titles = BASELINE | MODELS | {model["picked"]: "The model of the app"}
+    return load_predictions(model["predictions"], splits, titles)[model["picked"]]
+
+
 def score_table(
     runs: dict[str, pd.DataFrame], titles: dict[str, str], n_draws: int = 2000
 ) -> list[str]:

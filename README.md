@@ -42,26 +42,30 @@ and the models that came after it:
 | Small CNN from scratch, v1 recipe | people it never saw | 48% (43 to 52) |
 | Small CNN from scratch, new recipe | people it never saw | 49% (45 to 52) |
 | DINOv2 features, simple classifier | people it never saw | 62% (58 to 66) |
-| **DINOv2 small, fine-tuned (picked for the app)** | people it never saw | **70% (67 to 74)** |
+| DINOv2 small, fine-tuned (picked in Phase 3) | people it never saw | 70% (67 to 74) |
+| **The same, also with harmless ulcers from elsewhere (in the app)** | people it never saw | **69% (66 to 73)** |
 
-Guessing gives about 14%. None of these is good enough to screen for cancer yet: the picked one misses
+Guessing gives about 14%. None of these is good enough to screen for cancer yet: the last two miss
 about a third of the cancer photos at one false alarm in ten. Details: [models](reports/models.md),
 [baseline](reports/baseline.md), [data card](DATA_CARD.md) and [data audit](reports/data_audit.md).
 
 ## Tested on photos from elsewhere
 
-The picked model learned from all of our photos and was then asked once about two collections from other
-teams. The rules were fixed before any of these photos was opened.
+The first test ([Phase 4](reports/evaluation.md)) showed that harmless ulcers from another collection, OralTriD, set
+off the cancer alarm half of the time. So a new model also learned from these ulcers. Four rules that were fixed
+before the training decided that it replaces the first one ([Phase 5](reports/ulcers.md)):
 
-- **Cancer (BMIOCD, Bangladesh):** a cancer photo gets a higher cancer score than another photo in 91% of the
-  cases (range 83 to 97), against 89% on our own photos. The app needed at least 75% to go on. It was an easy
-  test: the collection shows only 45 mouths, and most of those without cancer have no visible sore.
-- **Harmless ulcers (OralTriD):** 49% of them set off the cancer alarm. This is the biggest weakness, and
-  Phase 5 works on it: a new model also learns from these ulcers and is tested on photos from two other places.
-- **Lichen planus (OralTriD):** recognised in 78% of the photos.
+| Photos | What | First model | New model |
+|---|---|---:|---:|
+| Harmless ulcers from China (Autooral) | False cancer alarms | 20% (13 to 26) | **8% (4 to 11)** |
+| Cancer from China, 9 people (Autooral) | Caught by the alarm | 7 of 9 | 7 of 9 |
+| Cancer from Bangladesh, 22 mouths (BMIOCD) | Caught by the alarm | 15 of 22 | **10 of 22** |
+| Our own, people it never saw | Cancer caught at 10% false alarms | 66% (57 to 76) | 64% (56 to 74) |
 
-Blurry, sideways and heavily compressed photos hurt, dark ones hardly. Details:
-[test of the picked model](reports/evaluation.md).
+- **Neither model had learned from the photos from China and Bangladesh.** Each model answered them once.
+- **The price is more missed cancer in the photos from Bangladesh.** These mouths are mostly called lichen planus
+  now, a disease that a dentist has to see too. So the app will send people to a dentist for that answer as well.
+- **Blurry, sideways and heavily compressed photos hurt,** dark ones hardly (tested with the first model).
 
 ## Roadmap
 
@@ -72,7 +76,7 @@ Blurry, sideways and heavily compressed photos hurt, dark ones hardly. Details:
 | 2. Honest baseline (PyTorch) | ✅ done |
 | 3. Model development (pretrained networks, one picked for the app) | ✅ done |
 | 4. Evaluation and calibration | ✅ done |
-| 5. Fewer false cancer alarms | 🔄 in progress |
+| 5. Fewer false cancer alarms | ✅ done |
 | 6. Explainability (Grad-CAM) | ⬜ |
 | 7. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
 | 8. Optimization and ONNX export | ⬜ |
@@ -86,13 +90,13 @@ Blurry, sideways and heavily compressed photos hurt, dark ones hardly. Details:
 
 ```
 configs/            data.yaml, app.yaml, outside.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
-src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, ...)
+src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, decision, ...)
 app/                FastAPI + Gradio app (Phase 9)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline, models, evaluation, predictions of every model and figures
+reports/            data audit, baseline, models, evaluation, ulcers, predictions of every model and figures
 docker/             Dockerfile (Phase 10)
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -128,9 +132,9 @@ python -m oralcls.compare
 **Test of the picked model (Phase 4):**
 ```bash
 # how far its confidence can be trusted, and the limit of the cancer alarm
-python -m oralcls.confidence
-# the model for the app, trained on all photos, 2 minutes on a T4
-python -m oralcls.app_model --data-root local_assets/Teeth_Dataset
+python -m oralcls.confidence --model earlier
+# the first model for the app, trained on all photos, 2 minutes on a T4
+python -m oralcls.app_model --config configs/train/evaluation.yaml --data-root local_assets/Teeth_Dataset
 # 25 models that are also asked about blurry, dark, tilted ... photos, 20 minutes on 2× T4
 python -m oralcls.train --config configs/train/evaluation.yaml --data-root local_assets/Teeth_Dataset
 # photos from two other sources, 5 minutes each on a CPU, see configs/outside.yaml for the downloads
@@ -144,14 +148,16 @@ python -m oralcls.evaluation
 ```bash
 # small copies of the photos of OralTriD, see configs/outside.yaml for the download
 python -m oralcls.data.extra --zip OralTriD.zip extra.folder=local_assets/oraltrid
-# the same recipe, also with harmless ulcers and lichen planus from there, 25 minutes on 2× T4
+# the same recipe, also with harmless ulcers and lichen planus from there, 16 minutes on 2× T4
 python -m oralcls.train --config configs/train/ulcers.yaml --data-root local_assets/Teeth_Dataset extra.folder=local_assets/oraltrid
-# a new model for the app
-python -m oralcls.app_model --config configs/train/ulcers.yaml --data-root local_assets/Teeth_Dataset extra.folder=local_assets/oraltrid
-# asked about photos from other places, without those that it learned from
+# the model that the app uses now
+python -m oralcls.app_model --data-root local_assets/Teeth_Dataset extra.folder=local_assets/oraltrid
+# asked about photos from other places, without those that it learned from. The same with autooral
 python -m oralcls.outside bmiocd --zip "Dataset 1.zip" --model outputs/ulcers/app --data-root local_assets/Teeth_Dataset --learned local_assets/oraltrid/training --out reports/predictions/ulcers/outside
-# whether it replaces the current one, by four rules that were fixed before the training
+# whether it replaces the first one, by four rules that were fixed before the training
 python -m oralcls.decision
+# its confidence and the limit of its cancer alarm
+python -m oralcls.confidence
 ```
 Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
 `--trial` to `oralcls.train` for a quick check and a time estimate.

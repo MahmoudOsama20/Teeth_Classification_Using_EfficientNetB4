@@ -1,8 +1,12 @@
 # Test of the picked model (Phase 4)
 
+> Since Phase 5 the app uses a new model that also learned from harmless ulcers, see [ulcers.md](ulcers.md). This
+> report is about the model before it.
+
 DINOv2 small, fine-tuned, was picked in [Phase 3](models.md). Here it is tested on photos from two other
 collections and on our own photos made worse, and its confidence is checked. The tables come from the
-answers in [`predictions/`](predictions/): `python -m oralcls.evaluation` and `python -m oralcls.confidence`.
+answers in [`predictions/`](predictions/): `python -m oralcls.evaluation` and
+`python -m oralcls.confidence --model earlier`.
 
 ## Main findings
 

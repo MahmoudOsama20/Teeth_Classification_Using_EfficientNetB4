@@ -31,8 +31,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from oralcls.confidence import cancer_limit, cancer_score
+from oralcls.confidence import cancer_limit, cancer_score, chances_of
 from oralcls.config import load_config
+from oralcls.constants import CODE_TO_INDEX
 from oralcls.evaluation import (
     STOP_BELOW,
     answer_table,
@@ -50,6 +51,11 @@ CURRENT, NEW = "dinov2_small_tuned", "dinov2_small_ulcers"
 TITLES = {CURRENT: "Current model", NEW: "New model"}
 NEW_ANSWERS = "ulcers"  # the folder with the answers of the new model, laid out like its parent
 F1_MAY_FALL, CANCER_MAY_FALL = 0.02, 0.05
+CANCER_SCORES = {
+    "auc": "Cancer ranked above the others",
+    "caught": "Cancer caught",
+    "false_alarms": "False alarms",
+}
 
 Answers = dict[str, pd.DataFrame]  # of both models, about the same photos
 Row = tuple[str, bool]  # a line of the table of rules, and whether the rule holds
@@ -115,13 +121,21 @@ def rule(what: str, draws: dict[str, pd.Series], needed: str, holds: bool) -> Ro
     return "| " + " | ".join(cells) + " |", holds
 
 
-def alarm_draws(answers: Answers, kind: str, limits: dict, n_draws: int) -> dict[str, pd.Series]:
-    """Share of this kind of photo that sets off the alarm of each model."""
+def alarm_draws(
+    answers: Answers, kind: str, limits: dict, n_draws: int, also: str | None = None
+) -> dict[str, pd.Series]:
+    """Share of this kind of photo that sets off the alarm of each model.
+
+    With `also`, photos that get this class as the first answer count too.
+    """
     result = {}
     for name, table in answers.items():
 
         def alarm(part: pd.DataFrame, weights: np.ndarray, limit: float = limits[name]) -> dict:
-            return {"alarm": share(cancer_score(part) > limit, weights)}
+            hit = cancer_score(part) > limit
+            if also:
+                hit = hit | (chances_of(part).argmax(axis=1) == CODE_TO_INDEX[also])
+            return {"alarm": share(hit, weights)}
 
         result[name] = draws_of(table[table["kind"] == kind], alarm, n_draws)["alarm"]
     return result
@@ -196,35 +210,48 @@ def rule_table(rules: dict[int, list[Row]]) -> list[str]:
     return lines + [f"| {number} {line}" for number, rows in rules.items() for line, _ in rows]
 
 
-def alarm_table(answers: Answers, limits: dict[str, float], n_draws: int = 2000) -> list[str]:
-    """Markdown lines: how often each kind of outside photo sets off the alarm."""
+def alarm_table(
+    answers: Answers, limits: dict[str, float], n_draws: int = 2000, also: str | None = None
+) -> list[str]:
+    """Markdown lines: how often each kind of outside photo sets off the alarm.
+
+    With `also`, how often it does that or gets this class as the first answer.
+    """
     lines = [
         "| Photos of | Number | Current model | New model | Change |",
         "|---|---:|---:|---:|---:|",
     ]
     for kind, photos in answers[CURRENT].groupby("kind", sort=False):
-        cells = compare(alarm_draws(answers, kind, limits, n_draws))
+        cells = compare(alarm_draws(answers, kind, limits, n_draws, also))
         lines.append(f"| {kind} | {len(photos)} | " + " | ".join(cells) + " |")
     return lines
 
 
-def cancer_table(
+def people_table(
     answers: dict[str, Answers], limits: dict[str, float], n_draws: int = 2000
 ) -> list[str]:
-    """Markdown lines: the cancer test on outside photos. Every photo, and one vote per person."""
+    """Markdown lines: the cancer test on outside photos, with one vote per person.
+
+    This was added after the answers were seen. It is not part of the rules.
+    """
+    votes = {
+        title: {n: one_vote_each(table) for n, table in answers[name].items()}
+        for name, title in (("bmiocd", "BMIOCD"), ("autooral", "Autooral"))
+        if name in answers
+    }
+    if len(votes) == 2:
+        votes["Both"] = {n: pd.concat([part[n] for part in votes.values()]) for n in TITLES}
     lines = [
-        "| Photos | Model | Cancer ranked above other photos | Cancer caught | False alarms |",
+        "| People | What | Current model | New model | Change |",
         "|---|---|---:|---:|---:|",
     ]
-    for name, title in (("bmiocd", "BMIOCD"), ("autooral", "Autooral")):
-        if name not in answers:
-            continue
-        votes = {n: one_vote_each(table) for n, table in answers[name].items()}
-        for photos, tables in ((title, answers[name]), (f"{title}, one vote per person", votes)):
-            for n, draws in cancer_draws(tables, limits, n_draws).items():
-                result = with_range(draws)
-                cells = [percent(result.loc[s]) for s in ("auc", "caught", "false_alarms")]
-                lines.append(f"| {photos} | {TITLES[n]} | " + " | ".join(cells) + " |")
+    for title, tables in votes.items():
+        sick = int((tables[CURRENT]["kind"] == "Cancer").sum())
+        people = f"{title}, {sick} with cancer and {len(tables[CURRENT]) - sick} without"
+        draws = cancer_draws(tables, limits, n_draws)
+        for score, what in CANCER_SCORES.items():
+            cells = compare({n: table[score] for n, table in draws.items()})
+            lines.append(f"| {people} | {what} | " + " | ".join(cells) + " |")
     return lines
 
 
@@ -243,16 +270,19 @@ def main(argv: list[str] | None = None) -> int:
     print("\n".join(score_table(answers["own"], TITLES)), end="\n\n")
     print("\n".join(class_table(answers["own"][NEW], limits[NEW])), end="\n\n")
     if "bmiocd" in answers:
-        print("\n".join(cancer_table(answers, limits)), end="\n\n")
+        print("\n".join(people_table(answers, limits)), end="\n\n")
     known = {n: table[table["visit_known"]] for n, table in answers["oraltrid"].items()}
     print("OralTriD, only photos of which the visit is known (see oralcls.data.visits):\n")
     print("\n".join(alarm_table(known, limits)), end="\n\n")
-    for collection in ("oraltrid", "autooral"):
-        if collection in answers:
-            print(f"{collection}:\n\n" + "\n".join(alarm_table(answers[collection], limits)))
-            for name, table in answers[collection].items():
-                print(f"\n{TITLES[name]}:\n\n" + "\n".join(answer_table(table, limits[name])))
-            print()
+    for collection in ("oraltrid", "autooral", "bmiocd"):
+        if collection not in answers:
+            continue
+        print(f"{collection}:\n\n" + "\n".join(alarm_table(answers[collection], limits)))
+        print("\nThe alarm, or lichen planus as the first answer:\n")
+        print("\n".join(alarm_table(answers[collection], limits, also="OLP")))
+        for name, table in answers[collection].items():
+            print(f"\n{TITLES[name]}:\n\n" + "\n".join(answer_table(table, limits[name])))
+        print()
     return 0
 
 

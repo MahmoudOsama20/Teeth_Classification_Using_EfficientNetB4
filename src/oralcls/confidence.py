@@ -1,6 +1,7 @@
-"""Check whether the confidence of the picked model can be trusted, and set the cancer alarm.
+"""Check whether the confidence of the app's model can be trusted, and set the cancer alarm.
 
     python -m oralcls.confidence
+    python -m oralcls.confidence --model earlier      (the app's model until Phase 5)
 
 A model is well calibrated if it is right in 80% of the cases where it says 80%. If it is too sure
 or not sure enough, one number can correct that: the temperature. All probabilities are raised to
@@ -26,7 +27,7 @@ import pandas as pd
 from oralcls.config import load_config
 from oralcls.constants import CODE_TO_INDEX, MALIGNANT_INDICES
 from oralcls.metrics import FALSE_ALARMS, PROBABILITY_COLUMNS, draw_people, with_range
-from oralcls.report import load_predictions
+from oralcls.report import load_picked
 
 BINS = (0.0, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0)
 SMALLEST = 5e-6  # the files keep 5 digits, so a 0 there is anything below this
@@ -142,12 +143,12 @@ def confidence_table(before: pd.DataFrame, after: pd.DataFrame) -> list[str]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Check the confidence, set the cancer alarm.")
     parser.add_argument("--config", default="configs/app.yaml")
-    parser.add_argument("--predictions", default="reports/predictions")
+    parser.add_argument("--model", default="app", choices=("app", "earlier"))
     args = parser.parse_args(argv)
 
     config = load_config(args.config)
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
-    run = load_predictions(args.predictions, splits)[config["app"]["picked"]]
+    run = load_picked(config[args.model], splits)
     tested = corrected_out_of_fold(run)
     change = with_range(log_loss_draws(tested) - log_loss_draws(run)).loc["log_loss"]
     print("\n".join(confidence_table(run, tested)), end="\n\n")

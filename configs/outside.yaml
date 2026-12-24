@@ -27,7 +27,7 @@ outside:
   autooral:
     title: Autooral
     page: https://github.com/wurenkai/HF-UNet-and-Autooral-dataset   # `Autooral_dataset.zip`, 33 MB
-    checksum: null                                # added after the training, with the download
+    checksum: sha256:b415fe2c7449e8a1ccf44e32c44b697f336e9a7e5e6d58d10c4e8a665dae8d9d
     tables:                                       # the table that describes the photos of a folder
       Autooral_dataset/Train/data_train: Autooral_dataset/Training Set disease classification.xlsx
       Autooral_dataset/Val/data_val: Autooral_dataset/Validation Set Disease Classification.xlsx

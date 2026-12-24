@@ -62,7 +62,7 @@ def test_the_cancer_test_counts_both_cancer_classes(run, tmp_path):
     assert score == 1
     assert lines[3] == "| Made up | 100% (100 to 100) | 100% (100 to 100) | 0% (0 to 0) |"
     # Our own photos: the numbers of the plan, 89%, and 10% false alarms at the limit of the app.
-    limit = load_config(ROOT / "configs/app.yaml")["app"]["cancer_limit"]
+    limit = load_config(ROOT / "configs/app.yaml")["earlier"]["cancer_limit"]
     own = cancer_table(run, perfect, "Made up", limit, n_draws=50)[0][2]
     assert own.startswith("| Our own | 89% (")
     assert own.split(" | ")[3].startswith("10% (")
@@ -126,7 +126,7 @@ def without_ranges(text: str) -> str:
 
 def test_the_report_matches_the_predictions(run):
     config = load_config(ROOT / "configs/outside.yaml")
-    limit, collections = config["app"]["cancer_limit"], config["outside"]
+    limit, collections = config["earlier"]["cancer_limit"], config["outside"]
     folder = ROOT / "reports/predictions"
     splits = pd.read_csv(ROOT / "splits/splits.csv", keep_default_na=False)
     names = ("dinov2_small_tuned", *CHANGES)

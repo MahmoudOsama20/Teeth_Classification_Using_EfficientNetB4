@@ -116,7 +116,7 @@ def test_unknown_runs_and_options_are_refused(config, splits):
 def test_the_evaluation_trains_the_picked_recipe_without_changing_it():
     models = load_config(ROOT / "configs/train/models.yaml")
     evaluation = load_config(ROOT / "configs/train/evaluation.yaml")
-    picked = load_config(ROOT / "configs/app.yaml")["app"]["picked"]
+    picked = load_config(ROOT / "configs/app.yaml")["earlier"]["picked"]
     assert evaluation["picked"] == picked == "dinov2_small_tuned"
     assert evaluation["runs"][picked] == {**models["runs"][picked], "changes": True}
     same = ("seed", "data", "train")

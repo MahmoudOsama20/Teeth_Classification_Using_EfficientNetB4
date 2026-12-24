@@ -1,6 +1,6 @@
 # Phase 4, test the model that Phase 3 picked. The recipe is not changed.
 #   python -m oralcls.train --config configs/train/evaluation.yaml       (25 models, needs a GPU)
-#   python -m oralcls.app_model --config configs/train/evaluation.yaml   (the one for the app)
+#   python -m oralcls.app_model --config configs/train/evaluation.yaml   (the app's until Phase 5)
 _base_: models.yaml
 
 experiment: evaluation

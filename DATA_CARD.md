@@ -55,7 +55,7 @@ Other teams published these collections. None of their photos is in this reposit
 | [Autooral](https://github.com/wurenkai/HF-UNet-and-Autooral-dataset) | Testing only | 420 of ulcers from 80 people, 16 of the photos cancerous. The article names a hospital in Nanjing in one place and one in Shanghai in another, neither of them one of OralTriD's | Jiang et al., 2024, [doi:10.1038/s41598-024-69125-9](https://doi.org/10.1038/s41598-024-69125-9) | Not stated for the photos |
 
 Some of our own photos come from websites, so a photo could be in both. Such photos would be found by
-matching (`oralcls.outside`) and wouldn't count in the test. There are none in BMIOCD and OralTriD.
+matching (`oralcls.outside`) and wouldn't count in the test. There are none in BMIOCD, OralTriD and Autooral.
 
 **What the photos of OralTriD teach.** The lichen planus photos count as OLP. The benign ulcers are canker sores
 and injuries, and nothing says which is which. So they only teach "this is not cancer" and get none of the

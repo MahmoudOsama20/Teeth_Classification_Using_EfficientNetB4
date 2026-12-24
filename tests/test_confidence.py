@@ -23,7 +23,7 @@ from oralcls.confidence import (
 from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES, CODE_TO_INDEX, NUM_CLASSES
 from oralcls.metrics import PROBABILITY_COLUMNS, with_range
-from oralcls.report import load_predictions
+from oralcls.report import load_picked
 
 ROOT = Path(__file__).parents[1]
 
@@ -107,11 +107,13 @@ def test_the_table_counts_every_answer_once():
     assert all(row[1] == row[3] and row[2] == row[4].rstrip(" |") for row in rows)
 
 
-def test_the_settings_of_the_app_come_from_the_saved_predictions():
+@pytest.mark.parametrize("model", ["app", "earlier"])
+def test_the_settings_of_the_app_come_from_the_saved_predictions(model):
     config = load_config(ROOT / "configs/app.yaml")
-    app = config["app"]
+    app = config[model]
     splits = pd.read_csv(ROOT / config["data"]["splits_csv"], keep_default_na=False)
-    run = load_predictions(ROOT / "reports/predictions", splits)[app["picked"]]
+    run = load_picked({**app, "predictions": ROOT / app["predictions"]}, splits)
+    assert set(run["run"]) == {app["picked"]}
     assert app["cancer_limit"] == pytest.approx(cancer_limit(run), abs=1e-4)
     change = log_loss_draws(corrected_out_of_fold(run), 500) - log_loss_draws(run, 500)
     true = run["label"].map(CODE_TO_INDEX).to_numpy()
