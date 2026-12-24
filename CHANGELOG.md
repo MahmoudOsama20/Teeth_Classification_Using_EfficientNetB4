@@ -2,11 +2,15 @@
 
 ## [Unreleased] - v2
 
-### Phase 4: Test of the picked model (in progress)
+### Phase 4: Test of the picked model (2026-12-24)
+- `reports/evaluation.md`: on photos from another country, a cancer photo gets a higher cancer score than
+  another photo in 91% of the cases, so the app goes on. Benign ulcers are the biggest weakness: 49% of them
+  set off the cancer alarm.
 - `oralcls.app_model`: trains the model for the app, which is the picked recipe on all photos, and saves it
   with everything needed to repeat it.
 - `oralcls.outside`: asks this model about photos from two other collections. Photos that are also in our
-  own collection are found first and don't count.
+  own collection are found first and don't count. Copies inside a collection are found too: the 800 files of
+  BMIOCD show 45 mouths.
 - `oralcls.data.changes`: the held-out photos made blurry, dark, too bright, yellow, tilted or heavily
   compressed, each in a mild and a strong version.
 - `oralcls.confidence`: checks how far the confidence can be trusted, and sets the limit of the cancer

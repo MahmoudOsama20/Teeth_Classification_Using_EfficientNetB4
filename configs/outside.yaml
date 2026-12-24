@@ -3,6 +3,13 @@
 _base_: app.yaml
 
 outside:
+  bmiocd:
+    title: BMIOCD
+    page: https://data.mendeley.com/datasets/x4rkbb9zbk    # CC BY 4.0, `Dataset 1.zip`
+    checksum: sha256:33434c55da7f7aeefc04d013ad6aa8d3ef180dfd30ce457532cd642c2e3d1a61
+    photos:                                       # 800 files, but only 45 mouths, see DATA_CARD.md
+      Cancer: Dataset/*/Cancer/*
+      No cancer: Dataset/*/Non_Cancer/*           # ulcers, benign tumours, cysts, healthy mouths
   oraltrid:
     title: OralTriD
     page: https://zenodo.org/records/15702341     # CC BY 4.0

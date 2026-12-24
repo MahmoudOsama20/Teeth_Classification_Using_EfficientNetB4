@@ -1,11 +1,13 @@
 """Checks the tables of the evaluation with made-up answers."""
 
+import re
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import pytest
 
+from oralcls.confidence import confidence_table, corrected_out_of_fold
 from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES, CODE_TO_INDEX, NUM_CLASSES
 from oralcls.data.changes import CHANGES
@@ -17,6 +19,7 @@ from oralcls.evaluation import (
     class_table,
     goes_on,
     load_outside,
+    one_vote_each,
     right_answer_table,
 )
 from oralcls.metrics import PROBABILITY_COLUMNS
@@ -67,6 +70,15 @@ def test_the_cancer_test_counts_both_cancer_classes(run, tmp_path):
     assert cancer_table(run, wrong, "Made up", 0.5, n_draws=50)[1] == 0
 
 
+def test_photos_of_one_mouth_have_one_vote_together(tmp_path):
+    table = answers(["Cancer"] * 3 + ["No cancer"] * 3, ["MC", "MC", "OT", "OT", "CaS", "OT"])
+    table["group_id"] = ["a", "a", "a", "b", "both", "both"]
+    table.loc[5, "kind"] = "Cancer"
+    votes = one_vote_each(saved(table, tmp_path))
+    assert votes[["path", "kind"]].to_numpy().tolist() == [["a", "Cancer"], ["b", "No cancer"]]
+    assert votes["p_MC"][0] == pytest.approx((0.7 + 0.7 + 0.05) / 3)
+
+
 def test_the_app_waits_below_the_limit_of_the_plan():
     assert STOP_BELOW == 0.75
     assert [goes_on(score) for score in (0.7499, 0.75, 0.9)] == [False, True, True]
@@ -80,10 +92,10 @@ def test_the_answers_for_every_kind_are_counted(run, tmp_path):
     assert lines[4] == "| Leukoplakia | 2 | 0% | 0% | 0% | 50% | 0% | 50% | 0% | 50% |"
     expected = load_config(ROOT / "configs/outside.yaml")["outside"]["oraltrid"]["right_answers"]
     right = right_answer_table(run, table, expected, n_draws=50)
-    assert right[2].startswith("| Lichen planus | OLP | 75% (")
-    assert right[3].startswith("| Benign ulcers | CaS | 50% (")
+    assert right[2].startswith("| Lichen planus | OLP | 70% | 75% (")
+    assert right[3].startswith("| Benign ulcers | CaS | 70% | 50% (")
     # The share on our own photos is the one of the model report.
-    assert right[2].split(" | ")[3].startswith("68% (")
+    assert right[2].split(" | ")[4].startswith("68% (")
 
 
 def test_worse_photos_are_compared_with_the_same_photos(run):
@@ -97,7 +109,42 @@ def test_worse_photos_are_compared_with_the_same_photos(run):
 
 
 def test_every_class_has_a_row(run):
-    lines = class_table(run, n_draws=50)
+    lines = class_table(run, limit=0.5, n_draws=50)
     assert [line.split(" | ")[0] for line in lines[2:]] == [f"| {name}" for name in CLASS_NAMES]
     olp = lines[2 + CLASS_NAMES.index("OLP")].split(" | ")
     assert (olp[1], olp[2][:3]) == ("92", "68%")
+    # The alarm goes off for every photo at a limit of 0, and for none at 1.
+    always, never = (class_table(run, limit, n_draws=20)[2] for limit in (0, 1))
+    assert always.endswith("| 100% (100 to 100) |") and never.endswith("| 0% (0 to 0) |")
+
+
+def without_ranges(text: str) -> str:
+    """The scores alone, because their ranges can shift a little with the NumPy version."""
+    return re.sub(r" \(-?[\d.]+ to -?[\d.]+\)", "", text)
+
+
+def test_the_report_matches_the_predictions(run):
+    config = load_config(ROOT / "configs/outside.yaml")
+    limit, collections = config["app"]["cancer_limit"], config["outside"]
+    folder = ROOT / "reports/predictions"
+    splits = pd.read_csv(ROOT / "splits/splits.csv", keep_default_na=False)
+    names = ("dinov2_small_tuned", *CHANGES)
+    changed = load_predictions(folder / "changed", splits, {name: name for name in names})
+    outside = {name: load_outside(folder / "outside" / f"{name}.csv") for name in collections}
+
+    table, outside_auc = cancer_table(run, outside["bmiocd"], "BMIOCD", limit, n_draws=20)
+    each = "BMIOCD, one vote per mouth"
+    table += cancer_table(run, one_vote_each(outside["bmiocd"]), each, limit, n_draws=20)[0][-1:]
+    lines = class_table(run, limit, n_draws=20) + table
+    lines += changed_table(changed.pop("dinov2_small_tuned"), changed, n_draws=20)
+    lines += confidence_table(run, corrected_out_of_fold(run))
+    expected = collections["oraltrid"]["right_answers"]
+    lines += right_answer_table(run, outside["oraltrid"], expected, n_draws=20)
+    for photos in outside.values():
+        lines += answer_table(photos, limit)
+    written = (ROOT / "reports/evaluation.md").read_text(encoding="utf-8")
+    for line in lines:
+        assert without_ranges(line) in without_ranges(written)
+    decision = "goes on" if goes_on(outside_auc) else "waits"
+    decisions = re.findall(r"By the rule, the app (goes on|waits)", written)
+    assert decisions and set(decisions) == {decision}

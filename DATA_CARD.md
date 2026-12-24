@@ -51,11 +51,16 @@ them, and none of their photos is in this repository.
 
 | Collection | Photos | Published by | Licence |
 |---|---|---|---|
-| [BMIOCD](https://data.mendeley.com/datasets/x4rkbb9zbk) | 330 of confirmed oral cancer and 470 without cancer (ulcers, benign tumours, cysts, healthy mouths), from four institutions in Bangladesh | Laila, Rahman and Islam, 2026, [doi:10.17632/x4rkbb9zbk.1](https://doi.org/10.17632/x4rkbb9zbk.1) | CC BY 4.0 |
+| [BMIOCD](https://data.mendeley.com/datasets/x4rkbb9zbk) | 330 files of confirmed oral cancer and 470 without cancer (ulcers, benign tumours, cysts, healthy mouths), from Bangladesh. They show only 45 mouths, see below | Laila, Rahman and Islam, 2026, [doi:10.17632/x4rkbb9zbk.1](https://doi.org/10.17632/x4rkbb9zbk.1) | CC BY 4.0 |
 | [OralTriD](https://zenodo.org/records/15702341) | 293 of oral lichen planus, 227 of benign ulcers and 288 of leukoplakia, which is not one of our classes | Cheng et al., 2025, [doi:10.5281/zenodo.15702341](https://doi.org/10.5281/zenodo.15702341) | CC BY 4.0 |
 
-Some of our own photos come from websites, so a photo could be in both. Such photos are found by
-matching (`oralcls.outside`) and don't count in the test.
+Some of our own photos come from websites, so a photo could be in both. Such photos would be found by
+matching (`oralcls.outside`) and wouldn't count in the test. There are none.
+
+**Count the mouths in BMIOCD, not the files.** It is described as 800 original photos from four institutions.
+The matching shows about 50 photos of 45 mouths, each there 13 to 19 times: turned, mirrored or stretched.
+Copies of every mouth are in the folders of all four institutions, so these can't be compared with each
+other. One mouth is labelled both cancer and no cancer.
 
 ## Known limits
 

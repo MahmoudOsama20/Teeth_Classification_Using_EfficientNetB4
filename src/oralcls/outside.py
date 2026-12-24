@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import threading
 import zipfile
 from collections.abc import Iterator, Sequence
 from concurrent.futures import ThreadPoolExecutor
@@ -71,8 +72,11 @@ def read_photos(
 ) -> list[np.ndarray | None]:
     """The photos, squashed like those of our own collection. None if a file is not an image."""
 
+    one_at_a_time = threading.Lock()  # threads that share a zip file can disturb each other
+
     def read(name: str) -> np.ndarray | None:
-        data = np.frombuffer(archive.read(name), np.uint8)
+        with one_at_a_time:
+            data = np.frombuffer(archive.read(name), np.uint8)
         image = cv2.imdecode(data, cv2.IMREAD_COLOR) if len(data) else None
         return None if image is None else squash(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
 

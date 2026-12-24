@@ -26,7 +26,15 @@ from oralcls.confidence import cancer_score, chances_of, is_cancer
 from oralcls.config import load_config
 from oralcls.constants import CLASS_NAMES, CODE_TO_INDEX
 from oralcls.data.changes import CHANGES, KINDS, STRENGTHS
-from oralcls.metrics import auc, confusion, draw_people, score_draws, share, with_range
+from oralcls.metrics import (
+    PROBABILITY_COLUMNS,
+    auc,
+    confusion,
+    draw_people,
+    score_draws,
+    share,
+    with_range,
+)
 from oralcls.report import load_predictions
 
 STOP_BELOW = 0.75
@@ -56,12 +64,13 @@ def draws_of(
 # --- our own photos ---------------------------------------------------------------------------
 
 
-def class_table(run: pd.DataFrame, n_draws: int = 2000) -> list[str]:
-    """Markdown lines: how good the model is at every class."""
+def class_table(run: pd.DataFrame, limit: float, n_draws: int = 2000) -> list[str]:
+    """Markdown lines: how good the model is at every class, and how often it raises the alarm."""
 
     def scores(part: pd.DataFrame, weights: np.ndarray) -> dict:
         true, chances = part["label"].map(CODE_TO_INDEX).to_numpy(), chances_of(part)
         cells = confusion(true, chances.argmax(axis=1), weights)
+        alarm = cancer_score(part) > limit
         table = {}
         for i, name in enumerate(CLASS_NAMES):
             right, labelled, said = cells[:, i, i], cells[:, i].sum(axis=1), cells[:, :, i].sum(1)
@@ -69,16 +78,24 @@ def class_table(run: pd.DataFrame, n_draws: int = 2000) -> list[str]:
             table[name, "right"] = right / np.maximum(said, 1e-9)
             table[name, "f1"] = 2 * right / (labelled + said)
             table[name, "auc"] = auc(chances[:, i], true == i, weights)
+            table[name, "alarm"] = share(alarm[true == i], weights[:, true == i])
         return table
 
     result = with_range(draws_of(run, scores, n_draws))
     photos = run.groupby("label")["path"].nunique()
+    titles = {
+        "found": "Found",
+        "right": "Right when it says so",
+        "f1": "F1",
+        "auc": "Ranked above other photos",
+        "alarm": "Cancer alarm",
+    }
     lines = [
-        "| Class | Photos | Found | Right when it says so | F1 | Ranked above other photos |",
-        "|---|---:|---:|---:|---:|---:|",
+        "| Class | Photos | " + " | ".join(titles.values()) + " |",
+        "|---|---:|" + "---:|" * len(titles),
     ]
     for name in CLASS_NAMES:
-        cells = [percent(result.loc[(name, score)]) for score in ("found", "right", "f1", "auc")]
+        cells = [percent(result.loc[(name, score)]) for score in titles]
         lines.append(f"| {name} | {photos[name]} | " + " | ".join(cells) + " |")
     return lines
 
@@ -112,6 +129,17 @@ def load_outside(path: str | Path) -> pd.DataFrame:
     table = pd.read_csv(path, keep_default_na=False)
     table = table[table["twin"] == ""]
     return table.rename(columns={"file": "path"}).assign(repeat=0)
+
+
+def one_vote_each(outside: pd.DataFrame) -> pd.DataFrame:
+    """One row per mouth, with the mean answer of all photos and copies that show it.
+
+    A mouth whose photos have different labels is left out.
+    """
+    clear = outside.groupby("group_id")["kind"].transform("nunique") == 1
+    photos = outside[clear].groupby(["group_id", "kind"], as_index=False)
+    photos = photos[list(PROBABILITY_COLUMNS)].mean()
+    return photos.assign(path=photos["group_id"], repeat=0)
 
 
 def cancer_scores(limit: float, cancer: Callable[[pd.DataFrame], np.ndarray]) -> Callable:
@@ -177,8 +205,8 @@ def right_answer_table(
     `answers` names the class that a kind of outside photo should get.
     """
     lines = [
-        "| Outside photos of | Right answer | Right | Right on our own photos |",
-        "|---|---|---:|---:|",
+        "| Outside photos of | Right answer | Mean confidence | Right | Right on our own photos |",
+        "|---|---|---:|---:|---:|",
     ]
     for kind, name in answers.items():
 
@@ -189,7 +217,8 @@ def right_answer_table(
             percent(with_range(draws_of(photos, right, n_draws)).loc["right"])
             for photos in (outside[outside["kind"] == kind], run[run["label"] == name])
         ]
-        lines.append(f"| {kind} | {name} | " + " | ".join(cells) + " |")
+        sure = chances_of(outside[outside["kind"] == kind]).max(axis=1).mean()
+        lines.append(f"| {kind} | {name} | {sure:.0%} | " + " | ".join(cells) + " |")
     return lines
 
 
@@ -206,7 +235,8 @@ def main(argv: list[str] | None = None) -> int:
     app = config["app"]
     splits = pd.read_csv(config["data"]["splits_csv"], keep_default_na=False)
     run = load_predictions(folder, splits)[app["picked"]]
-    print("Every class on our own photos:\n\n" + "\n".join(class_table(run)))
+    lines = class_table(run, app["cancer_limit"])
+    print("Every class on our own photos:\n\n" + "\n".join(lines))
 
     if (folder / "changed").is_dir():
         titles = {name: name for name in (app["picked"], *CHANGES)}
@@ -222,6 +252,8 @@ def main(argv: list[str] | None = None) -> int:
         outside = load_outside(file)
         if name == CANCER_TEST:
             table, outside_auc = cancer_table(run, outside, title, app["cancer_limit"])
+            each = f"{title}, one vote per mouth"
+            table += cancer_table(run, one_vote_each(outside), each, app["cancer_limit"])[0][-1:]
             print(f"\nCancer in {title}:\n\n" + "\n".join(table))
             print(f"\nBy the rule, the app {'goes on' if goes_on(outside_auc) else 'waits'}.")
         if answers := collection.get("right_answers"):

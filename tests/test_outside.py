@@ -106,6 +106,18 @@ def test_photos_become_squares_like_those_of_the_dataset(tmp_path):
     assert (read[2] == 90).all()
 
 
+def test_threads_do_not_disturb_each_other_in_the_zip_file(tmp_path):
+    with zipfile.ZipFile(tmp_path / "photos.zip", "w") as archive:
+        for i in range(250):
+            entry = zipfile.ZipInfo(f"{i}.png")
+            entry.extra = b"\x99\x99\x04\x00abcd"  # many programs write such extra fields
+            image = np.full((8, 8, 3), i, np.uint8)
+            archive.writestr(entry, cv2.imencode(".png", image)[1].tobytes())
+    names = [f"{i}.png" for i in range(250)]
+    read = outside.read_photos(tmp_path / "photos.zip", names, workers=8)
+    assert [int(image[0, 0, 0]) for image in read] == list(range(250))
+
+
 def test_photos_that_we_already_have_are_found(no_network):
     own = [texture(seed) for seed in range(6)]
     images = [saved_again(own[4]), texture(20), saved_again(own[1], mirror=True), texture(21)]

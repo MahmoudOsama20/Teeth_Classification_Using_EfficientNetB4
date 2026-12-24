@@ -48,6 +48,20 @@ Guessing gives about 14%. None of these is good enough to screen for cancer yet:
 about a third of the cancer photos at one false alarm in ten. Details: [models](reports/models.md),
 [baseline](reports/baseline.md), [data card](DATA_CARD.md) and [data audit](reports/data_audit.md).
 
+## Tested on photos from elsewhere
+
+The picked model learned from all of our photos and was then asked once about two collections from other
+teams. The rules were fixed before any of these photos was opened.
+
+- **Cancer (BMIOCD, Bangladesh):** a cancer photo gets a higher cancer score than another photo in 91% of the
+  cases (range 83 to 97), against 89% on our own photos. The app needed at least 75% to go on. It was an easy
+  test: the collection shows only 45 mouths, and most of those without cancer have no visible sore.
+- **Harmless ulcers (OralTriD):** 49% of them set off the cancer alarm. This is the biggest weakness.
+- **Lichen planus (OralTriD):** recognised in 78% of the photos.
+
+Blurry, sideways and heavily compressed photos hurt, dark ones hardly. Details:
+[test of the picked model](reports/evaluation.md).
+
 ## Roadmap
 
 | Phase | Status |
@@ -56,7 +70,7 @@ about a third of the cancer photos at one false alarm in ten. Details: [models](
 | 1. Data audit and leakage-free splits | ✅ done |
 | 2. Honest baseline (PyTorch) | ✅ done |
 | 3. Model development (pretrained networks, one picked for the app) | ✅ done |
-| 4. Evaluation and calibration | 🔄 in progress |
+| 4. Evaluation and calibration | ✅ done |
 | 5. Explainability (Grad-CAM) | ⬜ |
 | 6. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
 | 7. Optimization and ONNX export | ⬜ |
@@ -76,7 +90,7 @@ tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline, models, predictions of every model and figures
+reports/            data audit, baseline, models, evaluation, predictions of every model and figures
 docker/             Dockerfile (Phase 9)
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -117,8 +131,9 @@ python -m oralcls.confidence
 python -m oralcls.app_model --data-root local_assets/Teeth_Dataset
 # 25 models that are also asked about blurry, dark, tilted ... photos, 20 minutes on 2× T4
 python -m oralcls.train --config configs/train/evaluation.yaml --data-root local_assets/Teeth_Dataset
-# photos from another source, see configs/outside.yaml for the download
+# photos from two other sources, 5 minutes each on a CPU, see configs/outside.yaml for the downloads
 python -m oralcls.outside oraltrid --zip OralTriD.zip --model outputs/evaluation/app --data-root local_assets/Teeth_Dataset
+python -m oralcls.outside bmiocd --zip "Dataset 1.zip" --model outputs/evaluation/app --data-root local_assets/Teeth_Dataset
 # all tables
 python -m oralcls.evaluation
 ```
