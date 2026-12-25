@@ -1,8 +1,8 @@
 # 🦷 Oral Disease Classifier (v2, in progress)
 
 An end-to-end product that screens **intraoral photos** for 7 oral conditions, with leakage-free
-training, checked confidence and heatmaps of what the model used. A safety layer ("unsure", "not a
-mouth photo") and a public demo on Hugging Face Spaces are the next steps.
+training, checked confidence, heatmaps of what the model used, and an honest "I'm not sure". A public
+demo on Hugging Face Spaces is the next step. The [model card](MODEL_CARD.md) sums up what it can and can't do.
 
 > ⚠️ **Not a medical device.** This project is for screening, education and research only. It does
 > not diagnose. Anyone with a mouth sore or patch that does not heal within a few weeks should see
@@ -80,8 +80,24 @@ whether the model looks at the sore at all. Parts of the photos were left out, t
   has no sore there, 3% does.
 - **The heatmap is no arrow to the sore.** Its hottest piece is on the sore in 15% of the photos, by chance it would be
   11%. The app will say so.
-- **Without a sore, the model mostly says "lichen planus".** The app has to notice such photos before it names a
-  disease. That is a task of the next phase.
+- **Without a sore, the model mostly says "lichen planus".** So the next phase tried to notice such photos.
+
+## When it should name no disease
+
+[Phase 7](reports/safety.md) built four checks that come before the name of a disease. Five rules that were fixed before the
+test decided which of them the app uses:
+
+| Check | What the test showed | In the app |
+|---|---|---|
+| Is the photo sharp? | Sends back all very blurry photos, and hardly any others | ✅ |
+| Is the model sure? | 80% of the answers that are left are right on our own photos | ✅ |
+| Does it show a mouth? | Refuses 98 to 100% of all other photos, but also people with cancer: about 4 of 39 | ❌ |
+| Is there a sore to see? | Notices 55% of the healthy people, but misses 18% of the ulcers from China | ❌ |
+
+![What people get for six kinds of photos: before, now, and with all four checks](reports/figures/safety.png)
+
+So the app still can't tell that a mouth is healthy, and its cancer alarm goes off for 22% of the healthy people from India.
+It will ask people to point at their sore first.
 
 ## Roadmap
 
@@ -94,7 +110,7 @@ whether the model looks at the sore at all. Parts of the photos were left out, t
 | 4. Evaluation and calibration | ✅ done |
 | 5. Fewer false cancer alarms | ✅ done |
 | 6. Heatmaps: what the model used in a photo | ✅ done |
-| 7. Safety layer (photo quality, "not a mouth", unsure answers) | ⬜ |
+| 7. Safety layer: when the app names no disease | ✅ done |
 | 8. The app | ⬜ |
 | 9. Publishing and documentation | ⬜ |
 
@@ -103,14 +119,14 @@ Left out for now: a faster model format, Docker, automatic publishing and monito
 ## Repository layout
 
 ```
-configs/            data.yaml, app.yaml, outside.yaml, heatmap.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
-src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, decision, heatmap, ...)
+configs/            data.yaml, app.yaml, outside.yaml, heatmap.yaml, safety.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
+src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, decision, heatmap, safety, ...)
 app/                the app (Phase 8)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline, models, evaluation, ulcers, heatmaps, predictions of every model and figures
+reports/            data audit, baseline, models, evaluation, ulcers, heatmaps, safety, predictions of every model and figures
 docker/             empty for now, Docker is left out of the plan at the moment
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -185,6 +201,20 @@ python -m oralcls.outlines
 python -m oralcls.heatmap_answers fifths --bmiocd "Dataset 1.zip"
 # the three rules that were fixed before the tests, and all tables
 python -m oralcls.heatmap_rules
+```
+
+**Checks in front of an answer (Phase 7), all on a CPU:**
+```bash
+# what the app says about a photo, with advice and a heatmap
+python -m oralcls.safety my_photo.jpg
+# photos of healthy and sick mouths, things, animals and skin: 600 MB off the web, 240 MB stay
+python -m oralcls.safety_photos
+# learns the checks and sets their limits, 6 minutes
+python -m oralcls.safety_training --data-root local_assets/Teeth_Dataset
+# asks about the photos of the test, up to 9 minutes each. The others are autooral, bmiocd, caltech and isic
+python -m oralcls.safety_answers smart_om --data-root local_assets/Teeth_Dataset
+# the five rules that were fixed before the test, and all tables
+python -m oralcls.safety_rules
 ```
 Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
 `--trial` to `oralcls.train` for a quick check and a time estimate.

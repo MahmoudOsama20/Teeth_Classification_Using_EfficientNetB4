@@ -99,7 +99,7 @@ class Server:
     def __init__(self, data: bytes) -> None:
         self.data, self.questions, self.sent = data, 0, 0
 
-    def __call__(self, request, timeout):
+    def __call__(self, request, timeout, context=None):
         self.questions += 1
         if self.questions % 3 == 0:
             raise urllib.error.URLError("busy")
@@ -127,10 +127,10 @@ def test_only_the_needed_parts_of_a_file_on_the_web_are_downloaded(monkeypatch):
 
 
 def test_a_server_that_sends_nothing_or_everything_is_an_error(monkeypatch):
-    def broken(request, timeout):
+    def broken(request, timeout, context):
         raise urllib.error.URLError("no connection")
 
-    def whole_file(request, timeout):
+    def whole_file(request, timeout, context):
         answer = io.BytesIO(b"everything")
         answer.status, answer.headers = 200, {}
         return answer

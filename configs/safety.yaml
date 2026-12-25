@@ -1,0 +1,52 @@
+# The checks in front of an answer of the app, and the rules that they have to keep.
+#   python -m oralcls.safety_photos                gets the photos
+#   python -m oralcls.safety_training              learns the checks and sets their limits
+#   python -m oralcls.safety_answers smart_om      asks about the photos of the test
+#   python -m oralcls.safety_rules                 applies the rules
+_base_: outside.yaml
+
+safety:
+  network: vit_small_patch14_dinov2.lvd142m   # as it was published
+  image_size: 252
+  blocks: [8, 11]                    # the 9th and the last of its 12 blocks describe the pieces
+  against: 0.25                      # how much the closest photo without a mouth counts
+  hottest: 5                         # that many pieces of a photo decide whether there is a sore
+  twins: 2                           # pairs of twins of every healthy mouth, see oralcls.transplant
+  pieces_per_photo: 40               # to learn from, with and without a sore each
+  C: 0.001                           # how large the weights may get, small means small
+  share:                             # what a limit has to let pass or get right, on our own photos
+    mouth: 0.99
+    sore: 0.90                       # of every disease
+    sure: 0.80
+  oraltrid:
+    list: splits/oraltrid.csv
+    photos: local_assets/oraltrid/training         # small copies, written by oralcls.data.extra
+    outlines: local_assets/oraltrid/outlines.json  # written by oralcls.outlines
+
+  photos: splits/safety.csv          # which photos, and what for
+  folder: local_assets/safety        # small copies of them, never in git
+
+  collections:
+    code:
+      title: CODE
+      page: https://figshare.com/articles/dataset/_b_CODE_-_b_i_Comprehensive_Oral_mucosa_Database_with_Explanations_i_/30550889  # CC BY 4.0
+      download: https://ndownloader.figshare.com/files/63678276            # version 5, 6.6 GB, read in parts
+      healthy_people: 300            # to learn from, one photo each
+    smart_om:
+      title: SMART-OM
+      page: https://figshare.com/articles/dataset/SMART-OM_A_SMARTphone_based_expert_annotated_dataset_of_Oral_Mucosa_images/31341790  # CC BY 4.0
+      download: https://ndownloader.figshare.com/files/61924579            # 1.0 GB, read in parts
+    caltech:
+      title: Caltech-101
+      page: https://data.caltech.edu/records/mzrjq-6wc02                   # CC BY 4.0
+      download: https://data.caltech.edu/api/records/mzrjq-6wc02/files/caltech-101.zip/content
+      checksum: md5:3138e1922a9193bfa496528edbbc45d0
+      photos_per_kind: 10
+      photos_per_kind_of_face: 50    # people may send a photo of their whole face
+    isic:
+      title: ISIC
+      page: https://www.isic-archive.com
+      download: https://api.isic-archive.com/api/v2
+      learn: 'copyright_license:"CC-0" AND (image_type:"clinical: close-up" OR image_type:"clinical: overview")'
+      test: 'copyright_license:"CC-BY" AND image_type:"clinical: close-up"'
+      test_people: 200               # one photo each, from other hospitals than those to learn from

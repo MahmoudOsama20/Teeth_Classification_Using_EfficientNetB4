@@ -15,9 +15,11 @@ from __future__ import annotations
 
 import argparse
 import base64
+import http.client
 import io
 import json
 import re
+import ssl
 import time
 import urllib.error
 import urllib.request
@@ -36,13 +38,27 @@ from oralcls.outside import check_zip
 BLOCK = 16 * 1024  # bytes to ask for at once; more than the outlines of nearly every photo
 WAIT = 1.0  # seconds from one question to the web server to the next
 OUTLINES = {"polygon", "linestrip"}  # the second is a line whose two ends were not joined
+BROKEN = (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException)
+
+
+def trusted() -> ssl.SSLContext:
+    """How to tell whether the certificate of a web server is fine.
+
+    Python on Windows can mistake an outdated certificate on the computer for that of the server.
+    The list of `certifi` has no such leftovers. It comes with the packages of the `train` extra.
+    """
+    try:
+        import certifi
+    except ImportError:
+        return ssl.create_default_context()
+    return ssl.create_default_context(cafile=certifi.where())
 
 
 class WebFile(io.RawIOBase):
     """A file on a web server, of which only the parts that are used get downloaded."""
 
     def __init__(self, url: str, wait: float = WAIT, tries: int = 4) -> None:
-        self.url, self.wait, self.tries = url, wait, tries
+        self.url, self.wait, self.tries, self.trusted = url, wait, tries, trusted()
         self.position, self.size, self.received, self.last = 0, 1, 0, 0.0
         self.part(0, 0)  # the answer to the first question also says how large the file is
 
@@ -54,12 +70,12 @@ class WebFile(io.RawIOBase):
             self.last = time.monotonic()
             try:
                 request = urllib.request.Request(self.url, headers=headers)
-                with urllib.request.urlopen(request, timeout=60) as answer:
+                with urllib.request.urlopen(request, timeout=60, context=self.trusted) as answer:
                     if answer.status != 206:
                         raise ValueError(f"{self.url} can only be read as a whole")
                     data = answer.read()
                     self.size = int(answer.headers["Content-Range"].rsplit("/", 1)[1])
-            except (urllib.error.URLError, TimeoutError, ConnectionError):
+            except BROKEN:
                 if attempt + 1 == self.tries:
                     raise
                 continue

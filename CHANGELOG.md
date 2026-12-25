@@ -2,6 +2,20 @@
 
 ## [Unreleased] - v2
 
+### Phase 7: Checks in front of an answer (2026-12-25)
+- `reports/safety.md`: four checks were built, and two passed the five rules that were fixed before the test. The app
+  asks "is the photo sharp?" and "is the model sure?". The check for a mouth would have kept about 4 of 39 people with
+  cancer from a dentist, and the check for a sore misses 18% of the ulcers from China. Both stay out.
+- The cancer alarm goes off for 22% of the healthy people from India. The app has to ask people to point at their sore
+  first.
+- `MODEL_CARD.md`: what the model is for, how good it is and what it can't do.
+- `python -m oralcls.safety my_photo.jpg`: the full answer of the app for a photo, with advice and a heatmap.
+- `oralcls.safety_photos` and `splits/safety.csv`: 2,325 photos of healthy mouths, sick mouths, things, animals and skin
+  from four public collections, read off the web in small parts.
+- `oralcls.safety_training` and `oralcls.transplant`: the check for a sore learns from healthy mouths that got the sore
+  of another photo, so that it can't just tell two collections apart.
+- `oralcls.safety_answers` and `oralcls.safety_rules`: ask about the photos of the test, and apply the rules.
+
 ### Phase 6: Heatmaps (2026-12-25)
 - `reports/heatmaps.md`: the app shows a Grad-CAM heatmap, and the model of Phase 5 stays. Without the hottest
   fifth of its heatmap the model is 34% sure of its answer instead of 60%. The sore counts: without it a third of

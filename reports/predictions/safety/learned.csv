@@ -1,0 +1,2196 @@
+collection,photo,kind,use,fold,mouth,mouth_elsewhere,sharpness,sharpness_blurred,sore
+own,Testing/CaS/a_100.jpg,CaS,mouth,1,0.6770,0.5912,4.0915,0.8387,5.0515
+own,Testing/CaS/a_108.jpg,CaS,mouth,1,0.6888,0.6797,4.4051,0.9767,4.1863
+own,Testing/CaS/a_113.jpg,CaS,mouth,0,0.6139,0.6139,3.3155,0.9006,2.3658
+own,Testing/CaS/a_115.jpg,CaS,mouth,1,0.7068,0.6390,3.8822,0.8019,6.2749
+own,Testing/CaS/a_116.jpg,CaS,mouth,3,0.7659,0.7668,5.2467,0.6842,4.0991
+own,Testing/CaS/a_129.jpg,CaS,mouth,0,0.7757,0.7705,5.6796,0.8783,3.5082
+own,Testing/CaS/a_141.jpg,CaS,mouth,2,0.7908,0.7899,5.2384,0.9993,1.7014
+own,Testing/CaS/a_80.jpg,CaS,mouth,0,0.7794,0.7794,4.6708,0.8597,3.4042
+own,Testing/CaS/a_81.jpg,CaS,mouth,4,0.7795,0.7601,4.0382,0.7900,5.1949
+own,Testing/CaS/a_83.jpg,CaS,mouth,4,0.7021,0.5742,4.4503,0.9888,3.2409
+own,Testing/CaS/a_97.jpg,CaS,mouth,4,0.7192,0.7070,2.8483,0.7474,5.1178
+own,Testing/CoS/b_104.jpg,CoS,mouth,1,0.6990,0.6779,3.8851,0.6245,4.5781
+own,Testing/CoS/b_120.jpg,CoS,mouth,4,0.7458,0.6918,5.3531,0.5451,4.6751
+own,Testing/CoS/b_126.jpg,CoS,mouth,2,0.6233,0.5223,3.6975,0.3949,1.2684
+own,Testing/CoS/b_134.jpg,CoS,mouth,0,0.6411,0.5865,3.2694,0.5859,3.6518
+own,Testing/CoS/b_79.jpg,CoS,mouth,4,0.7184,0.6095,4.6815,0.6693,4.1364
+own,Testing/CoS/b_88.jpg,CoS,mouth,2,0.6908,0.6451,5.6036,0.8845,4.7946
+own,Testing/Gum/g_1201.jpg,Gum,mouth,2,0.7912,0.7709,3.8351,0.9402,1.7287
+own,Testing/Gum/g_1202.jpg,Gum,mouth,0,0.7445,0.7450,5.6437,1.0385,3.3543
+own,Testing/Gum/g_1203.jpg,Gum,mouth,3,0.7995,0.7893,5.7279,1.1996,1.5325
+own,Testing/Gum/g_1210.jpg,Gum,mouth,0,0.7640,0.7378,6.5314,1.2204,1.8162
+own,Testing/Gum/g_1224.jpg,Gum,mouth,2,0.8082,0.7906,5.4395,1.0025,1.1922
+own,Testing/Gum/g_1228.jpg,Gum,mouth,0,0.7626,0.7503,5.1826,0.9477,1.7577
+own,Testing/Gum/g_1229.jpg,Gum,mouth,2,0.7695,0.7656,3.6113,0.8895,4.6623
+own,Testing/Gum/g_1230.jpg,Gum,mouth,2,0.7947,0.7586,5.0117,0.9771,1.6044
+own,Testing/Gum/g_1231.jpg,Gum,mouth,4,0.6867,0.6809,3.2481,0.8772,3.5702
+own,Testing/Gum/g_1241.jpg,Gum,mouth,3,0.8246,0.7923,5.2021,1.0973,2.1622
+own,Testing/Gum/g_1244.jpg,Gum,mouth,4,0.8112,0.7655,5.8860,1.2417,3.5279
+own,Testing/Gum/g_1255.jpg,Gum,mouth,4,0.8205,0.7813,5.2167,0.8060,1.5863
+own,Testing/Gum/g_1258.jpg,Gum,mouth,3,0.7748,0.7568,4.1937,0.7983,3.3875
+own,Testing/MC/mc_1201.jpg,MC,mouth,2,0.7248,0.7248,5.0458,0.9824,4.3535
+own,Testing/MC/mc_1202.jpg,MC,mouth,1,0.6232,0.6099,7.1137,0.8886,5.8769
+own,Testing/MC/mc_1203.jpg,MC,mouth,4,0.7155,0.7117,6.2145,0.9700,3.9538
+own,Testing/MC/mc_1217.jpg,MC,mouth,1,0.7358,0.6880,4.2374,0.9607,4.8468
+own,Testing/MC/mc_1218.jpg,MC,mouth,1,0.7409,0.7397,5.7857,1.1209,5.3880
+own,Testing/MC/mc_1219.jpg,MC,mouth,1,0.7929,0.7929,5.3788,1.1668,5.6447
+own,Testing/MC/mc_1220.jpg,MC,mouth,4,0.7628,0.7628,7.1362,1.0344,5.1469
+own,Testing/MC/mc_1233.jpg,MC,mouth,2,0.6969,0.6747,6.2408,1.3740,5.9950
+own,Testing/MC/mc_1234.jpg,MC,mouth,4,0.7480,0.7416,5.8702,0.9708,5.7869
+own,Testing/MC/mc_1243.jpg,MC,mouth,2,0.7954,0.7921,4.6054,0.8861,2.7486
+own,Testing/MC/mc_1250.jpg,MC,mouth,0,0.7464,0.7464,4.1800,0.8756,4.7414
+own,Testing/MC/mc_1251.jpg,MC,mouth,0,0.6137,0.6094,5.8292,1.0012,5.3742
+own,Testing/MC/mc_1252.jpg,MC,mouth,1,0.6404,0.6518,5.3176,0.8741,2.2170
+own,Testing/MC/mc_1272.jpg,MC,mouth,3,0.6969,0.6969,4.9509,0.9848,2.2980
+own,Testing/MC/mc_1283.jpg,MC,mouth,3,0.7500,0.7500,4.5848,0.7446,6.5703
+own,Testing/OC/oc_1201.jpg,OC,mouth,2,0.7887,0.7780,5.1417,1.0117,3.2047
+own,Testing/OC/oc_1202.jpg,OC,mouth,0,0.7172,0.7019,7.0424,1.0786,4.6640
+own,Testing/OC/oc_1203.jpg,OC,mouth,2,0.7959,0.7870,5.9590,0.8511,4.3625
+own,Testing/OC/oc_1210.jpg,OC,mouth,3,0.7812,0.7593,5.1313,0.8788,5.0105
+own,Testing/OC/oc_1213.jpg,OC,mouth,4,0.7828,0.7545,5.8079,1.0619,4.1423
+own,Testing/OC/oc_1214.jpg,OC,mouth,0,0.7589,0.7394,5.7604,0.9675,5.0670
+own,Testing/OC/oc_1216.jpg,OC,mouth,0,0.7321,0.7251,5.8395,1.0926,5.2467
+own,Testing/OC/oc_1221.jpg,OC,mouth,2,0.7306,0.7144,4.7614,0.9431,8.6526
+own,Testing/OC/oc_1231.jpg,OC,mouth,4,0.7277,0.7277,4.4315,0.9366,4.9796
+own,Testing/OC/oc_1243.jpg,OC,mouth,1,0.7383,0.7383,6.2142,1.0230,4.0923
+own,Testing/OC/oc_1245.jpg,OC,mouth,4,0.7212,0.6931,6.7667,0.9501,3.1891
+own,Testing/OC/oc_1246.jpg,OC,mouth,1,0.7986,0.7731,6.3332,1.0338,3.3294
+own,Testing/OLP/p_1201.jpg,OLP,mouth,3,0.7947,0.7875,5.3897,0.9611,1.3759
+own,Testing/OLP/p_1202.jpg,OLP,mouth,1,0.6896,0.6909,4.9032,0.9326,1.9961
+own,Testing/OLP/p_1203.jpg,OLP,mouth,3,0.6796,0.6796,5.4619,0.9915,1.8569
+own,Testing/OLP/p_1204.jpg,OLP,mouth,3,0.6967,0.6993,3.9707,0.7919,6.7851
+own,Testing/OLP/p_1216.jpg,OLP,mouth,0,0.7283,0.7283,4.8326,0.7618,3.1007
+own,Testing/OLP/p_1217.jpg,OLP,mouth,0,0.7152,0.6812,7.8377,1.0106,4.1860
+own,Testing/OLP/p_1218.jpg,OLP,mouth,4,0.7600,0.7600,6.0453,1.0489,3.3689
+own,Testing/OLP/p_1219.jpg,OLP,mouth,2,0.7135,0.6942,6.0502,0.7848,5.0771
+own,Testing/OLP/p_1220.jpg,OLP,mouth,3,0.7392,0.7332,3.1700,0.6937,1.8603
+own,Testing/OLP/p_1226.jpg,OLP,mouth,0,0.6783,0.6610,5.2167,0.9436,4.2463
+own,Testing/OLP/p_1233.jpg,OLP,mouth,2,0.7425,0.7293,4.8138,0.9894,2.4697
+own,Testing/OLP/p_1234.jpg,OLP,mouth,1,0.5305,0.5305,3.7965,0.8591,3.8992
+own,Testing/OLP/p_1235.jpg,OLP,mouth,1,0.7236,0.7236,5.9380,0.9121,4.3894
+own,Testing/OLP/p_1236.jpg,OLP,mouth,4,0.7443,0.7443,3.3958,0.7782,2.9355
+own,Testing/OLP/p_1252.jpg,OLP,mouth,4,0.7922,0.7922,5.0534,1.0314,4.8421
+own,Testing/OLP/p_1254.jpg,OLP,mouth,1,0.7439,0.7439,4.3716,0.8480,2.8821
+own,Testing/OLP/p_1267.jpg,OLP,mouth,4,0.6893,0.6943,2.4718,0.7353,3.1981
+own,Testing/OLP/p_1268.jpg,OLP,mouth,1,0.8067,0.8024,4.7986,0.9959,3.5768
+own,Testing/OLP/p_1269.jpg,OLP,mouth,2,0.7512,0.7350,4.7157,0.8920,2.7911
+own,Testing/OLP/p_1270.jpg,OLP,mouth,0,0.7186,0.7128,5.3407,0.8374,3.5049
+own,Testing/OLP/p_1283.jpg,OLP,mouth,0,0.6659,0.6640,5.3923,1.0085,3.4874
+own,Testing/OLP/p_1284.jpg,OLP,mouth,0,0.7487,0.7487,4.7230,0.8607,4.0079
+own,Testing/OLP/p_1285.jpg,OLP,mouth,4,0.7723,0.7723,4.9040,0.8245,3.1582
+own,Testing/OLP/p_1286.jpg,OLP,mouth,1,0.7892,0.7716,4.8553,1.0599,4.0698
+own,Testing/OT/ot_1204.jpg,OT,mouth,1,0.7866,0.7501,7.2459,1.2786,1.8989
+own,Testing/OT/ot_1207.jpg,OT,mouth,3,0.7276,0.6502,5.3779,0.8645,4.6254
+own,Testing/OT/ot_1208.jpg,OT,mouth,2,0.7989,0.8000,5.5049,0.9612,4.4139
+own,Testing/OT/ot_1209.jpg,OT,mouth,4,0.7403,0.7317,5.9128,0.9775,2.6140
+own,Testing/OT/ot_1232.jpg,OT,mouth,1,0.6862,0.6789,4.2238,0.8203,3.3670
+own,Testing/OT/ot_1233.jpg,OT,mouth,0,0.7704,0.7517,5.2862,0.8182,2.2993
+own,Testing/OT/ot_1234.jpg,OT,mouth,1,0.7188,0.7188,5.5355,1.0025,1.6036
+own,Testing/OT/ot_1237.jpg,OT,mouth,0,0.6912,0.6773,4.3305,0.8150,3.0309
+own,Testing/OT/ot_1256.jpg,OT,mouth,4,0.7909,0.7909,5.2460,1.0767,4.1504
+own,Testing/OT/ot_1258.jpg,OT,mouth,0,0.6733,0.6594,3.7474,0.8544,0.1117
+own,Training/CaS/a_101.jpg,CaS,mouth,4,0.7332,0.7332,5.6316,0.8141,4.4069
+own,Training/CaS/a_102.jpg,CaS,mouth,4,0.7525,0.7525,3.7587,0.8121,4.2631
+own,Training/CaS/a_105.jpg,CaS,mouth,2,0.7603,0.6062,3.5828,0.6681,2.6019
+own,Training/CaS/a_106.jpg,CaS,mouth,3,0.7828,0.7720,3.8326,0.7860,2.4294
+own,Training/CaS/a_109.jpg,CaS,mouth,4,0.7580,0.7486,4.1440,0.8997,4.9181
+own,Training/CaS/a_110.jpg,CaS,mouth,2,0.7721,0.7498,4.6931,1.0548,3.7642
+own,Training/CaS/a_118.jpg,CaS,mouth,1,0.6937,0.6844,4.2919,0.8499,1.5784
+own,Training/CaS/a_119.jpg,CaS,mouth,0,0.6920,0.6026,4.0427,0.8579,4.9738
+own,Training/CaS/a_122.jpg,CaS,mouth,3,0.7006,0.5989,3.9624,0.9405,4.3283
+own,Training/CaS/a_124.jpg,CaS,mouth,0,0.7616,0.7677,4.6700,0.8983,2.3437
+own,Training/CaS/a_125.jpg,CaS,mouth,0,0.8047,0.7762,4.2866,0.9377,1.9089
+own,Training/CaS/a_126.jpg,CaS,mouth,2,0.7149,0.7102,4.0386,0.6058,2.7197
+own,Training/CaS/a_127.jpg,CaS,mouth,3,0.7823,0.7662,4.1487,0.8353,1.9563
+own,Training/CaS/a_130.jpg,CaS,mouth,1,0.6270,0.4992,4.8087,0.4319,3.3801
+own,Training/CaS/a_134.jpg,CaS,mouth,3,0.7369,0.7054,3.5422,0.8112,6.3691
+own,Training/CaS/a_136.jpg,CaS,mouth,0,0.6826,0.6820,4.0437,0.8832,4.9622
+own,Training/CaS/a_142.jpg,CaS,mouth,1,0.6601,0.6044,6.4372,0.8465,2.8818
+own,Training/CaS/a_144.jpg,CaS,mouth,1,0.7341,0.7019,4.0983,0.8078,5.0348
+own,Training/CaS/a_146.jpg,CaS,mouth,4,0.7372,0.7288,3.6165,0.7837,2.3434
+own,Training/CaS/a_148.jpg,CaS,mouth,0,0.7502,0.7502,5.0157,0.7073,3.8267
+own,Training/CaS/a_149.jpg,CaS,mouth,0,0.6153,0.6153,3.6213,0.7142,2.8650
+own,Training/CaS/a_151.jpg,CaS,mouth,4,0.7456,0.7437,5.9861,0.8568,5.2735
+own,Training/CaS/a_152.jpg,CaS,mouth,2,0.7075,0.7075,4.2436,0.8754,2.8330
+own,Training/CaS/a_153.jpg,CaS,mouth,3,0.7673,0.7673,5.3355,0.9379,3.2074
+own,Training/CaS/a_156.jpg,CaS,mouth,2,0.6586,0.6579,4.4629,0.7566,4.5301
+own,Training/CaS/a_79.jpg,CaS,mouth,0,0.7524,0.7524,5.7506,0.8606,4.0227
+own,Training/CaS/a_82.jpg,CaS,mouth,0,0.7537,0.7537,5.9922,0.8772,4.7106
+own,Training/CaS/a_85.jpg,CaS,mouth,4,0.7416,0.7286,4.0026,0.7931,5.5989
+own,Training/CaS/a_86.jpg,CaS,mouth,3,0.7078,0.6747,4.0436,0.9453,5.0408
+own,Training/CaS/a_87.jpg,CaS,mouth,2,0.7412,0.7412,4.6176,0.8827,2.2890
+own,Training/CaS/a_88.jpg,CaS,mouth,4,0.7448,0.7165,6.4780,0.9573,3.7835
+own,Training/CaS/a_90.jpg,CaS,mouth,0,0.7425,0.7181,4.6452,0.9648,6.5559
+own,Training/CaS/a_91.jpg,CaS,mouth,3,0.6621,0.5118,5.2923,1.1013,3.7876
+own,Training/CaS/a_92.jpg,CaS,mouth,4,0.7321,0.6671,4.2622,0.9352,3.5718
+own,Training/CaS/a_94.jpg,CaS,mouth,3,0.7521,0.7530,4.3502,0.7254,3.6955
+own,Training/CaS/a_95.jpg,CaS,mouth,3,0.7540,0.5556,4.1675,0.9114,3.5090
+own,Training/CaS/a_98.jpg,CaS,mouth,2,0.6550,0.5481,3.9643,0.8200,2.9112
+own,Training/CaS/a_99.jpg,CaS,mouth,3,0.6636,0.6636,4.4197,0.8802,2.7839
+own,Training/CoS/b_101.jpg,CoS,mouth,1,0.7316,0.6652,5.1467,0.7445,2.3555
+own,Training/CoS/b_105.jpg,CoS,mouth,2,0.7173,0.6691,4.9530,0.7633,2.0005
+own,Training/CoS/b_107.jpg,CoS,mouth,1,0.6460,0.6392,5.8622,0.8534,2.9290
+own,Training/CoS/b_108.jpg,CoS,mouth,0,0.6903,0.5495,4.7873,1.0266,4.4150
+own,Training/CoS/b_109.jpg,CoS,mouth,3,0.6840,0.6182,5.2166,0.7628,2.9893
+own,Training/CoS/b_111.jpg,CoS,mouth,2,0.6305,0.6305,4.2363,0.8377,2.2418
+own,Training/CoS/b_112.jpg,CoS,mouth,0,0.6649,0.6073,4.9538,0.7773,3.0705
+own,Training/CoS/b_114.jpg,CoS,mouth,3,0.6231,0.5283,5.2017,1.0193,1.2789
+own,Training/CoS/b_115.jpg,CoS,mouth,3,0.6456,0.4880,3.6500,0.6553,3.2561
+own,Training/CoS/b_117.jpg,CoS,mouth,3,0.6116,0.5338,3.8965,0.7588,1.6549
+own,Training/CoS/b_119.jpg,CoS,mouth,4,0.7033,0.5705,3.4330,0.6714,2.6409
+own,Training/CoS/b_121.jpg,CoS,mouth,1,0.6632,0.3780,3.2359,0.5975,0.4783
+own,Training/CoS/b_122.jpg,CoS,mouth,3,0.7298,0.6820,4.6398,0.6961,4.9058
+own,Training/CoS/b_123.jpg,CoS,mouth,3,0.6997,0.6978,6.0505,0.6861,2.8784
+own,Training/CoS/b_124.jpg,CoS,mouth,4,0.7263,0.5534,3.2254,0.6028,0.8095
+own,Training/CoS/b_130.jpg,CoS,mouth,0,0.6373,0.6312,3.5400,0.7223,1.6542
+own,Training/CoS/b_131.jpg,CoS,mouth,2,0.6712,0.5919,3.7661,0.7742,4.8182
+own,Training/CoS/b_137.jpg,CoS,mouth,1,0.6577,0.5989,3.8603,0.8402,1.3043
+own,Training/CoS/b_139.jpg,CoS,mouth,1,0.6991,0.5638,3.8101,0.8080,2.8235
+own,Training/CoS/b_142.jpg,CoS,mouth,1,0.6938,0.6398,5.1009,0.7061,2.8079
+own,Training/CoS/b_148.jpg,CoS,mouth,2,0.7104,0.7104,5.6350,0.6822,3.0177
+own,Training/CoS/b_152.jpg,CoS,mouth,0,0.6598,0.5153,4.4683,0.7157,1.4110
+own,Training/CoS/b_80.jpg,CoS,mouth,4,0.6801,0.6344,3.9330,0.7735,1.3143
+own,Training/CoS/b_81.jpg,CoS,mouth,2,0.6315,0.5783,5.4904,0.7746,1.4470
+own,Training/CoS/b_82.jpg,CoS,mouth,3,0.6065,0.5106,3.7321,0.6127,1.3638
+own,Training/CoS/b_83.jpg,CoS,mouth,1,0.6929,0.6471,4.5726,0.7151,3.4435
+own,Training/CoS/b_84.jpg,CoS,mouth,3,0.6879,0.6766,5.4431,0.8841,3.2545
+own,Training/CoS/b_85.jpg,CoS,mouth,2,0.6559,0.6559,5.8360,0.6921,4.7648
+own,Training/CoS/b_86.jpg,CoS,mouth,0,0.7262,0.7192,4.6645,0.8659,5.1945
+own,Training/CoS/b_89.jpg,CoS,mouth,1,0.6986,0.6794,2.9505,0.5439,4.6437
+own,Training/CoS/b_91.jpg,CoS,mouth,1,0.7002,0.6846,6.0072,0.8283,3.2501
+own,Training/CoS/b_92.jpg,CoS,mouth,2,0.6767,0.6479,6.1933,0.7515,2.4689
+own,Training/CoS/b_93.jpg,CoS,mouth,4,0.7161,0.6683,5.1922,0.7712,3.8984
+own,Training/CoS/b_95.jpg,CoS,mouth,2,0.6964,0.6964,5.9699,0.7289,3.5559
+own,Training/CoS/b_99.jpg,CoS,mouth,0,0.6720,0.5695,3.3351,0.7598,2.2173
+own,Training/Gum/g_1200.jpg,Gum,mouth,4,0.6755,0.5375,4.8718,0.9037,3.5208
+own,Training/Gum/g_1204.jpg,Gum,mouth,2,0.8074,0.7866,4.4897,1.0702,3.8398
+own,Training/Gum/g_1205.jpg,Gum,mouth,1,0.6940,0.6841,4.6123,0.7667,3.4607
+own,Training/Gum/g_1206.jpg,Gum,mouth,3,0.7805,0.7700,4.8598,1.0751,3.3825
+own,Training/Gum/g_1207.jpg,Gum,mouth,1,0.7177,0.7177,5.2922,1.0866,4.5267
+own,Training/Gum/g_1209.jpg,Gum,mouth,0,0.7013,0.7013,5.1794,1.0627,4.2249
+own,Training/Gum/g_1212.jpg,Gum,mouth,4,0.8043,0.7756,5.7677,1.0015,3.0339
+own,Training/Gum/g_1213.jpg,Gum,mouth,4,0.8207,0.7974,3.9211,0.9678,1.6627
+own,Training/Gum/g_1214.jpg,Gum,mouth,2,0.7895,0.7566,3.5805,0.8953,3.5695
+own,Training/Gum/g_1216.jpg,Gum,mouth,4,0.7626,0.7569,4.7141,0.8401,3.7601
+own,Training/Gum/g_1217.jpg,Gum,mouth,2,0.7788,0.7788,4.5912,0.9114,2.1287
+own,Training/Gum/g_1219.jpg,Gum,mouth,3,0.7371,0.7316,4.2635,0.9736,3.0521
+own,Training/Gum/g_1221.jpg,Gum,mouth,1,0.7790,0.7790,5.9658,1.2269,-0.1143
+own,Training/Gum/g_1222.jpg,Gum,mouth,1,0.7572,0.7572,7.4596,1.2126,2.7450
+own,Training/Gum/g_1223.jpg,Gum,mouth,0,0.7963,0.7858,7.2296,1.0570,2.5366
+own,Training/Gum/g_1226.jpg,Gum,mouth,3,0.7750,0.7431,5.1330,1.0415,1.8765
+own,Training/Gum/g_1227.jpg,Gum,mouth,4,0.7378,0.7060,3.7892,0.8820,3.9603
+own,Training/Gum/g_1232.jpg,Gum,mouth,0,0.7482,0.7376,3.7186,1.0101,3.8731
+own,Training/Gum/g_1233.jpg,Gum,mouth,0,0.7204,0.7106,7.5080,1.0546,2.7340
+own,Training/Gum/g_1234.jpg,Gum,mouth,1,0.7501,0.7515,4.6516,1.0799,3.0493
+own,Training/Gum/g_1235.jpg,Gum,mouth,2,0.7971,0.7838,4.9917,1.0035,2.1320
+own,Training/Gum/g_1236.jpg,Gum,mouth,0,0.6936,0.6936,2.7818,0.7066,3.3588
+own,Training/Gum/g_1238.jpg,Gum,mouth,4,0.7948,0.7819,4.7104,0.9477,1.9611
+own,Training/Gum/g_1239.jpg,Gum,mouth,1,0.7198,0.7198,5.3264,0.8327,4.5640
+own,Training/Gum/g_1240.jpg,Gum,mouth,1,0.8124,0.7919,5.7299,1.1426,1.9390
+own,Training/Gum/g_1242.jpg,Gum,mouth,2,0.8238,0.8035,4.8755,0.8825,1.0468
+own,Training/Gum/g_1243.jpg,Gum,mouth,0,0.5656,0.5656,4.0980,0.9592,4.5594
+own,Training/Gum/g_1245.jpg,Gum,mouth,2,0.8084,0.7930,5.9018,1.1185,3.0979
+own,Training/Gum/g_1246.jpg,Gum,mouth,4,0.8217,0.7912,5.4932,1.2345,2.9399
+own,Training/Gum/g_1247.jpg,Gum,mouth,3,0.8230,0.7999,4.9542,0.8633,2.0186
+own,Training/Gum/g_1249.jpg,Gum,mouth,2,0.7760,0.7633,3.7504,0.8729,2.8636
+own,Training/Gum/g_1250.jpg,Gum,mouth,0,0.8289,0.8060,5.7157,1.2167,1.7977
+own,Training/Gum/g_1252.jpg,Gum,mouth,1,0.8185,0.7772,6.0366,1.0164,1.8189
+own,Training/Gum/g_1253.jpg,Gum,mouth,1,0.7989,0.7629,4.6948,1.1484,4.0190
+own,Training/Gum/g_1254.jpg,Gum,mouth,3,0.7501,0.7501,5.5764,1.0040,3.6699
+own,Training/Gum/g_1256.jpg,Gum,mouth,3,0.6788,0.6599,3.9049,0.8275,3.0997
+own,Training/Gum/g_1257.jpg,Gum,mouth,4,0.8121,0.7952,5.6150,1.1563,3.2919
+own,Training/Gum/g_1259.jpg,Gum,mouth,4,0.7934,0.7790,5.3974,0.9772,3.9722
+own,Training/MC/mc_1200.jpg,MC,mouth,0,0.6855,0.6855,5.0895,0.9024,3.5231
+own,Training/MC/mc_1204.jpg,MC,mouth,2,0.7215,0.7012,6.0741,0.9252,4.4245
+own,Training/MC/mc_1205.jpg,MC,mouth,4,0.7929,0.7849,4.9054,0.9270,4.3477
+own,Training/MC/mc_1206.jpg,MC,mouth,0,0.6576,0.6335,5.6317,0.9230,5.2621
+own,Training/MC/mc_1209.jpg,MC,mouth,3,0.6120,0.6120,4.8651,0.7559,5.0341
+own,Training/MC/mc_1212.jpg,MC,mouth,1,0.7515,0.7515,5.8853,0.9256,4.6373
+own,Training/MC/mc_1213.jpg,MC,mouth,2,0.7855,0.7758,6.2924,1.0071,5.3671
+own,Training/MC/mc_1214.jpg,MC,mouth,2,0.7579,0.7543,4.6280,0.7396,6.9399
+own,Training/MC/mc_1215.jpg,MC,mouth,0,0.7729,0.7718,5.2879,1.0229,2.7272
+own,Training/MC/mc_1216.jpg,MC,mouth,3,0.7166,0.7166,5.4652,0.8681,3.8757
+own,Training/MC/mc_1222.jpg,MC,mouth,0,0.7315,0.6728,7.4983,1.0885,7.0717
+own,Training/MC/mc_1223.jpg,MC,mouth,3,0.7201,0.6898,4.9128,0.7865,4.5919
+own,Training/MC/mc_1226.jpg,MC,mouth,1,0.7253,0.7188,5.2854,0.8256,3.3709
+own,Training/MC/mc_1228.jpg,MC,mouth,4,0.7976,0.8069,5.6295,0.9887,4.7631
+own,Training/MC/mc_1229.jpg,MC,mouth,0,0.6519,0.6519,5.9019,0.9666,2.3041
+own,Training/MC/mc_1230.jpg,MC,mouth,1,0.8189,0.7800,5.5222,1.0515,2.4397
+own,Training/MC/mc_1232.jpg,OC,mouth,1,0.6578,0.6514,6.4965,1.0391,4.4263
+own,Training/MC/mc_1240.jpg,MC,mouth,1,0.6762,0.6499,6.3936,1.0234,4.7635
+own,Training/MC/mc_1242.jpg,MC,mouth,2,0.6490,0.5998,4.3860,0.7540,4.9907
+own,Training/MC/mc_1245.jpg,MC,mouth,4,0.6677,0.6340,4.8196,0.8997,3.1952
+own,Training/MC/mc_1246.jpg,MC,mouth,3,0.7712,0.7712,5.9511,1.0018,5.3385
+own,Training/MC/mc_1249.jpg,MC,mouth,1,0.7793,0.7793,5.2519,0.9698,4.8194
+own,Training/MC/mc_1253.jpg,MC,mouth,4,0.6417,0.6417,5.9535,1.1331,4.6843
+own,Training/MC/mc_1255.jpg,MC,mouth,3,0.7981,0.7937,5.0371,0.9067,4.7150
+own,Training/MC/mc_1256.jpg,MC,mouth,2,0.7334,0.7270,5.5720,0.9247,2.9331
+own,Training/MC/mc_1258.jpg,MC,mouth,3,0.6537,0.6599,4.0140,0.8622,2.9572
+own,Training/MC/mc_1260.jpg,MC,mouth,3,0.8307,0.8240,4.7935,0.9236,2.6415
+own,Training/MC/mc_1262.jpg,MC,mouth,4,0.7199,0.7244,4.0498,0.8534,5.4813
+own,Training/MC/mc_1265.jpg,MC,mouth,1,0.6715,0.6422,5.8599,0.8622,4.7752
+own,Training/MC/mc_1266.jpg,MC,mouth,4,0.6899,0.6772,5.3992,0.8261,5.5493
+own,Training/MC/mc_1267.jpg,OC,mouth,3,0.7168,0.7041,6.7827,0.8666,4.7690
+own,Training/MC/mc_1268.jpg,MC,mouth,2,0.8056,0.7740,6.6918,1.1643,4.1758
+own,Training/MC/mc_1269.jpg,MC,mouth,4,0.5640,0.5703,6.0451,1.1244,5.1510
+own,Training/MC/mc_1271.jpg,MC,mouth,2,0.7771,0.7652,5.6751,1.0491,4.7548
+own,Training/MC/mc_1273.jpg,MC,mouth,4,0.7313,0.7272,4.2528,0.8662,2.9149
+own,Training/MC/mc_1274.jpg,MC,mouth,2,0.7534,0.7475,5.5389,0.9854,4.1405
+own,Training/MC/mc_1276.jpg,MC,mouth,3,0.7211,0.7219,4.4941,0.8424,7.9432
+own,Training/MC/mc_1277.jpg,MC,mouth,0,0.7073,0.7153,5.3632,0.9968,4.9182
+own,Training/MC/mc_1280.jpg,MC,mouth,2,0.6991,0.6984,5.3692,0.8245,8.0452
+own,Training/MC/mc_1281.jpg,MC,mouth,2,0.7915,0.7819,5.4512,0.9392,4.8151
+own,Training/MC/mc_1284.jpg,MC,mouth,0,0.6941,0.6636,6.1489,0.7468,4.4384
+own,Training/MC/mc_1286.jpg,MC,mouth,4,0.6593,0.6593,4.5330,0.9115,4.1951
+own,Training/MC/mc_1289.jpg,MC,mouth,3,0.4983,0.4983,6.1860,1.0059,3.7656
+own,Training/OC/oc_1200.jpg,OC,mouth,1,0.7512,0.7512,5.7564,1.2031,5.3976
+own,Training/OC/oc_1204.jpg,OC,mouth,3,0.7175,0.7047,4.6245,0.9276,4.8995
+own,Training/OC/oc_1205.jpg,OC,mouth,0,0.7832,0.7331,4.5282,1.0463,5.3111
+own,Training/OC/oc_1206.jpg,OC,mouth,1,0.7642,0.7622,4.0440,0.9083,3.2558
+own,Training/OC/oc_1207.jpg,OC,mouth,2,0.7225,0.7084,5.6003,1.1089,6.5554
+own,Training/OC/oc_1209.jpg,OC,mouth,2,0.6914,0.6735,5.5254,0.9117,5.2324
+own,Training/OC/oc_1211.jpg,OC,mouth,0,0.7259,0.7205,6.2665,1.1778,6.4113
+own,Training/OC/oc_1212.jpg,OC,mouth,3,0.6826,0.6826,5.3447,0.8976,6.5515
+own,Training/OC/oc_1217.jpg,OC,mouth,3,0.7002,0.7002,5.9511,1.1381,2.8735
+own,Training/OC/oc_1218.jpg,OC,mouth,4,0.7170,0.7040,5.1865,1.1256,7.4720
+own,Training/OC/oc_1223.jpg,OC,mouth,3,0.7613,0.7491,5.5535,0.9885,4.5332
+own,Training/OC/oc_1224.jpg,OC,mouth,3,0.7270,0.7363,6.0085,0.9682,4.4176
+own,Training/OC/oc_1227.jpg,OC,mouth,2,0.7042,0.6962,5.0671,0.8280,4.2792
+own,Training/OC/oc_1228.jpg,OC,mouth,4,0.6959,0.6959,6.2686,1.0565,4.7860
+own,Training/OC/oc_1230.jpg,OC,mouth,1,0.5741,0.5050,6.5962,0.9251,1.7999
+own,Training/OC/oc_1233.jpg,OC,mouth,4,0.5819,0.5971,7.5569,1.0282,4.4861
+own,Training/OC/oc_1234.jpg,OC,mouth,1,0.6701,0.6547,5.2605,1.0659,4.8074
+own,Training/OC/oc_1235.jpg,OC,mouth,2,0.6952,0.6969,5.2241,0.9478,5.2216
+own,Training/OC/oc_1236.jpg,OC,mouth,0,0.7505,0.7505,5.5394,1.0524,2.6346
+own,Training/OC/oc_1238.jpg,OC,mouth,0,0.7776,0.7873,5.2879,0.9379,2.6696
+own,Training/OC/oc_1241.jpg,OC,mouth,0,0.7785,0.7481,4.7238,1.0156,4.6109
+own,Training/OC/oc_1242.jpg,OC,mouth,0,0.7264,0.7229,6.5085,0.9378,4.9880
+own,Training/OC/oc_1250.jpg,OC,mouth,2,0.7629,0.7164,6.5326,0.9625,5.4281
+own,Training/OLP/p_1200.jpg,OLP,mouth,3,0.7299,0.7299,4.1803,0.7338,3.4908
+own,Training/OLP/p_1205.jpg,OLP,mouth,3,0.7432,0.7283,3.5795,0.8626,5.4454
+own,Training/OLP/p_1207.jpg,OLP,mouth,0,0.7566,0.7566,7.0401,1.0370,7.0228
+own,Training/OLP/p_1208.jpg,OLP,mouth,0,0.6617,0.6322,4.8694,0.8165,3.5708
+own,Training/OLP/p_1209.jpg,OLP,mouth,1,0.5689,0.5638,5.0129,0.8481,5.4926
+own,Training/OLP/p_1210.jpg,OLP,mouth,0,0.5156,0.5156,6.8519,0.9335,3.9384
+own,Training/OLP/p_1211.jpg,OLP,mouth,2,0.7589,0.7609,6.1088,1.0177,3.3380
+own,Training/OLP/p_1212.jpg,OLP,mouth,1,0.7396,0.7354,5.8144,0.9713,4.1261
+own,Training/OLP/p_1213.jpg,OLP,mouth,1,0.7702,0.7702,4.4795,0.9317,3.4188
+own,Training/OLP/p_1214.jpg,OLP,mouth,0,0.6263,0.6263,5.7506,1.1202,4.3751
+own,Training/OLP/p_1215.jpg,OLP,mouth,0,0.7219,0.7219,6.2716,1.3474,3.6795
+own,Training/OLP/p_1221.jpg,OLP,mouth,2,0.7654,0.7256,5.6440,0.7946,4.2695
+own,Training/OLP/p_1223.jpg,OLP,mouth,0,0.7019,0.6660,4.7689,0.7862,6.5637
+own,Training/OLP/p_1224.jpg,OLP,mouth,3,0.7076,0.7005,3.6128,0.7482,6.7816
+own,Training/OLP/p_1227.jpg,OLP,mouth,4,0.7329,0.7329,3.4711,0.9124,5.2718
+own,Training/OLP/p_1230.jpg,OLP,mouth,3,0.6039,0.5849,4.6464,0.8118,7.4020
+own,Training/OLP/p_1231.jpg,OLP,mouth,0,0.5837,0.5582,5.3439,0.9969,6.1168
+own,Training/OLP/p_1237.jpg,OLP,mouth,4,0.6812,0.6812,4.9320,0.9549,3.3760
+own,Training/OLP/p_1238.jpg,OLP,mouth,4,0.7340,0.7340,5.2148,0.9630,4.0889
+own,Training/OLP/p_1239.jpg,OLP,mouth,4,0.8004,0.8004,7.2278,1.2533,2.6320
+own,Training/OLP/p_1240.jpg,OLP,mouth,1,0.6547,0.6255,5.6513,0.8840,2.8602
+own,Training/OLP/p_1241.jpg,OLP,mouth,3,0.6753,0.6753,5.8055,0.9465,4.0632
+own,Training/OLP/p_1242.jpg,OLP,mouth,4,0.7112,0.7193,4.4607,0.8969,2.4638
+own,Training/OLP/p_1243.jpg,OLP,mouth,4,0.6734,0.6558,5.9140,0.7576,5.2861
+own,Training/OLP/p_1244.jpg,OLP,mouth,4,0.7455,0.7191,5.2902,0.8968,3.8209
+own,Training/OLP/p_1245.jpg,OLP,mouth,2,0.6545,0.6453,4.7912,0.9917,6.2103
+own,Training/OLP/p_1246.jpg,OLP,mouth,1,0.6544,0.6305,5.1580,0.8431,4.6137
+own,Training/OLP/p_1248.jpg,OLP,mouth,3,0.5341,0.5037,3.9638,0.7920,2.8050
+own,Training/OLP/p_1249.jpg,OLP,mouth,0,0.7134,0.6814,5.4425,0.8117,4.4467
+own,Training/OLP/p_1250.jpg,OLP,mouth,3,0.7642,0.7237,5.4770,0.8815,3.2548
+own,Training/OLP/p_1251.jpg,OLP,mouth,4,0.6233,0.6217,4.7397,0.9573,4.0690
+own,Training/OLP/p_1253.jpg,OLP,mouth,3,0.7276,0.7294,5.1965,0.9638,2.9634
+own,Training/OLP/p_1255.jpg,OLP,mouth,3,0.5332,0.4817,5.2469,0.8259,3.5990
+own,Training/OLP/p_1256.jpg,OLP,mouth,2,0.7334,0.7220,3.4023,0.6829,4.3445
+own,Training/OLP/p_1258.jpg,OLP,mouth,2,0.7628,0.7376,6.0259,1.0746,3.0855
+own,Training/OLP/p_1259.jpg,OLP,mouth,1,0.7640,0.7333,5.5636,1.0160,5.2380
+own,Training/OLP/p_1260.jpg,OLP,mouth,0,0.7612,0.7612,4.2128,0.8190,2.8509
+own,Training/OLP/p_1262.jpg,OLP,mouth,0,0.7225,0.7225,4.6699,0.8203,2.5635
+own,Training/OLP/p_1263.jpg,OLP,mouth,2,0.7869,0.7579,5.7720,1.0343,6.2097
+own,Training/OLP/p_1265.jpg,OLP,mouth,1,0.6986,0.6986,6.4100,0.7475,3.5744
+own,Training/OLP/p_1266.jpg,OLP,mouth,2,0.8071,0.8052,4.6782,0.9423,2.5971
+own,Training/OLP/p_1272.jpg,OLP,mouth,4,0.6578,0.6565,5.8857,0.9202,2.7301
+own,Training/OLP/p_1274.jpg,OLP,mouth,3,0.6305,0.6516,5.2273,0.9233,1.2987
+own,Training/OLP/p_1275.jpg,OLP,mouth,3,0.6677,0.6613,4.5530,0.8624,5.4565
+own,Training/OLP/p_1276.jpg,OLP,mouth,0,0.7106,0.7106,4.1633,0.8135,4.2823
+own,Training/OLP/p_1278.jpg,OLP,mouth,1,0.7135,0.7150,3.5519,0.7292,5.1546
+own,Training/OLP/p_1281.jpg,OLP,mouth,2,0.7406,0.7279,5.7859,0.8534,5.1669
+own,Training/OLP/p_1282.jpg,OLP,mouth,1,0.7485,0.7485,5.6405,1.0743,4.4506
+own,Training/OLP/p_1287.jpg,OLP,mouth,4,0.7504,0.7347,5.4302,0.9499,3.5959
+own,Training/OLP/p_1288.jpg,OLP,mouth,1,0.8029,0.8029,4.5121,0.9168,2.5104
+own,Training/OLP/p_1289.jpg,OLP,mouth,2,0.7445,0.7252,3.6836,0.7551,3.7643
+own,Training/OLP/p_1290.jpg,OLP,mouth,1,0.5029,0.4135,4.8535,0.9947,4.4519
+own,Training/OLP/p_1291.jpg,OLP,mouth,2,0.7411,0.7069,4.0182,0.8600,3.2476
+own,Training/OLP/p_1292.jpg,OLP,mouth,4,0.7379,0.7379,6.1559,1.0370,1.4564
+own,Training/OT/ot_1200.jpg,OT,mouth,3,0.7399,0.7317,5.7395,0.9107,6.6882
+own,Training/OT/ot_1201.jpg,OT,mouth,4,0.6758,0.6640,7.0554,0.8456,5.7544
+own,Training/OT/ot_1203.jpg,OT,mouth,2,0.7808,0.7584,5.2581,0.8267,2.5673
+own,Training/OT/ot_1205.jpg,OT,mouth,1,0.5647,0.5222,4.5073,0.7406,3.7615
+own,Training/OT/ot_1211.jpg,OT,mouth,3,0.7615,0.7332,5.5727,0.9310,3.1874
+own,Training/OT/ot_1212.jpg,OT,mouth,3,0.7667,0.7221,4.5910,0.9621,3.3438
+own,Training/OT/ot_1213.jpg,OT,mouth,0,0.7564,0.7564,6.3470,0.8877,4.8253
+own,Training/OT/ot_1214.jpg,OT,mouth,2,0.7291,0.6797,4.8858,0.8901,2.3269
+own,Training/OT/ot_1216.jpg,OT,mouth,4,0.6200,0.6057,2.6042,0.6747,1.9578
+own,Training/OT/ot_1217.jpg,OT,mouth,3,0.6824,0.6882,6.9240,0.9682,2.1999
+own,Training/OT/ot_1218.jpg,OT,mouth,4,0.7419,0.7054,5.2881,0.9671,1.9663
+own,Training/OT/ot_1219.jpg,OT,mouth,0,0.7564,0.7368,5.3785,0.9110,3.6208
+own,Training/OT/ot_1222.jpg,OT,mouth,4,0.7140,0.6686,6.2667,0.9672,2.8397
+own,Training/OT/ot_1225.jpg,OT,mouth,2,0.7624,0.7401,5.0143,0.9392,4.0962
+own,Training/OT/ot_1228.jpg,OT,mouth,1,0.6795,0.6633,5.5469,1.1142,4.9096
+own,Training/OT/ot_1229.jpg,OT,mouth,3,0.7254,0.7254,4.8555,0.9860,4.8571
+own,Training/OT/ot_1230.jpg,OT,mouth,2,0.8066,0.7743,5.3811,0.9570,1.7457
+own,Training/OT/ot_1231.jpg,OT,mouth,1,0.7676,0.7471,5.8165,1.0826,1.2317
+own,Training/OT/ot_1235.jpg,OT,mouth,0,0.7167,0.6922,5.2515,1.0449,2.3869
+own,Training/OT/ot_1236.jpg,OT,mouth,3,0.7758,0.7706,4.3083,0.8983,2.8824
+own,Training/OT/ot_1239.jpg,OT,mouth,2,0.7160,0.7125,5.3642,1.1220,2.6030
+own,Training/OT/ot_1242.jpg,OT,mouth,4,0.7160,0.6989,3.6681,0.8214,3.5388
+own,Training/OT/ot_1243.jpg,OT,mouth,1,0.7686,0.7564,4.7666,1.0646,4.9433
+own,Training/OT/ot_1247.jpg,OT,mouth,0,0.7674,0.7674,4.7658,0.8176,3.4426
+own,Training/OT/ot_1248.jpg,OT,mouth,1,0.6809,0.6809,5.2208,0.9584,2.8171
+own,Training/OT/ot_1249.jpg,OT,mouth,0,0.6769,0.6676,4.5373,0.8738,3.5720
+own,Training/OT/ot_1250.jpg,OT,mouth,3,0.7224,0.6734,4.9934,0.7655,2.1825
+own,Training/OT/ot_1251.jpg,OT,mouth,0,0.7184,0.7171,5.7685,0.7962,2.4842
+own,Training/OT/ot_1253.jpg,OT,mouth,0,0.6402,0.6402,4.6499,0.7490,2.7659
+own,Training/OT/ot_1260.jpg,OT,mouth,4,0.7813,0.7860,5.0419,0.9579,4.6344
+own,Training/OT/ot_1261.jpg,OT,mouth,0,0.6643,0.6087,5.1165,0.9908,0.2674
+own,Validation/CaS/a_107.jpg,CaS,mouth,1,0.6816,0.6737,3.6434,0.9953,3.2811
+own,Validation/CaS/a_111.jpg,CaS,mouth,2,0.7269,0.7120,3.8858,0.8435,3.9126
+own,Validation/CaS/a_117.jpg,CaS,mouth,2,0.7346,0.6418,3.3084,0.7114,3.2620
+own,Validation/CaS/a_120.jpg,CaS,mouth,1,0.6969,0.5908,4.0734,0.7931,3.2877
+own,Validation/CaS/a_128.jpg,CaS,mouth,2,0.7372,0.7237,6.2319,0.9372,3.8115
+own,Validation/CaS/a_143.jpg,CaS,mouth,4,0.7344,0.7210,4.3851,0.8814,5.2589
+own,Validation/CaS/a_155.jpg,CaS,mouth,1,0.5928,0.5928,4.7245,0.8807,2.5635
+own,Validation/CaS/a_84.jpg,CaS,mouth,2,0.6806,0.6413,5.9355,0.9162,3.8829
+own,Validation/CaS/a_89.jpg,CaS,mouth,1,0.7163,0.7129,4.8086,0.8193,4.5926
+own,Validation/CaS/a_93.jpg,CaS,mouth,3,0.6725,0.6485,5.0375,1.0735,4.6976
+own,Validation/CaS/a_96.jpg,CaS,mouth,1,0.7843,0.7603,3.8520,0.8239,6.7935
+own,Validation/CoS/b_103.jpg,CoS,mouth,4,0.7064,0.6530,5.3756,0.7353,3.8225
+own,Validation/CoS/b_113.jpg,CoS,mouth,3,0.6511,0.4748,4.4279,0.6849,0.7768
+own,Validation/CoS/b_116.jpg,CoS,mouth,4,0.6951,0.5481,3.2903,0.6623,2.1615
+own,Validation/CoS/b_129.jpg,CoS,mouth,1,0.5832,0.4812,3.5991,0.5401,0.4568
+own,Validation/CoS/b_145.jpg,CoS,mouth,0,0.6390,0.5762,4.6642,0.7528,3.6112
+own,Validation/CoS/b_147.jpg,CoS,mouth,3,0.7247,0.7247,5.6241,0.7110,2.7601
+own,Validation/CoS/b_151.jpg,CoS,mouth,0,0.6675,0.5793,4.2009,0.6831,4.7251
+own,Validation/CoS/b_87.jpg,CoS,mouth,4,0.6814,0.5997,3.8680,0.8348,2.7701
+own,Validation/CoS/b_90.jpg,CoS,mouth,0,0.6833,0.5892,3.8332,0.7407,3.4677
+own,Validation/CoS/b_94.jpg,CoS,mouth,3,0.7142,0.6581,4.6421,0.7194,3.4331
+own,Validation/CoS/b_96.jpg,CoS,mouth,0,0.7092,0.7015,6.1545,0.7698,3.5267
+own,Validation/CoS/b_97.jpg,CoS,mouth,4,0.6789,0.6388,4.1198,0.7992,2.1185
+own,Validation/Gum/g_1208.jpg,Gum,mouth,1,0.7757,0.7757,4.8276,0.9514,2.2041
+own,Validation/Gum/g_1211.jpg,Gum,mouth,2,0.7616,0.7416,5.9533,1.1953,2.8585
+own,Validation/Gum/g_1215.jpg,Gum,mouth,1,0.7795,0.7765,6.0174,0.9973,1.0942
+own,Validation/Gum/g_1218.jpg,Gum,mouth,0,0.7842,0.7684,4.5774,0.9085,2.0969
+own,Validation/Gum/g_1225.jpg,Gum,mouth,3,0.7528,0.7528,4.2125,0.9349,2.2520
+own,Validation/Gum/g_1237.jpg,Gum,mouth,3,0.7179,0.7011,2.8690,0.8334,2.7385
+own,Validation/Gum/g_1251.jpg,Gum,mouth,1,0.8220,0.7996,5.6833,1.1249,1.8293
+own,Validation/MC/mc_1207.jpg,MC,mouth,4,0.7842,0.7842,5.0168,0.9241,4.8393
+own,Validation/MC/mc_1208.jpg,MC,mouth,3,0.7502,0.7359,5.1505,1.0519,1.2272
+own,Validation/MC/mc_1211.jpg,MC,mouth,0,0.7120,0.7120,5.7461,1.0010,1.6940
+own,Validation/MC/mc_1224.jpg,MC,mouth,1,0.7565,0.7565,5.2815,1.1382,5.1687
+own,Validation/MC/mc_1231.jpg,MC,mouth,0,0.8106,0.7619,5.6652,1.0633,6.4027
+own,Validation/MC/mc_1241.jpg,MC,mouth,0,0.7474,0.7431,5.1466,1.2805,1.3305
+own,Validation/MC/mc_1257.jpg,MC,mouth,2,0.7841,0.7669,4.2313,1.0191,5.3095
+own,Validation/MC/mc_1261.jpg,MC,mouth,1,0.6862,0.6862,4.6651,0.9254,2.9688
+own,Validation/MC/mc_1270.jpg,MC,mouth,0,0.7952,0.7665,5.8417,1.0046,3.2684
+own,Validation/MC/mc_1275.jpg,MC,mouth,3,0.5911,0.6085,5.2419,0.9414,3.7729
+own,Validation/MC/mc_1278.jpg,MC,mouth,0,0.7251,0.7017,4.8341,1.0288,4.7140
+own,Validation/MC/mc_1279.jpg,MC,mouth,1,0.6500,0.5553,5.1338,0.8797,3.8652
+own,Validation/MC/mc_1282.jpg,MC,mouth,4,0.6830,0.6804,4.9972,0.8820,3.6836
+own,Validation/MC/mc_1288.jpg,MC,mouth,3,0.7203,0.7137,4.3311,1.0251,1.9847
+own,Validation/OC/oc_1208.jpg,OC,mouth,1,0.7498,0.7421,7.0098,1.0002,5.0098
+own,Validation/OC/oc_1215.jpg,OC,mouth,4,0.7409,0.7458,6.8644,1.0239,3.6339
+own,Validation/OC/oc_1222.jpg,OC,mouth,1,0.5635,0.5635,5.2130,0.7987,4.2172
+own,Validation/OC/oc_1226.jpg,OC,mouth,2,0.8056,0.7974,5.9485,0.9902,3.6839
+own,Validation/OC/oc_1229.jpg,OC,mouth,4,0.6537,0.6595,6.4213,1.3418,4.8611
+own,Validation/OC/oc_1232.jpg,OC,mouth,3,0.7967,0.7893,5.7693,0.8941,4.8655
+own,Validation/OC/oc_1240.jpg,OC,mouth,4,0.7015,0.6894,5.8002,0.8258,3.6651
+own,Validation/OC/oc_1252.jpg,OC,mouth,3,0.7232,0.7232,6.1406,0.9979,4.3999
+own,Validation/OLP/p_1206.jpg,OLP,mouth,3,0.7275,0.7243,5.1631,0.9524,5.3180
+own,Validation/OLP/p_1222.jpg,OLP,mouth,2,0.7593,0.7436,3.6161,0.7129,4.0696
+own,Validation/OLP/p_1225.jpg,OLP,mouth,4,0.7568,0.7568,4.3862,0.8019,2.4887
+own,Validation/OLP/p_1228.jpg,OLP,mouth,2,0.7790,0.7608,6.3812,1.0615,5.0430
+own,Validation/OLP/p_1229.jpg,OLP,mouth,2,0.7734,0.7722,3.8065,0.9696,2.9732
+own,Validation/OLP/p_1232.jpg,OLP,mouth,3,0.7704,0.7792,4.3888,0.8761,4.8374
+own,Validation/OLP/p_1247.jpg,OLP,mouth,0,0.7168,0.7273,4.2174,1.0383,1.9864
+own,Validation/OLP/p_1257.jpg,OLP,mouth,4,0.6998,0.6998,6.8079,0.8423,3.5889
+own,Validation/OLP/p_1261.jpg,OLP,mouth,2,0.7658,0.7397,5.8435,0.9589,3.2544
+own,Validation/OLP/p_1264.jpg,OLP,mouth,3,0.7311,0.7311,4.6917,0.9632,3.6727
+own,Validation/OLP/p_1271.jpg,OLP,mouth,4,0.7092,0.6719,5.1013,0.9055,3.6131
+own,Validation/OLP/p_1273.jpg,OLP,mouth,1,0.7420,0.7420,5.9195,0.9460,2.8409
+own,Validation/OLP/p_1279.jpg,OLP,mouth,3,0.7677,0.7677,3.4579,0.8306,2.9774
+own,Validation/OLP/p_1280.jpg,OLP,mouth,2,0.7141,0.6968,4.6928,0.8781,2.6321
+own,Validation/OT/ot_1202.jpg,OT,mouth,3,0.7538,0.7465,5.0763,0.8979,3.2719
+own,Validation/OT/ot_1206.jpg,OT,mouth,3,0.7272,0.7217,5.2796,0.7072,4.1017
+own,Validation/OT/ot_1210.jpg,OT,mouth,2,0.6758,0.6306,4.6194,0.8334,3.3255
+own,Validation/OT/ot_1215.jpg,OT,mouth,2,0.6895,0.6748,4.6622,0.9791,3.3938
+own,Validation/OT/ot_1220.jpg,OT,mouth,1,0.7489,0.7489,6.3418,0.8840,-0.1061
+own,Validation/OT/ot_1223.jpg,OT,mouth,1,0.6907,0.6907,5.6410,0.7969,1.5277
+own,Validation/OT/ot_1224.jpg,OT,mouth,2,0.7033,0.6945,6.6997,0.9093,2.6981
+own,Validation/OT/ot_1227.jpg,OT,mouth,3,0.7246,0.7147,4.2778,0.8457,0.4567
+own,Validation/OT/ot_1241.jpg,OT,mouth,4,0.7186,0.6713,4.5168,0.7917,1.9793
+own,Validation/OT/ot_1244.jpg,OT,mouth,2,0.7868,0.7504,5.2062,1.0580,2.0363
+own,Validation/OT/ot_1245.jpg,OT,mouth,4,0.7380,0.7380,6.0113,1.0114,2.7684
+own,Validation/OT/ot_1254.jpg,OT,mouth,2,0.7239,0.6772,6.8924,1.0780,2.5452
+own,Validation/OT/ot_1259.jpg,OT,mouth,1,0.6418,0.6020,4.6946,0.8642,2.4373
+oraltrid,OralTriD/OBU/Images/OBU-n1.jpg,Benign ulcers,learn,0,0.7508,0.7252,4.4747,0.6699,5.2025
+oraltrid,OralTriD/OBU/Images/OBU-n10.jpg,Benign ulcers,learn,3,0.7521,0.7521,6.6703,1.2349,2.5524
+oraltrid,OralTriD/OBU/Images/OBU-n100.jpg,Benign ulcers,learn,3,0.7400,0.7311,4.9905,0.7295,2.4053
+oraltrid,OralTriD/OBU/Images/OBU-n101.jpg,Benign ulcers,learn,3,0.6898,0.6682,4.9167,0.8095,1.6218
+oraltrid,OralTriD/OBU/Images/OBU-n102.jpg,Benign ulcers,learn,4,0.7821,0.7418,4.1804,0.8497,6.6979
+oraltrid,OralTriD/OBU/Images/OBU-n103.jpg,Benign ulcers,learn,2,0.8033,0.7206,4.9992,0.9764,2.2961
+oraltrid,OralTriD/OBU/Images/OBU-n104.jpg,Benign ulcers,learn,3,0.7513,0.6732,4.3200,0.6486,5.9457
+oraltrid,OralTriD/OBU/Images/OBU-n105.jpg,Benign ulcers,learn,0,0.7644,0.7260,5.2526,0.8144,1.8625
+oraltrid,OralTriD/OBU/Images/OBU-n106.jpg,Benign ulcers,learn,1,0.7529,0.7125,4.6574,0.8145,3.5167
+oraltrid,OralTriD/OBU/Images/OBU-n107.jpg,Benign ulcers,learn,1,0.6452,0.6051,5.6114,1.0006,2.2845
+oraltrid,OralTriD/OBU/Images/OBU-n108.jpg,Benign ulcers,learn,2,0.7428,0.7362,4.8360,0.8290,5.0552
+oraltrid,OralTriD/OBU/Images/OBU-n109.jpg,Benign ulcers,learn,1,0.7469,0.7201,5.1789,0.7956,5.0371
+oraltrid,OralTriD/OBU/Images/OBU-n11.jpg,Benign ulcers,learn,4,0.6608,0.6452,5.2818,0.9196,1.9967
+oraltrid,OralTriD/OBU/Images/OBU-n110.jpg,Benign ulcers,learn,2,0.6838,0.6838,4.6336,0.9045,0.7479
+oraltrid,OralTriD/OBU/Images/OBU-n111.jpg,Benign ulcers,learn,3,0.6352,0.5708,6.2311,0.9207,2.8173
+oraltrid,OralTriD/OBU/Images/OBU-n112.jpg,Benign ulcers,learn,4,0.8024,0.7885,5.7541,0.8887,5.0559
+oraltrid,OralTriD/OBU/Images/OBU-n113.jpg,Benign ulcers,learn,4,0.7906,0.7919,5.3256,0.9940,2.0665
+oraltrid,OralTriD/OBU/Images/OBU-n114.jpg,Benign ulcers,learn,1,0.7469,0.7201,5.1789,0.7956,5.0371
+oraltrid,OralTriD/OBU/Images/OBU-n115.jpg,Benign ulcers,learn,1,0.7951,0.7783,5.3432,0.7987,2.5298
+oraltrid,OralTriD/OBU/Images/OBU-n116.jpg,Benign ulcers,learn,0,0.7668,0.7143,4.2257,0.6609,3.3059
+oraltrid,OralTriD/OBU/Images/OBU-n117.jpg,Benign ulcers,learn,4,0.6041,0.5640,5.9169,0.8038,2.5173
+oraltrid,OralTriD/OBU/Images/OBU-n118.jpg,Benign ulcers,learn,4,0.6983,0.6732,5.8197,0.9640,4.2281
+oraltrid,OralTriD/OBU/Images/OBU-n119.jpg,Benign ulcers,learn,2,0.6917,0.6117,3.9888,0.6851,5.9616
+oraltrid,OralTriD/OBU/Images/OBU-n12.jpg,Benign ulcers,learn,1,0.7758,0.7523,5.0641,0.8335,4.3495
+oraltrid,OralTriD/OBU/Images/OBU-n120.jpg,Benign ulcers,learn,2,0.8016,0.7754,3.6099,0.6991,3.0347
+oraltrid,OralTriD/OBU/Images/OBU-n121.jpg,Benign ulcers,learn,0,0.6797,0.6454,4.4643,0.7312,2.4292
+oraltrid,OralTriD/OBU/Images/OBU-n122.jpg,Benign ulcers,learn,2,0.7877,0.7553,5.0869,0.6961,3.1131
+oraltrid,OralTriD/OBU/Images/OBU-n123.jpg,Benign ulcers,learn,1,0.5749,0.5566,6.1608,0.8394,2.2866
+oraltrid,OralTriD/OBU/Images/OBU-n124.jpg,Benign ulcers,learn,2,0.7404,0.6818,4.7277,0.7329,5.7630
+oraltrid,OralTriD/OBU/Images/OBU-n125.jpg,Benign ulcers,learn,3,0.7551,0.7137,4.8564,0.7961,2.1924
+oraltrid,OralTriD/OBU/Images/OBU-n126.jpg,Benign ulcers,learn,2,0.7906,0.7340,3.9878,0.7128,5.5462
+oraltrid,OralTriD/OBU/Images/OBU-n127.jpg,Benign ulcers,learn,1,0.6728,0.5968,4.5778,0.6955,3.0883
+oraltrid,OralTriD/OBU/Images/OBU-n128.jpg,Benign ulcers,learn,3,0.6556,0.4815,6.1907,0.9739,3.6436
+oraltrid,OralTriD/OBU/Images/OBU-n129.jpg,Benign ulcers,learn,2,0.7483,0.6507,4.3906,0.8521,4.4474
+oraltrid,OralTriD/OBU/Images/OBU-n13.jpg,Benign ulcers,learn,4,0.7156,0.6470,5.8110,1.0244,2.4483
+oraltrid,OralTriD/OBU/Images/OBU-n130.jpg,Benign ulcers,learn,0,0.7117,0.6837,4.4657,0.7399,4.2213
+oraltrid,OralTriD/OBU/Images/OBU-n131.jpg,Benign ulcers,learn,0,0.6608,0.6417,5.4951,0.9021,3.4773
+oraltrid,OralTriD/OBU/Images/OBU-n132.jpg,Benign ulcers,learn,2,0.7237,0.7045,4.5771,0.4947,3.9025
+oraltrid,OralTriD/OBU/Images/OBU-n133.jpg,Benign ulcers,learn,2,0.7209,0.6919,4.5071,0.6818,1.9688
+oraltrid,OralTriD/OBU/Images/OBU-n134.jpg,Benign ulcers,learn,4,0.7767,0.7193,5.7515,0.7125,2.9988
+oraltrid,OralTriD/OBU/Images/OBU-n135.jpg,Benign ulcers,learn,0,0.7920,0.7898,5.6404,0.8498,4.7581
+oraltrid,OralTriD/OBU/Images/OBU-n136.jpg,Benign ulcers,learn,1,0.6191,0.6141,4.6569,0.8005,2.4870
+oraltrid,OralTriD/OBU/Images/OBU-n137.jpg,Benign ulcers,learn,3,0.7376,0.6952,4.4156,0.6714,7.3302
+oraltrid,OralTriD/OBU/Images/OBU-n138.jpg,Benign ulcers,learn,4,0.5695,0.5293,5.7150,0.9837,1.2742
+oraltrid,OralTriD/OBU/Images/OBU-n139.jpg,Benign ulcers,learn,1,0.7572,0.7244,5.2398,1.0591,5.1194
+oraltrid,OralTriD/OBU/Images/OBU-n14.jpg,Benign ulcers,learn,1,0.6577,0.5838,5.8770,0.8510,4.5161
+oraltrid,OralTriD/OBU/Images/OBU-n140.jpg,Benign ulcers,learn,4,0.7352,0.7348,5.1711,0.9927,4.5135
+oraltrid,OralTriD/OBU/Images/OBU-n141.jpg,Benign ulcers,learn,1,0.7904,0.7414,4.9574,0.7839,4.5389
+oraltrid,OralTriD/OBU/Images/OBU-n142.jpg,Benign ulcers,learn,4,0.7035,0.6493,4.6582,0.8571,3.5352
+oraltrid,OralTriD/OBU/Images/OBU-n143.jpg,Benign ulcers,learn,2,0.7051,0.6903,5.6549,0.8802,1.9847
+oraltrid,OralTriD/OBU/Images/OBU-n144.jpg,Benign ulcers,learn,3,0.8138,0.7558,4.0867,0.7497,5.8254
+oraltrid,OralTriD/OBU/Images/OBU-n145.jpg,Benign ulcers,learn,2,0.7818,0.7578,3.7357,0.7935,6.4107
+oraltrid,OralTriD/OBU/Images/OBU-n146.jpg,Benign ulcers,learn,0,0.7712,0.7746,5.2930,0.8795,2.0559
+oraltrid,OralTriD/OBU/Images/OBU-n147.jpg,Benign ulcers,learn,3,0.7503,0.6233,6.1300,1.0517,4.0550
+oraltrid,OralTriD/OBU/Images/OBU-n148.jpg,Benign ulcers,learn,2,0.8148,0.8099,4.7343,0.8834,6.2357
+oraltrid,OralTriD/OBU/Images/OBU-n149.jpg,Benign ulcers,learn,4,0.7103,0.6625,4.5345,0.8141,2.6699
+oraltrid,OralTriD/OBU/Images/OBU-n15.jpg,Benign ulcers,learn,2,0.7728,0.7141,5.4363,0.7552,3.1063
+oraltrid,OralTriD/OBU/Images/OBU-n150.jpg,Benign ulcers,learn,4,0.7346,0.6172,6.2112,1.0935,2.4430
+oraltrid,OralTriD/OBU/Images/OBU-n151.jpg,Benign ulcers,learn,1,0.7019,0.5834,5.9338,0.9302,4.0957
+oraltrid,OralTriD/OBU/Images/OBU-n152.jpg,Benign ulcers,learn,1,0.7460,0.7279,4.8635,0.9346,3.2757
+oraltrid,OralTriD/OBU/Images/OBU-n153.jpg,Benign ulcers,learn,3,0.7491,0.7216,4.2847,0.7797,3.8681
+oraltrid,OralTriD/OBU/Images/OBU-n154.jpg,Benign ulcers,learn,3,0.7976,0.7976,4.6382,0.8381,2.4632
+oraltrid,OralTriD/OBU/Images/OBU-n155.jpg,Benign ulcers,learn,2,0.7791,0.7310,4.6747,0.7751,5.3299
+oraltrid,OralTriD/OBU/Images/OBU-n156.jpg,Benign ulcers,learn,4,0.6788,0.6314,5.8121,1.0200,1.9530
+oraltrid,OralTriD/OBU/Images/OBU-n157.jpg,Benign ulcers,learn,3,0.7792,0.7684,4.5201,0.8015,5.7161
+oraltrid,OralTriD/OBU/Images/OBU-n158.jpg,Benign ulcers,learn,0,0.7081,0.6836,4.7969,0.7410,3.8789
+oraltrid,OralTriD/OBU/Images/OBU-n159.jpg,Benign ulcers,learn,4,0.7330,0.7353,5.1919,0.9886,3.1231
+oraltrid,OralTriD/OBU/Images/OBU-n16.jpg,Benign ulcers,learn,4,0.5906,0.5579,4.9861,0.7637,2.4775
+oraltrid,OralTriD/OBU/Images/OBU-n160.jpg,Benign ulcers,learn,0,0.6709,0.6399,6.0874,0.8549,2.0868
+oraltrid,OralTriD/OBU/Images/OBU-n161.jpg,Benign ulcers,learn,4,0.6527,0.5656,5.6524,0.8394,3.2159
+oraltrid,OralTriD/OBU/Images/OBU-n162.jpg,Benign ulcers,learn,1,0.7600,0.7600,5.2541,0.8568,2.8998
+oraltrid,OralTriD/OBU/Images/OBU-n163.jpg,Benign ulcers,learn,4,0.7140,0.7100,5.2675,0.8617,2.4572
+oraltrid,OralTriD/OBU/Images/OBU-n164.jpg,Benign ulcers,learn,0,0.7158,0.6942,4.3703,0.8577,4.4659
+oraltrid,OralTriD/OBU/Images/OBU-n165.jpg,Benign ulcers,learn,0,0.7626,0.7499,5.1772,0.6483,3.1116
+oraltrid,OralTriD/OBU/Images/OBU-n166.jpg,Benign ulcers,learn,4,0.6451,0.6168,5.6211,0.8850,1.9612
+oraltrid,OralTriD/OBU/Images/OBU-n167.jpg,Benign ulcers,learn,3,0.7574,0.7383,4.6965,0.8585,4.4849
+oraltrid,OralTriD/OBU/Images/OBU-n168.jpg,Benign ulcers,learn,2,0.7705,0.7189,5.1251,0.8557,4.2795
+oraltrid,OralTriD/OBU/Images/OBU-n169.jpg,Benign ulcers,learn,4,0.7033,0.5941,5.5056,0.9583,1.7864
+oraltrid,OralTriD/OBU/Images/OBU-n17.jpg,Benign ulcers,learn,1,0.6668,0.6635,5.5616,0.9500,4.2909
+oraltrid,OralTriD/OBU/Images/OBU-n170.jpg,Benign ulcers,learn,2,0.7643,0.6995,3.4745,0.4167,2.0000
+oraltrid,OralTriD/OBU/Images/OBU-n171.jpg,Benign ulcers,learn,0,0.7756,0.7642,5.1021,0.7276,3.8267
+oraltrid,OralTriD/OBU/Images/OBU-n172.jpg,Benign ulcers,learn,1,0.7596,0.7206,5.4491,0.8043,5.3955
+oraltrid,OralTriD/OBU/Images/OBU-n173.jpg,Benign ulcers,learn,4,0.7404,0.6981,5.1882,0.7152,3.5082
+oraltrid,OralTriD/OBU/Images/OBU-n174.jpg,Benign ulcers,learn,2,0.7892,0.7550,3.8435,0.7508,4.4888
+oraltrid,OralTriD/OBU/Images/OBU-n175.jpg,Benign ulcers,learn,3,0.7245,0.6931,4.2563,0.6162,2.9768
+oraltrid,OralTriD/OBU/Images/OBU-n176.jpg,Benign ulcers,learn,1,0.6200,0.5746,5.3921,0.8751,3.5650
+oraltrid,OralTriD/OBU/Images/OBU-n177.jpg,Benign ulcers,learn,3,0.7526,0.6922,3.9329,0.6997,4.3771
+oraltrid,OralTriD/OBU/Images/OBU-n178.jpg,Benign ulcers,learn,3,0.6377,0.6001,4.7897,0.6748,3.6996
+oraltrid,OralTriD/OBU/Images/OBU-n179.jpg,Benign ulcers,learn,4,0.7627,0.7310,4.7089,0.7510,3.7824
+oraltrid,OralTriD/OBU/Images/OBU-n18.jpg,Benign ulcers,learn,1,0.6237,0.5814,5.3020,0.8768,3.5671
+oraltrid,OralTriD/OBU/Images/OBU-n180.jpg,Benign ulcers,learn,2,0.7209,0.6919,4.5071,0.6818,1.9688
+oraltrid,OralTriD/OBU/Images/OBU-n181.jpg,Benign ulcers,learn,0,0.7464,0.7269,5.2170,0.7342,3.6086
+oraltrid,OralTriD/OBU/Images/OBU-n182.jpg,Benign ulcers,learn,0,0.7111,0.6692,4.9068,0.8038,4.1600
+oraltrid,OralTriD/OBU/Images/OBU-n183.jpg,Benign ulcers,learn,2,0.7452,0.7412,4.9310,0.8062,4.6513
+oraltrid,OralTriD/OBU/Images/OBU-n184.jpg,Benign ulcers,learn,0,0.6871,0.6871,4.3268,0.8116,3.7630
+oraltrid,OralTriD/OBU/Images/OBU-n185.jpg,Benign ulcers,learn,1,0.6683,0.6544,5.5376,0.9358,3.8537
+oraltrid,OralTriD/OBU/Images/OBU-n186.jpg,Benign ulcers,learn,4,0.8137,0.7467,3.5394,0.6782,4.8975
+oraltrid,OralTriD/OBU/Images/OBU-n187.jpg,Benign ulcers,learn,1,0.6895,0.6439,4.3618,0.8970,2.3747
+oraltrid,OralTriD/OBU/Images/OBU-n188.jpg,Benign ulcers,learn,1,0.7122,0.6717,5.5331,0.8950,3.0336
+oraltrid,OralTriD/OBU/Images/OBU-n189.jpg,Benign ulcers,learn,0,0.7059,0.6654,5.1269,0.6532,2.5249
+oraltrid,OralTriD/OBU/Images/OBU-n19.jpg,Benign ulcers,learn,1,0.6898,0.6373,5.6760,0.9268,2.8988
+oraltrid,OralTriD/OBU/Images/OBU-n190.jpg,Benign ulcers,learn,3,0.7665,0.7199,3.9517,0.6907,4.8378
+oraltrid,OralTriD/OBU/Images/OBU-n191.jpg,Benign ulcers,learn,4,0.7359,0.7341,5.8813,0.9577,2.7931
+oraltrid,OralTriD/OBU/Images/OBU-n192.jpg,Benign ulcers,learn,4,0.6983,0.7076,5.3653,0.9117,2.7378
+oraltrid,OralTriD/OBU/Images/OBU-n193.jpg,Benign ulcers,learn,3,0.8094,0.7477,3.9537,0.7527,5.8874
+oraltrid,OralTriD/OBU/Images/OBU-n194.jpg,Benign ulcers,learn,4,0.7737,0.7331,4.1455,0.8440,6.5261
+oraltrid,OralTriD/OBU/Images/OBU-n195.jpg,Benign ulcers,learn,2,0.7391,0.7127,5.3499,0.7323,4.1439
+oraltrid,OralTriD/OBU/Images/OBU-n196.jpg,Benign ulcers,learn,0,0.7154,0.6982,4.2015,0.6873,3.9403
+oraltrid,OralTriD/OBU/Images/OBU-n197.jpg,Benign ulcers,learn,3,0.7235,0.6634,6.2519,1.0048,2.0350
+oraltrid,OralTriD/OBU/Images/OBU-n198.jpg,Benign ulcers,learn,3,0.7474,0.7109,5.0182,0.8118,4.7778
+oraltrid,OralTriD/OBU/Images/OBU-n199.jpg,Benign ulcers,learn,3,0.6689,0.6480,3.5897,0.6077,5.1192
+oraltrid,OralTriD/OBU/Images/OBU-n2.jpg,Benign ulcers,learn,2,0.7517,0.7296,5.0119,0.7251,4.4583
+oraltrid,OralTriD/OBU/Images/OBU-n20.jpg,Benign ulcers,learn,3,0.7390,0.6912,4.7455,0.6718,7.1269
+oraltrid,OralTriD/OBU/Images/OBU-n200.jpg,Benign ulcers,learn,2,0.7389,0.6283,5.5651,0.8792,2.3974
+oraltrid,OralTriD/OBU/Images/OBU-n201.jpg,Benign ulcers,learn,3,0.7205,0.6933,4.2696,0.6970,2.4597
+oraltrid,OralTriD/OBU/Images/OBU-n202.jpg,Benign ulcers,learn,1,0.7538,0.7532,5.0622,0.9559,3.0202
+oraltrid,OralTriD/OBU/Images/OBU-n203.jpg,Benign ulcers,learn,2,0.7222,0.6870,4.7107,0.6534,4.3237
+oraltrid,OralTriD/OBU/Images/OBU-n204.jpg,Benign ulcers,learn,1,0.8006,0.8036,4.3597,0.7707,5.0007
+oraltrid,OralTriD/OBU/Images/OBU-n205.jpg,Benign ulcers,learn,1,0.8008,0.7622,4.5692,0.7407,2.8959
+oraltrid,OralTriD/OBU/Images/OBU-n206.jpg,Benign ulcers,learn,2,0.8157,0.7670,5.3277,0.8292,3.1231
+oraltrid,OralTriD/OBU/Images/OBU-n207.jpg,Benign ulcers,learn,2,0.7705,0.7189,5.1251,0.8557,4.2795
+oraltrid,OralTriD/OBU/Images/OBU-n208.jpg,Benign ulcers,learn,3,0.7565,0.7153,5.0480,0.8149,3.3688
+oraltrid,OralTriD/OBU/Images/OBU-n209.jpg,Benign ulcers,learn,1,0.7348,0.7348,5.5863,1.0771,1.8990
+oraltrid,OralTriD/OBU/Images/OBU-n21.jpg,Benign ulcers,learn,4,0.7037,0.6642,3.8553,0.6422,4.5719
+oraltrid,OralTriD/OBU/Images/OBU-n210.jpg,Benign ulcers,learn,1,0.7951,0.7783,5.3432,0.7987,2.5298
+oraltrid,OralTriD/OBU/Images/OBU-n211.jpg,Benign ulcers,learn,2,0.7111,0.6545,4.8421,0.7825,2.8977
+oraltrid,OralTriD/OBU/Images/OBU-n212.jpg,Benign ulcers,learn,1,0.6966,0.6966,4.4664,0.9017,6.2167
+oraltrid,OralTriD/OBU/Images/OBU-n213.jpg,Benign ulcers,learn,3,0.7205,0.6933,4.2696,0.6970,2.4597
+oraltrid,OralTriD/OBU/Images/OBU-n214.jpg,Benign ulcers,learn,2,0.7807,0.7177,4.5177,0.6357,4.1170
+oraltrid,OralTriD/OBU/Images/OBU-n215.jpg,Benign ulcers,learn,1,0.6525,0.5911,5.5641,0.8955,3.6605
+oraltrid,OralTriD/OBU/Images/OBU-n216.jpg,Benign ulcers,learn,1,0.6618,0.6153,4.4700,0.9061,1.6532
+oraltrid,OralTriD/OBU/Images/OBU-n217.jpg,Benign ulcers,learn,3,0.7635,0.7328,5.0730,0.7828,4.3359
+oraltrid,OralTriD/OBU/Images/OBU-n218.jpg,Benign ulcers,learn,0,0.8052,0.7797,4.8896,0.7553,1.6535
+oraltrid,OralTriD/OBU/Images/OBU-n219.jpg,Benign ulcers,learn,1,0.7635,0.7459,4.8606,0.8806,3.6987
+oraltrid,OralTriD/OBU/Images/OBU-n22.jpg,Benign ulcers,learn,3,0.7392,0.7170,4.8805,0.8204,3.4087
+oraltrid,OralTriD/OBU/Images/OBU-n220.jpg,Benign ulcers,learn,2,0.7996,0.7883,4.4734,0.8518,3.7757
+oraltrid,OralTriD/OBU/Images/OBU-n221.jpg,Benign ulcers,learn,0,0.7181,0.6891,4.5650,0.6840,3.9351
+oraltrid,OralTriD/OBU/Images/OBU-n222.jpg,Benign ulcers,learn,1,0.7537,0.7353,5.8967,1.0873,4.0657
+oraltrid,OralTriD/OBU/Images/OBU-n223.jpg,Benign ulcers,learn,2,0.8153,0.8030,5.0723,0.8857,6.4728
+oraltrid,OralTriD/OBU/Images/OBU-n224.jpg,Benign ulcers,learn,3,0.6919,0.6588,3.8134,0.6939,5.3318
+oraltrid,OralTriD/OBU/Images/OBU-n225.jpg,Benign ulcers,learn,1,0.6458,0.6208,5.6403,0.9747,5.3944
+oraltrid,OralTriD/OBU/Images/OBU-n226.jpg,Benign ulcers,learn,3,0.7170,0.6668,4.9884,0.8038,2.8681
+oraltrid,OralTriD/OBU/Images/OBU-n227.jpg,Benign ulcers,learn,2,0.7892,0.7550,3.8435,0.7508,4.4888
+oraltrid,OralTriD/OBU/Images/OBU-n23.jpg,Benign ulcers,learn,4,0.6616,0.5731,5.7221,0.9336,3.1481
+oraltrid,OralTriD/OBU/Images/OBU-n24.jpg,Benign ulcers,learn,0,0.7571,0.7209,3.8271,0.6035,4.7059
+oraltrid,OralTriD/OBU/Images/OBU-n25.jpg,Benign ulcers,learn,0,0.7548,0.7548,5.2915,0.8503,2.2852
+oraltrid,OralTriD/OBU/Images/OBU-n26.jpg,Benign ulcers,learn,0,0.6346,0.6346,3.8577,0.6353,3.3170
+oraltrid,OralTriD/OBU/Images/OBU-n27.jpg,Benign ulcers,learn,0,0.7251,0.6974,5.5061,0.6701,1.7659
+oraltrid,OralTriD/OBU/Images/OBU-n28.jpg,Benign ulcers,learn,4,0.7217,0.6663,4.2553,0.7983,6.3653
+oraltrid,OralTriD/OBU/Images/OBU-n29.jpg,Benign ulcers,learn,0,0.7547,0.7250,4.0247,0.7831,3.2490
+oraltrid,OralTriD/OBU/Images/OBU-n3.jpg,Benign ulcers,learn,2,0.7643,0.6995,3.4745,0.4167,2.0000
+oraltrid,OralTriD/OBU/Images/OBU-n30.jpg,Benign ulcers,learn,3,0.7055,0.6891,4.6135,0.8188,4.6618
+oraltrid,OralTriD/OBU/Images/OBU-n31.jpg,Benign ulcers,learn,1,0.6460,0.5871,5.2939,0.9451,4.1220
+oraltrid,OralTriD/OBU/Images/OBU-n32.jpg,Benign ulcers,learn,4,0.6919,0.6196,5.9380,0.9658,2.7159
+oraltrid,OralTriD/OBU/Images/OBU-n33.jpg,Benign ulcers,learn,0,0.7756,0.7642,5.1021,0.7276,3.8267
+oraltrid,OralTriD/OBU/Images/OBU-n34.jpg,Benign ulcers,learn,2,0.7929,0.7537,3.6891,0.6757,3.5213
+oraltrid,OralTriD/OBU/Images/OBU-n35.jpg,Benign ulcers,learn,3,0.7437,0.7437,4.0869,0.7738,3.0229
+oraltrid,OralTriD/OBU/Images/OBU-n36.jpg,Benign ulcers,learn,0,0.8071,0.7929,4.3156,0.7398,2.1425
+oraltrid,OralTriD/OBU/Images/OBU-n37.jpg,Benign ulcers,learn,4,0.8152,0.7535,3.6330,0.6988,5.3045
+oraltrid,OralTriD/OBU/Images/OBU-n38.jpg,Benign ulcers,learn,0,0.6682,0.6442,3.5380,0.6445,3.1229
+oraltrid,OralTriD/OBU/Images/OBU-n39.jpg,Benign ulcers,learn,0,0.6822,0.6324,5.6932,0.8810,3.7899
+oraltrid,OralTriD/OBU/Images/OBU-n4.jpg,Benign ulcers,learn,1,0.7572,0.7575,4.6050,0.9182,1.8799
+oraltrid,OralTriD/OBU/Images/OBU-n40.jpg,Benign ulcers,learn,0,0.7126,0.6905,4.6993,0.9055,4.1172
+oraltrid,OralTriD/OBU/Images/OBU-n41.jpg,Benign ulcers,learn,2,0.7483,0.7411,5.3216,0.8755,2.6949
+oraltrid,OralTriD/OBU/Images/OBU-n42.jpg,Benign ulcers,learn,0,0.6797,0.6454,4.4643,0.7312,2.4292
+oraltrid,OralTriD/OBU/Images/OBU-n43.jpg,Benign ulcers,learn,2,0.7483,0.6507,4.3906,0.8521,4.4474
+oraltrid,OralTriD/OBU/Images/OBU-n44.jpg,Benign ulcers,learn,0,0.7953,0.7696,4.6216,0.8086,4.6596
+oraltrid,OralTriD/OBU/Images/OBU-n45.jpg,Benign ulcers,learn,3,0.6845,0.6660,4.1944,0.7575,5.1747
+oraltrid,OralTriD/OBU/Images/OBU-n46.jpg,Benign ulcers,learn,0,0.7059,0.6654,5.1269,0.6532,2.5249
+oraltrid,OralTriD/OBU/Images/OBU-n47.jpg,Benign ulcers,learn,1,0.7378,0.7088,5.1266,1.1329,4.6192
+oraltrid,OralTriD/OBU/Images/OBU-n48.jpg,Benign ulcers,learn,4,0.7454,0.7434,5.2749,0.9205,4.0428
+oraltrid,OralTriD/OBU/Images/OBU-n49.jpg,Benign ulcers,learn,0,0.7045,0.7045,4.0011,0.7560,4.2118
+oraltrid,OralTriD/OBU/Images/OBU-n5.jpg,Benign ulcers,learn,2,0.6613,0.6054,6.3049,1.0105,1.5156
+oraltrid,OralTriD/OBU/Images/OBU-n50.jpg,Benign ulcers,learn,1,0.6609,0.6277,5.5388,1.0520,2.2296
+oraltrid,OralTriD/OBU/Images/OBU-n51.jpg,Benign ulcers,learn,0,0.7167,0.6556,5.8359,1.0260,3.1173
+oraltrid,OralTriD/OBU/Images/OBU-n52.jpg,Benign ulcers,learn,2,0.7860,0.7508,4.1592,0.6846,3.0245
+oraltrid,OralTriD/OBU/Images/OBU-n53.jpg,Benign ulcers,learn,0,0.7420,0.6837,4.0171,0.7440,4.0488
+oraltrid,OralTriD/OBU/Images/OBU-n54.jpg,Benign ulcers,learn,1,0.7281,0.6550,5.7304,1.0750,2.7003
+oraltrid,OralTriD/OBU/Images/OBU-n55.jpg,Benign ulcers,learn,4,0.6712,0.5630,6.2656,0.9874,3.5791
+oraltrid,OralTriD/OBU/Images/OBU-n56.jpg,Benign ulcers,learn,3,0.7935,0.7935,5.0025,0.7965,4.0761
+oraltrid,OralTriD/OBU/Images/OBU-n57.jpg,Benign ulcers,learn,4,0.7653,0.6842,4.5425,0.7755,2.1097
+oraltrid,OralTriD/OBU/Images/OBU-n58.jpg,Benign ulcers,learn,1,0.6279,0.5925,4.9173,0.9632,3.1941
+oraltrid,OralTriD/OBU/Images/OBU-n59.jpg,Benign ulcers,learn,0,0.6777,0.6040,5.6312,0.9319,3.6306
+oraltrid,OralTriD/OBU/Images/OBU-n6.jpg,Benign ulcers,learn,3,0.7404,0.7011,3.5969,0.6214,4.3984
+oraltrid,OralTriD/OBU/Images/OBU-n60.jpg,Benign ulcers,learn,0,0.7920,0.7898,5.6404,0.8498,4.7581
+oraltrid,OralTriD/OBU/Images/OBU-n61.jpg,Benign ulcers,learn,3,0.7745,0.7561,4.7706,0.7233,1.9096
+oraltrid,OralTriD/OBU/Images/OBU-n62.jpg,Benign ulcers,learn,3,0.7342,0.6913,4.3040,0.7541,3.8926
+oraltrid,OralTriD/OBU/Images/OBU-n63.jpg,Benign ulcers,learn,0,0.7430,0.6987,4.2359,0.6772,4.2608
+oraltrid,OralTriD/OBU/Images/OBU-n64.jpg,Benign ulcers,learn,0,0.7811,0.7387,5.0435,0.8179,4.1572
+oraltrid,OralTriD/OBU/Images/OBU-n65.jpg,Benign ulcers,learn,4,0.7440,0.7440,4.9135,0.9711,2.8369
+oraltrid,OralTriD/OBU/Images/OBU-n66.jpg,Benign ulcers,learn,3,0.6334,0.4586,6.2812,1.0977,3.8663
+oraltrid,OralTriD/OBU/Images/OBU-n67.jpg,Benign ulcers,learn,4,0.8008,0.7674,4.5817,0.8125,2.5439
+oraltrid,OralTriD/OBU/Images/OBU-n68.jpg,Benign ulcers,learn,1,0.7679,0.7493,4.8097,0.8882,3.5650
+oraltrid,OralTriD/OBU/Images/OBU-n69.jpg,Benign ulcers,learn,3,0.7339,0.7264,4.2927,0.8154,3.8154
+oraltrid,OralTriD/OBU/Images/OBU-n7.jpg,Benign ulcers,learn,4,0.6948,0.6948,5.9741,1.1575,3.4660
+oraltrid,OralTriD/OBU/Images/OBU-n70.jpg,Benign ulcers,learn,3,0.7472,0.7472,6.2353,1.0410,3.6064
+oraltrid,OralTriD/OBU/Images/OBU-n71.jpg,Benign ulcers,learn,0,0.6209,0.6209,5.7364,1.0570,2.1514
+oraltrid,OralTriD/OBU/Images/OBU-n72.jpg,Benign ulcers,learn,2,0.7728,0.7141,5.4363,0.7552,3.1063
+oraltrid,OralTriD/OBU/Images/OBU-n73.jpg,Benign ulcers,learn,4,0.7340,0.6764,4.0892,0.7281,5.7240
+oraltrid,OralTriD/OBU/Images/OBU-n74.jpg,Benign ulcers,learn,4,0.7356,0.6820,4.1367,0.8028,5.8612
+oraltrid,OralTriD/OBU/Images/OBU-n75.jpg,Benign ulcers,learn,4,0.7286,0.7199,4.9211,0.8878,3.6125
+oraltrid,OralTriD/OBU/Images/OBU-n76.jpg,Benign ulcers,learn,3,0.7375,0.7375,5.4488,0.7740,2.8462
+oraltrid,OralTriD/OBU/Images/OBU-n77.jpg,Benign ulcers,learn,4,0.7332,0.6813,4.8132,0.8443,3.6208
+oraltrid,OralTriD/OBU/Images/OBU-n78.jpg,Benign ulcers,learn,1,0.7125,0.6790,4.5619,0.8940,3.4100
+oraltrid,OralTriD/OBU/Images/OBU-n79.jpg,Benign ulcers,learn,4,0.6266,0.6036,6.1178,1.0345,3.9300
+oraltrid,OralTriD/OBU/Images/OBU-n8.jpg,Benign ulcers,learn,2,0.7543,0.7202,4.5514,0.7027,5.2620
+oraltrid,OralTriD/OBU/Images/OBU-n80.jpg,Benign ulcers,learn,2,0.5559,0.5657,5.4268,0.8914,1.2926
+oraltrid,OralTriD/OBU/Images/OBU-n81.jpg,Benign ulcers,learn,2,0.7535,0.7038,3.9980,0.5805,5.2084
+oraltrid,OralTriD/OBU/Images/OBU-n82.jpg,Benign ulcers,learn,3,0.5920,0.5502,5.8045,0.8557,2.1658
+oraltrid,OralTriD/OBU/Images/OBU-n83.jpg,Benign ulcers,learn,1,0.7781,0.7465,4.2983,0.7717,2.8556
+oraltrid,OralTriD/OBU/Images/OBU-n84.jpg,Benign ulcers,learn,1,0.7025,0.7030,4.5124,0.4782,2.9673
+oraltrid,OralTriD/OBU/Images/OBU-n85.jpg,Benign ulcers,learn,3,0.7452,0.7246,5.2055,0.8051,3.4613
+oraltrid,OralTriD/OBU/Images/OBU-n86.jpg,Benign ulcers,learn,2,0.6717,0.6372,4.7430,0.8160,2.6702
+oraltrid,OralTriD/OBU/Images/OBU-n87.jpg,Benign ulcers,learn,0,0.7868,0.7507,4.6780,0.7914,4.5899
+oraltrid,OralTriD/OBU/Images/OBU-n88.jpg,Benign ulcers,learn,0,0.7464,0.7269,5.2170,0.7342,3.6086
+oraltrid,OralTriD/OBU/Images/OBU-n89.jpg,Benign ulcers,learn,1,0.7459,0.5860,4.7294,0.7747,4.0589
+oraltrid,OralTriD/OBU/Images/OBU-n9.jpg,Benign ulcers,learn,0,0.7581,0.7400,4.6972,0.8720,3.1938
+oraltrid,OralTriD/OBU/Images/OBU-n90.jpg,Benign ulcers,learn,4,0.8027,0.7623,4.9672,0.8766,2.1077
+oraltrid,OralTriD/OBU/Images/OBU-n91.jpg,Benign ulcers,learn,3,0.7311,0.6946,4.6685,0.7025,2.8143
+oraltrid,OralTriD/OBU/Images/OBU-n92.jpg,Benign ulcers,learn,0,0.7879,0.7512,3.4648,0.6837,3.8734
+oraltrid,OralTriD/OBU/Images/OBU-n93.jpg,Benign ulcers,learn,2,0.8033,0.7206,4.9992,0.9764,2.2961
+oraltrid,OralTriD/OBU/Images/OBU-n94.jpg,Benign ulcers,learn,3,0.7507,0.6468,4.5253,0.6514,6.0844
+oraltrid,OralTriD/OBU/Images/OBU-n95.jpg,Benign ulcers,learn,1,0.7687,0.7394,4.5087,0.7909,5.5959
+oraltrid,OralTriD/OBU/Images/OBU-n96.jpg,Benign ulcers,learn,2,0.6616,0.6481,5.2657,0.8761,2.0285
+oraltrid,OralTriD/OBU/Images/OBU-n97.jpg,Benign ulcers,learn,4,0.7070,0.6115,6.0531,1.0705,2.3129
+oraltrid,OralTriD/OBU/Images/OBU-n98.jpg,Benign ulcers,learn,0,0.6470,0.5633,5.3849,0.8639,3.3367
+oraltrid,OralTriD/OBU/Images/OBU-n99.jpg,Benign ulcers,learn,4,0.6832,0.5671,6.2566,0.9637,2.8101
+oraltrid,OralTriD/OLK/Images/OLK-n1.jpg,Leukoplakia,learn,4,0.7466,0.7265,4.0792,0.8242,5.2957
+oraltrid,OralTriD/OLK/Images/OLK-n10.jpg,Leukoplakia,learn,3,0.7816,0.7816,5.3751,0.8528,5.6313
+oraltrid,OralTriD/OLK/Images/OLK-n100.jpg,Leukoplakia,learn,1,0.7839,0.7360,4.2034,0.6386,7.5963
+oraltrid,OralTriD/OLK/Images/OLK-n101.jpg,Leukoplakia,learn,2,0.7934,0.7626,5.6734,0.7471,4.7601
+oraltrid,OralTriD/OLK/Images/OLK-n102.jpg,Leukoplakia,learn,3,0.6601,0.5802,4.4155,0.7051,6.8674
+oraltrid,OralTriD/OLK/Images/OLK-n103.jpg,Leukoplakia,learn,4,0.7773,0.7434,3.9822,0.9540,6.0193
+oraltrid,OralTriD/OLK/Images/OLK-n104.jpg,Leukoplakia,learn,0,0.7425,0.7149,5.2386,0.7340,3.0195
+oraltrid,OralTriD/OLK/Images/OLK-n105.jpg,Leukoplakia,learn,1,0.7079,0.6453,4.2617,0.8372,2.9940
+oraltrid,OralTriD/OLK/Images/OLK-n106.jpg,Leukoplakia,learn,0,0.7691,0.7573,4.7333,0.8538,4.8646
+oraltrid,OralTriD/OLK/Images/OLK-n107.jpg,Leukoplakia,learn,2,0.7911,0.7288,4.0605,0.7926,4.4809
+oraltrid,OralTriD/OLK/Images/OLK-n108.jpg,Leukoplakia,learn,0,0.7463,0.7318,5.2581,0.9261,5.9071
+oraltrid,OralTriD/OLK/Images/OLK-n109.jpg,Leukoplakia,learn,2,0.7911,0.7593,5.4397,0.6927,7.9891
+oraltrid,OralTriD/OLK/Images/OLK-n11.jpg,Leukoplakia,learn,3,0.7604,0.6867,4.4601,0.6123,5.7964
+oraltrid,OralTriD/OLK/Images/OLK-n110.jpg,Leukoplakia,learn,3,0.7896,0.7649,5.2496,0.8140,4.3007
+oraltrid,OralTriD/OLK/Images/OLK-n111.jpg,Leukoplakia,learn,2,0.7565,0.7031,4.1893,0.6230,4.0131
+oraltrid,OralTriD/OLK/Images/OLK-n112.jpg,Leukoplakia,learn,4,0.7667,0.7481,4.7829,0.8883,5.0751
+oraltrid,OralTriD/OLK/Images/OLK-n113.jpg,Leukoplakia,learn,3,0.7454,0.7164,5.4659,0.7745,5.4144
+oraltrid,OralTriD/OLK/Images/OLK-n114.jpg,Leukoplakia,learn,0,0.7276,0.6713,5.0981,0.6653,3.4345
+oraltrid,OralTriD/OLK/Images/OLK-n115.jpg,Leukoplakia,learn,3,0.7810,0.7721,4.5216,0.8037,6.0050
+oraltrid,OralTriD/OLK/Images/OLK-n116.jpg,Leukoplakia,learn,0,0.7732,0.7413,5.9120,0.7968,8.8044
+oraltrid,OralTriD/OLK/Images/OLK-n117.jpg,Leukoplakia,learn,0,0.6989,0.6557,4.4977,0.7140,9.0352
+oraltrid,OralTriD/OLK/Images/OLK-n118.jpg,Leukoplakia,learn,3,0.7602,0.7377,3.7772,0.8417,4.4567
+oraltrid,OralTriD/OLK/Images/OLK-n119.jpg,Leukoplakia,learn,0,0.7660,0.7239,4.2751,0.8034,6.1256
+oraltrid,OralTriD/OLK/Images/OLK-n12.jpg,Leukoplakia,learn,2,0.7505,0.6979,4.8038,0.8614,6.8291
+oraltrid,OralTriD/OLK/Images/OLK-n120.jpg,Leukoplakia,learn,4,0.7508,0.7302,5.2518,0.9024,6.5218
+oraltrid,OralTriD/OLK/Images/OLK-n121.jpg,Leukoplakia,learn,4,0.7748,0.7434,4.6619,0.7816,6.8269
+oraltrid,OralTriD/OLK/Images/OLK-n122.jpg,Leukoplakia,learn,0,0.7756,0.7342,5.4595,0.7652,3.5146
+oraltrid,OralTriD/OLK/Images/OLK-n123.jpg,Leukoplakia,learn,4,0.7664,0.7358,4.5582,0.7343,4.8942
+oraltrid,OralTriD/OLK/Images/OLK-n124.jpg,Leukoplakia,learn,1,0.7285,0.6973,3.7894,0.6926,3.3945
+oraltrid,OralTriD/OLK/Images/OLK-n125.jpg,Leukoplakia,learn,0,0.7897,0.7409,4.9560,0.8543,6.4077
+oraltrid,OralTriD/OLK/Images/OLK-n126.jpg,Leukoplakia,learn,2,0.7599,0.7177,5.5665,0.9225,5.0633
+oraltrid,OralTriD/OLK/Images/OLK-n127.jpg,Leukoplakia,learn,3,0.6977,0.6072,2.9587,0.6751,6.0859
+oraltrid,OralTriD/OLK/Images/OLK-n128.jpg,Leukoplakia,learn,0,0.8102,0.7821,4.9836,0.8063,7.3919
+oraltrid,OralTriD/OLK/Images/OLK-n129.jpg,Leukoplakia,learn,2,0.7097,0.6120,3.9184,0.7260,4.8251
+oraltrid,OralTriD/OLK/Images/OLK-n13.jpg,Leukoplakia,learn,1,0.7834,0.7750,5.7070,0.7006,6.5057
+oraltrid,OralTriD/OLK/Images/OLK-n130.jpg,Leukoplakia,learn,4,0.7772,0.7612,3.6256,0.8759,4.4330
+oraltrid,OralTriD/OLK/Images/OLK-n131.jpg,Leukoplakia,learn,0,0.7574,0.6997,5.4638,0.6675,4.9513
+oraltrid,OralTriD/OLK/Images/OLK-n132.jpg,Leukoplakia,learn,1,0.7436,0.7353,4.4125,0.7122,5.7262
+oraltrid,OralTriD/OLK/Images/OLK-n133.jpg,Leukoplakia,learn,4,0.7676,0.7496,3.4898,0.8634,3.4176
+oraltrid,OralTriD/OLK/Images/OLK-n134.jpg,Leukoplakia,learn,4,0.7570,0.7261,4.9434,0.6337,3.0547
+oraltrid,OralTriD/OLK/Images/OLK-n135.jpg,Leukoplakia,learn,0,0.7842,0.7617,5.1642,0.8713,4.5339
+oraltrid,OralTriD/OLK/Images/OLK-n136.jpg,Leukoplakia,learn,2,0.7537,0.7094,4.8174,0.7770,5.3207
+oraltrid,OralTriD/OLK/Images/OLK-n137.jpg,Leukoplakia,learn,2,0.8107,0.7978,5.1907,0.9659,4.9196
+oraltrid,OralTriD/OLK/Images/OLK-n138.jpg,Leukoplakia,learn,1,0.7645,0.7325,5.5518,0.7820,6.1603
+oraltrid,OralTriD/OLK/Images/OLK-n139.jpg,Leukoplakia,learn,3,0.7962,0.7884,4.9781,0.8142,7.0997
+oraltrid,OralTriD/OLK/Images/OLK-n14.jpg,Leukoplakia,learn,1,0.7609,0.7465,4.8904,0.9194,5.7259
+oraltrid,OralTriD/OLK/Images/OLK-n140.jpg,Leukoplakia,learn,4,0.7489,0.7123,4.6076,0.7577,5.1442
+oraltrid,OralTriD/OLK/Images/OLK-n141.jpg,Leukoplakia,learn,4,0.7753,0.7513,3.6698,0.7097,4.0317
+oraltrid,OralTriD/OLK/Images/OLK-n142.jpg,Leukoplakia,learn,4,0.7807,0.7486,4.5325,0.8276,7.8291
+oraltrid,OralTriD/OLK/Images/OLK-n143.jpg,Leukoplakia,learn,3,0.7801,0.7207,3.6780,0.6740,7.1726
+oraltrid,OralTriD/OLK/Images/OLK-n144.jpg,Leukoplakia,learn,0,0.7772,0.7593,5.6706,0.7647,4.0732
+oraltrid,OralTriD/OLK/Images/OLK-n145.jpg,Leukoplakia,learn,4,0.7329,0.6407,4.7369,0.6291,5.5597
+oraltrid,OralTriD/OLK/Images/OLK-n146.jpg,Leukoplakia,learn,0,0.7540,0.7357,5.2683,0.7842,5.4724
+oraltrid,OralTriD/OLK/Images/OLK-n147.jpg,Leukoplakia,learn,0,0.8051,0.7364,3.7561,0.6477,3.9121
+oraltrid,OralTriD/OLK/Images/OLK-n148.jpg,Leukoplakia,learn,1,0.7252,0.6875,4.7190,0.7481,4.8872
+oraltrid,OralTriD/OLK/Images/OLK-n149.jpg,Leukoplakia,learn,0,0.7150,0.6548,5.1147,0.6126,3.8469
+oraltrid,OralTriD/OLK/Images/OLK-n15.jpg,Leukoplakia,learn,4,0.7354,0.7101,5.2923,0.7781,6.6632
+oraltrid,OralTriD/OLK/Images/OLK-n150.jpg,Leukoplakia,learn,4,0.7659,0.7196,3.9250,0.7583,3.5393
+oraltrid,OralTriD/OLK/Images/OLK-n151.jpg,Leukoplakia,learn,1,0.7215,0.7172,4.0042,0.8567,4.8079
+oraltrid,OralTriD/OLK/Images/OLK-n152.jpg,Leukoplakia,learn,1,0.7520,0.7448,6.0054,0.7330,5.2435
+oraltrid,OralTriD/OLK/Images/OLK-n153.jpg,Leukoplakia,learn,1,0.7697,0.7589,5.5418,0.9044,5.0186
+oraltrid,OralTriD/OLK/Images/OLK-n154.jpg,Leukoplakia,learn,0,0.7632,0.7339,4.7560,0.8331,3.6959
+oraltrid,OralTriD/OLK/Images/OLK-n155.jpg,Leukoplakia,learn,2,0.7208,0.6517,4.8834,0.7239,3.4815
+oraltrid,OralTriD/OLK/Images/OLK-n156.jpg,Leukoplakia,learn,3,0.7460,0.6619,5.3820,0.5236,7.1363
+oraltrid,OralTriD/OLK/Images/OLK-n157.jpg,Leukoplakia,learn,2,0.7414,0.7039,6.0574,0.8308,4.7988
+oraltrid,OralTriD/OLK/Images/OLK-n158.jpg,Leukoplakia,learn,2,0.7624,0.7477,3.5426,0.4893,5.7438
+oraltrid,OralTriD/OLK/Images/OLK-n159.jpg,Leukoplakia,learn,3,0.7646,0.7422,4.8275,0.8110,5.4844
+oraltrid,OralTriD/OLK/Images/OLK-n16.jpg,Leukoplakia,learn,1,0.7130,0.6773,3.7100,0.4894,5.3292
+oraltrid,OralTriD/OLK/Images/OLK-n160.jpg,Leukoplakia,learn,0,0.7897,0.7409,4.9560,0.8543,6.4077
+oraltrid,OralTriD/OLK/Images/OLK-n161.jpg,Leukoplakia,learn,1,0.7733,0.7564,5.1462,0.8088,4.8935
+oraltrid,OralTriD/OLK/Images/OLK-n162.jpg,Leukoplakia,learn,2,0.7605,0.7219,4.2177,0.6684,4.9416
+oraltrid,OralTriD/OLK/Images/OLK-n163.jpg,Leukoplakia,learn,2,0.7308,0.6682,4.5238,0.5064,5.1900
+oraltrid,OralTriD/OLK/Images/OLK-n164.jpg,Leukoplakia,learn,3,0.6921,0.6364,4.0842,0.7434,4.2319
+oraltrid,OralTriD/OLK/Images/OLK-n165.jpg,Leukoplakia,learn,2,0.7866,0.7590,4.6088,0.8378,6.6306
+oraltrid,OralTriD/OLK/Images/OLK-n166.jpg,Leukoplakia,learn,1,0.7625,0.6989,4.1356,0.6338,3.6371
+oraltrid,OralTriD/OLK/Images/OLK-n167.jpg,Leukoplakia,learn,3,0.7674,0.7340,4.2465,0.6521,3.3350
+oraltrid,OralTriD/OLK/Images/OLK-n168.jpg,Leukoplakia,learn,2,0.7617,0.7050,5.0396,0.7332,4.8507
+oraltrid,OralTriD/OLK/Images/OLK-n169.jpg,Leukoplakia,learn,3,0.7618,0.7023,4.8306,0.8391,4.0169
+oraltrid,OralTriD/OLK/Images/OLK-n17.jpg,Leukoplakia,learn,2,0.7222,0.7086,4.4578,0.7630,6.8743
+oraltrid,OralTriD/OLK/Images/OLK-n170.jpg,Leukoplakia,learn,4,0.7406,0.7267,3.7253,0.9288,7.5440
+oraltrid,OralTriD/OLK/Images/OLK-n171.jpg,Leukoplakia,learn,4,0.7592,0.7041,4.6015,0.8978,3.6517
+oraltrid,OralTriD/OLK/Images/OLK-n172.jpg,Leukoplakia,learn,3,0.7345,0.7272,5.0492,0.8696,6.9475
+oraltrid,OralTriD/OLK/Images/OLK-n173.jpg,Leukoplakia,learn,1,0.7622,0.6260,4.2546,0.7347,6.0452
+oraltrid,OralTriD/OLK/Images/OLK-n174.jpg,Leukoplakia,learn,0,0.7812,0.7641,4.5557,0.8788,4.6156
+oraltrid,OralTriD/OLK/Images/OLK-n175.jpg,Leukoplakia,learn,2,0.7700,0.7392,4.8942,0.6962,4.2132
+oraltrid,OralTriD/OLK/Images/OLK-n176.jpg,Leukoplakia,learn,3,0.7642,0.7515,4.4339,0.7684,5.3363
+oraltrid,OralTriD/OLK/Images/OLK-n177.jpg,Leukoplakia,learn,0,0.7552,0.7329,5.3560,0.7859,3.6506
+oraltrid,OralTriD/OLK/Images/OLK-n178.jpg,Leukoplakia,learn,3,0.6622,0.6351,5.7219,0.7407,6.9956
+oraltrid,OralTriD/OLK/Images/OLK-n179.jpg,Leukoplakia,learn,1,0.7394,0.7097,4.6763,0.8365,4.1084
+oraltrid,OralTriD/OLK/Images/OLK-n18.jpg,Leukoplakia,learn,3,0.7661,0.7318,4.6357,0.6968,4.2776
+oraltrid,OralTriD/OLK/Images/OLK-n180.jpg,Leukoplakia,learn,3,0.7835,0.7175,4.1007,0.7209,6.0195
+oraltrid,OralTriD/OLK/Images/OLK-n181.jpg,Leukoplakia,learn,0,0.7718,0.7323,4.5311,0.8085,5.6001
+oraltrid,OralTriD/OLK/Images/OLK-n182.jpg,Leukoplakia,learn,2,0.7671,0.7352,4.3073,0.7866,5.3689
+oraltrid,OralTriD/OLK/Images/OLK-n183.jpg,Leukoplakia,learn,3,0.7709,0.7540,5.4868,0.8572,6.6687
+oraltrid,OralTriD/OLK/Images/OLK-n184.jpg,Leukoplakia,learn,3,0.7708,0.7364,5.6086,0.7935,4.3517
+oraltrid,OralTriD/OLK/Images/OLK-n185.jpg,Leukoplakia,learn,2,0.7826,0.7595,4.8315,0.8244,3.2334
+oraltrid,OralTriD/OLK/Images/OLK-n186.jpg,Leukoplakia,learn,1,0.7668,0.7462,4.4383,0.6258,3.7869
+oraltrid,OralTriD/OLK/Images/OLK-n187.jpg,Leukoplakia,learn,0,0.7619,0.7102,4.3048,0.7696,3.4977
+oraltrid,OralTriD/OLK/Images/OLK-n188.jpg,Leukoplakia,learn,1,0.7343,0.6388,4.2960,0.7718,7.1027
+oraltrid,OralTriD/OLK/Images/OLK-n189.jpg,Leukoplakia,learn,0,0.7325,0.7104,4.4924,0.7262,3.4185
+oraltrid,OralTriD/OLK/Images/OLK-n19.jpg,Leukoplakia,learn,0,0.7546,0.7451,5.0505,0.7012,5.0302
+oraltrid,OralTriD/OLK/Images/OLK-n190.jpg,Leukoplakia,learn,1,0.6183,0.6183,5.5551,0.7348,6.5958
+oraltrid,OralTriD/OLK/Images/OLK-n191.jpg,Leukoplakia,learn,2,0.7955,0.7445,4.2290,0.6701,6.1693
+oraltrid,OralTriD/OLK/Images/OLK-n192.jpg,Leukoplakia,learn,2,0.7580,0.7135,5.1414,0.8427,3.6153
+oraltrid,OralTriD/OLK/Images/OLK-n193.jpg,Leukoplakia,learn,1,0.6900,0.6900,4.1854,0.6962,6.6058
+oraltrid,OralTriD/OLK/Images/OLK-n194.jpg,Leukoplakia,learn,4,0.7086,0.7086,4.2733,0.7869,4.1848
+oraltrid,OralTriD/OLK/Images/OLK-n195.jpg,Leukoplakia,learn,1,0.6978,0.6757,3.9537,0.8136,5.2787
+oraltrid,OralTriD/OLK/Images/OLK-n196.jpg,Leukoplakia,learn,2,0.6971,0.6590,3.5923,0.4857,4.0300
+oraltrid,OralTriD/OLK/Images/OLK-n197.jpg,Leukoplakia,learn,3,0.7737,0.7535,4.9743,0.7894,7.5499
+oraltrid,OralTriD/OLK/Images/OLK-n198.jpg,Leukoplakia,learn,0,0.8102,0.7821,4.9836,0.8063,7.3919
+oraltrid,OralTriD/OLK/Images/OLK-n199.jpg,Leukoplakia,learn,0,0.7265,0.6837,5.3074,0.6420,4.4918
+oraltrid,OralTriD/OLK/Images/OLK-n2.jpg,Leukoplakia,learn,1,0.7803,0.7411,4.9186,0.8783,6.8655
+oraltrid,OralTriD/OLK/Images/OLK-n20.jpg,Leukoplakia,learn,1,0.7350,0.6810,3.5585,0.5949,3.6595
+oraltrid,OralTriD/OLK/Images/OLK-n200.jpg,Leukoplakia,learn,3,0.7597,0.7396,4.2192,0.8633,6.6638
+oraltrid,OralTriD/OLK/Images/OLK-n201.jpg,Leukoplakia,learn,0,0.7750,0.7478,4.6064,0.7118,4.4662
+oraltrid,OralTriD/OLK/Images/OLK-n202.jpg,Leukoplakia,learn,3,0.7835,0.7614,5.1866,0.8358,2.7096
+oraltrid,OralTriD/OLK/Images/OLK-n203.jpg,Leukoplakia,learn,4,0.6716,0.6716,4.9726,0.9249,7.1679
+oraltrid,OralTriD/OLK/Images/OLK-n204.jpg,Leukoplakia,learn,3,0.7713,0.7455,4.9189,0.8395,4.6285
+oraltrid,OralTriD/OLK/Images/OLK-n205.jpg,Leukoplakia,learn,1,0.7739,0.7549,4.2088,0.8139,7.1448
+oraltrid,OralTriD/OLK/Images/OLK-n206.jpg,Leukoplakia,learn,3,0.7977,0.7735,5.1689,0.8205,5.6314
+oraltrid,OralTriD/OLK/Images/OLK-n207.jpg,Leukoplakia,learn,2,0.7006,0.6576,3.9687,0.6994,6.6145
+oraltrid,OralTriD/OLK/Images/OLK-n208.jpg,Leukoplakia,learn,2,0.7154,0.6745,4.0950,0.6546,5.8317
+oraltrid,OralTriD/OLK/Images/OLK-n209.jpg,Leukoplakia,learn,0,0.7176,0.6857,4.4824,0.7337,6.9762
+oraltrid,OralTriD/OLK/Images/OLK-n21.jpg,Leukoplakia,learn,0,0.7311,0.7136,5.4359,0.8807,3.8529
+oraltrid,OralTriD/OLK/Images/OLK-n210.jpg,Leukoplakia,learn,3,0.7665,0.7501,4.3381,0.6907,5.5849
+oraltrid,OralTriD/OLK/Images/OLK-n211.jpg,Leukoplakia,learn,2,0.7750,0.7429,5.3129,0.6952,4.7111
+oraltrid,OralTriD/OLK/Images/OLK-n212.jpg,Leukoplakia,learn,1,0.7536,0.6983,4.6582,0.7755,6.8581
+oraltrid,OralTriD/OLK/Images/OLK-n213.jpg,Leukoplakia,learn,2,0.7181,0.6812,4.3280,0.6617,7.0462
+oraltrid,OralTriD/OLK/Images/OLK-n214.jpg,Leukoplakia,learn,2,0.7235,0.6644,5.2664,0.9184,5.4944
+oraltrid,OralTriD/OLK/Images/OLK-n215.jpg,Leukoplakia,learn,0,0.7400,0.6844,3.0987,0.4777,3.7888
+oraltrid,OralTriD/OLK/Images/OLK-n216.jpg,Leukoplakia,learn,3,0.7816,0.7816,5.3751,0.8528,5.6313
+oraltrid,OralTriD/OLK/Images/OLK-n217.jpg,Leukoplakia,learn,4,0.6885,0.6490,5.2487,0.8579,4.8838
+oraltrid,OralTriD/OLK/Images/OLK-n218.jpg,Leukoplakia,learn,0,0.7777,0.7572,5.4818,0.7651,4.6065
+oraltrid,OralTriD/OLK/Images/OLK-n219.jpg,Leukoplakia,learn,0,0.6660,0.6310,5.0164,0.8426,6.0572
+oraltrid,OralTriD/OLK/Images/OLK-n22.jpg,Leukoplakia,learn,2,0.7766,0.7525,4.7214,0.9579,8.2297
+oraltrid,OralTriD/OLK/Images/OLK-n220.jpg,Leukoplakia,learn,1,0.7904,0.7623,4.4701,0.7840,3.2200
+oraltrid,OralTriD/OLK/Images/OLK-n221.jpg,Leukoplakia,learn,2,0.7864,0.7626,4.9020,0.8168,3.4165
+oraltrid,OralTriD/OLK/Images/OLK-n222.jpg,Leukoplakia,learn,1,0.6183,0.6183,5.5551,0.7348,6.5958
+oraltrid,OralTriD/OLK/Images/OLK-n223.jpg,Leukoplakia,learn,4,0.7791,0.7615,5.2415,0.7692,2.6588
+oraltrid,OralTriD/OLK/Images/OLK-n224.jpg,Leukoplakia,learn,2,0.7665,0.7336,4.9547,0.9468,6.2678
+oraltrid,OralTriD/OLK/Images/OLK-n225.jpg,Leukoplakia,learn,0,0.7299,0.7227,3.5151,0.7631,7.2160
+oraltrid,OralTriD/OLK/Images/OLK-n226.jpg,Leukoplakia,learn,1,0.7332,0.6836,3.5551,0.7068,4.4179
+oraltrid,OralTriD/OLK/Images/OLK-n227.jpg,Leukoplakia,learn,3,0.7501,0.7468,4.7164,0.6649,6.0298
+oraltrid,OralTriD/OLK/Images/OLK-n228.jpg,Leukoplakia,learn,4,0.7302,0.6815,4.3854,0.8103,5.2051
+oraltrid,OralTriD/OLK/Images/OLK-n229.jpg,Leukoplakia,learn,4,0.7692,0.7445,3.9767,0.8007,6.7359
+oraltrid,OralTriD/OLK/Images/OLK-n23.jpg,Leukoplakia,learn,2,0.7266,0.6556,4.0934,0.7535,6.1274
+oraltrid,OralTriD/OLK/Images/OLK-n230.jpg,Leukoplakia,learn,1,0.7297,0.6455,4.7743,0.7340,5.5127
+oraltrid,OralTriD/OLK/Images/OLK-n231.jpg,Leukoplakia,learn,2,0.7698,0.7332,5.5357,0.8068,6.7583
+oraltrid,OralTriD/OLK/Images/OLK-n232.jpg,Leukoplakia,learn,2,0.7340,0.6684,4.0997,0.6900,7.0851
+oraltrid,OralTriD/OLK/Images/OLK-n233.jpg,Leukoplakia,learn,0,0.7839,0.7569,4.5397,0.8194,6.4700
+oraltrid,OralTriD/OLK/Images/OLK-n234.jpg,Leukoplakia,learn,4,0.7482,0.7338,3.7933,0.7071,6.1705
+oraltrid,OralTriD/OLK/Images/OLK-n235.jpg,Leukoplakia,learn,0,0.7202,0.6849,3.1193,0.5398,5.1897
+oraltrid,OralTriD/OLK/Images/OLK-n236.jpg,Leukoplakia,learn,4,0.7263,0.6397,5.3067,0.7731,5.1152
+oraltrid,OralTriD/OLK/Images/OLK-n237.jpg,Leukoplakia,learn,4,0.7832,0.7312,5.5495,0.7833,4.6087
+oraltrid,OralTriD/OLK/Images/OLK-n238.jpg,Leukoplakia,learn,0,0.7842,0.7617,5.1642,0.8713,4.5339
+oraltrid,OralTriD/OLK/Images/OLK-n239.jpg,Leukoplakia,learn,1,0.7277,0.6522,4.3792,0.7240,5.7828
+oraltrid,OralTriD/OLK/Images/OLK-n24.jpg,Leukoplakia,learn,3,0.7407,0.7407,4.0760,0.6585,5.9588
+oraltrid,OralTriD/OLK/Images/OLK-n240.jpg,Leukoplakia,learn,4,0.7489,0.7123,4.6076,0.7577,5.1442
+oraltrid,OralTriD/OLK/Images/OLK-n241.jpg,Leukoplakia,learn,1,0.7905,0.7680,4.2753,0.7450,3.4149
+oraltrid,OralTriD/OLK/Images/OLK-n242.jpg,Leukoplakia,learn,4,0.7584,0.6951,4.4250,0.6386,5.2696
+oraltrid,OralTriD/OLK/Images/OLK-n243.jpg,Leukoplakia,learn,3,0.7402,0.6962,5.1103,0.7723,5.0653
+oraltrid,OralTriD/OLK/Images/OLK-n244.jpg,Leukoplakia,learn,3,0.7956,0.7616,4.8325,0.8047,2.8805
+oraltrid,OralTriD/OLK/Images/OLK-n245.jpg,Leukoplakia,learn,2,0.7865,0.6840,4.4072,0.7838,5.1950
+oraltrid,OralTriD/OLK/Images/OLK-n246.jpg,Leukoplakia,learn,2,0.8054,0.7404,4.6882,0.7252,8.3827
+oraltrid,OralTriD/OLK/Images/OLK-n247.jpg,Leukoplakia,learn,1,0.7523,0.6853,4.1301,0.6911,6.9831
+oraltrid,OralTriD/OLK/Images/OLK-n248.jpg,Leukoplakia,learn,1,0.7471,0.6897,3.7322,0.6786,3.7084
+oraltrid,OralTriD/OLK/Images/OLK-n249.jpg,Leukoplakia,learn,1,0.7332,0.6655,5.0788,0.6949,1.9907
+oraltrid,OralTriD/OLK/Images/OLK-n25.jpg,Leukoplakia,learn,2,0.7465,0.6895,4.9446,0.8321,6.4237
+oraltrid,OralTriD/OLK/Images/OLK-n250.jpg,Leukoplakia,learn,2,0.7598,0.7251,4.9186,0.8262,8.1095
+oraltrid,OralTriD/OLK/Images/OLK-n251.jpg,Leukoplakia,learn,4,0.7302,0.6815,4.3854,0.8103,5.2051
+oraltrid,OralTriD/OLK/Images/OLK-n252.jpg,Leukoplakia,learn,2,0.7405,0.6451,4.4247,0.7887,5.2394
+oraltrid,OralTriD/OLK/Images/OLK-n253.jpg,Leukoplakia,learn,3,0.8033,0.7760,4.2362,0.6857,5.7960
+oraltrid,OralTriD/OLK/Images/OLK-n254.jpg,Leukoplakia,learn,4,0.8061,0.7714,5.0292,0.8166,5.8068
+oraltrid,OralTriD/OLK/Images/OLK-n255.jpg,Leukoplakia,learn,3,0.8014,0.7713,5.6496,0.8465,5.3992
+oraltrid,OralTriD/OLK/Images/OLK-n256.jpg,Leukoplakia,learn,0,0.7550,0.7277,4.3535,0.7255,3.0373
+oraltrid,OralTriD/OLK/Images/OLK-n257.jpg,Leukoplakia,learn,1,0.6910,0.6865,4.9266,0.6460,6.5840
+oraltrid,OralTriD/OLK/Images/OLK-n258.jpg,Leukoplakia,learn,4,0.7594,0.7191,5.4072,0.8910,7.2940
+oraltrid,OralTriD/OLK/Images/OLK-n259.jpg,Leukoplakia,learn,3,0.7977,0.7610,5.2198,0.8344,4.0433
+oraltrid,OralTriD/OLK/Images/OLK-n26.jpg,Leukoplakia,learn,0,0.7836,0.7819,5.1756,0.8204,3.3980
+oraltrid,OralTriD/OLK/Images/OLK-n260.jpg,Leukoplakia,learn,4,0.7776,0.7209,4.0733,0.6891,5.8145
+oraltrid,OralTriD/OLK/Images/OLK-n261.jpg,Leukoplakia,learn,4,0.7907,0.7472,5.2306,0.9628,4.5049
+oraltrid,OralTriD/OLK/Images/OLK-n262.jpg,Leukoplakia,learn,0,0.7269,0.6956,4.0759,0.7164,5.6661
+oraltrid,OralTriD/OLK/Images/OLK-n263.jpg,Leukoplakia,learn,0,0.7638,0.7204,4.3886,0.7523,3.6875
+oraltrid,OralTriD/OLK/Images/OLK-n264.jpg,Leukoplakia,learn,4,0.7619,0.7509,4.8797,0.9008,4.9357
+oraltrid,OralTriD/OLK/Images/OLK-n265.jpg,Leukoplakia,learn,4,0.7753,0.7513,3.6698,0.7097,4.0317
+oraltrid,OralTriD/OLK/Images/OLK-n266.jpg,Leukoplakia,learn,1,0.6953,0.6354,4.8356,0.6987,6.2566
+oraltrid,OralTriD/OLK/Images/OLK-n267.jpg,Leukoplakia,learn,4,0.7568,0.7145,4.3367,0.7991,5.2067
+oraltrid,OralTriD/OLK/Images/OLK-n268.jpg,Leukoplakia,learn,0,0.7014,0.6867,5.4442,0.7427,6.1282
+oraltrid,OralTriD/OLK/Images/OLK-n269.jpg,Leukoplakia,learn,3,0.7565,0.7242,5.9393,0.7471,5.9601
+oraltrid,OralTriD/OLK/Images/OLK-n27.jpg,Leukoplakia,learn,4,0.7307,0.6779,5.1102,0.8271,3.0878
+oraltrid,OralTriD/OLK/Images/OLK-n270.jpg,Leukoplakia,learn,1,0.7727,0.7497,5.1233,0.8666,6.2235
+oraltrid,OralTriD/OLK/Images/OLK-n271.jpg,Leukoplakia,learn,0,0.7733,0.7382,4.9997,0.8744,6.6134
+oraltrid,OralTriD/OLK/Images/OLK-n272.jpg,Leukoplakia,learn,2,0.7414,0.7039,6.0574,0.8308,4.7988
+oraltrid,OralTriD/OLK/Images/OLK-n273.jpg,Leukoplakia,learn,1,0.7878,0.7476,5.0282,0.9199,5.6547
+oraltrid,OralTriD/OLK/Images/OLK-n274.jpg,Leukoplakia,learn,1,0.7868,0.7751,4.6263,0.8046,3.5659
+oraltrid,OralTriD/OLK/Images/OLK-n275.jpg,Leukoplakia,learn,4,0.7668,0.6437,3.9340,0.6051,5.0889
+oraltrid,OralTriD/OLK/Images/OLK-n276.jpg,Leukoplakia,learn,2,0.7045,0.6776,3.5101,0.6420,3.8878
+oraltrid,OralTriD/OLK/Images/OLK-n277.jpg,Leukoplakia,learn,2,0.6841,0.6204,4.6054,0.5272,3.1167
+oraltrid,OralTriD/OLK/Images/OLK-n278.jpg,Leukoplakia,learn,1,0.7450,0.7064,5.2426,0.7199,6.4730
+oraltrid,OralTriD/OLK/Images/OLK-n279.jpg,Leukoplakia,learn,4,0.7540,0.7450,5.4140,0.8222,3.0248
+oraltrid,OralTriD/OLK/Images/OLK-n28.jpg,Leukoplakia,learn,2,0.7633,0.7235,5.0732,0.7310,5.7702
+oraltrid,OralTriD/OLK/Images/OLK-n280.jpg,Leukoplakia,learn,4,0.7531,0.7273,4.7040,0.7860,5.7020
+oraltrid,OralTriD/OLK/Images/OLK-n281.jpg,Leukoplakia,learn,0,0.7416,0.6345,4.4818,0.6760,6.1182
+oraltrid,OralTriD/OLK/Images/OLK-n282.jpg,Leukoplakia,learn,1,0.6796,0.6050,4.3148,0.7420,6.4453
+oraltrid,OralTriD/OLK/Images/OLK-n283.jpg,Leukoplakia,learn,2,0.7121,0.6613,4.9098,0.6269,6.0014
+oraltrid,OralTriD/OLK/Images/OLK-n284.jpg,Leukoplakia,learn,2,0.7398,0.6882,4.9002,0.8792,6.6422
+oraltrid,OralTriD/OLK/Images/OLK-n285.jpg,Leukoplakia,learn,2,0.8071,0.7803,5.9365,0.9503,3.6447
+oraltrid,OralTriD/OLK/Images/OLK-n286.jpg,Leukoplakia,learn,3,0.7841,0.7262,4.3976,0.8404,6.8934
+oraltrid,OralTriD/OLK/Images/OLK-n287.jpg,Leukoplakia,learn,0,0.7592,0.7537,5.4645,0.6750,6.3505
+oraltrid,OralTriD/OLK/Images/OLK-n288.jpg,Leukoplakia,learn,3,0.7870,0.7730,5.1064,0.6551,5.4321
+oraltrid,OralTriD/OLK/Images/OLK-n29.jpg,Leukoplakia,learn,4,0.7678,0.7503,5.5000,0.9372,4.8018
+oraltrid,OralTriD/OLK/Images/OLK-n3.jpg,Leukoplakia,learn,4,0.7613,0.7024,4.1887,0.7688,6.8972
+oraltrid,OralTriD/OLK/Images/OLK-n30.jpg,Leukoplakia,learn,1,0.7079,0.6529,4.9964,0.8955,5.3330
+oraltrid,OralTriD/OLK/Images/OLK-n31.jpg,Leukoplakia,learn,4,0.6347,0.5949,5.1156,0.7749,3.0693
+oraltrid,OralTriD/OLK/Images/OLK-n32.jpg,Leukoplakia,learn,2,0.7276,0.6882,3.6237,0.5654,4.1924
+oraltrid,OralTriD/OLK/Images/OLK-n33.jpg,Leukoplakia,learn,2,0.7502,0.7354,4.0955,0.5406,5.1338
+oraltrid,OralTriD/OLK/Images/OLK-n34.jpg,Leukoplakia,learn,0,0.6811,0.6466,4.0652,0.6958,6.4768
+oraltrid,OralTriD/OLK/Images/OLK-n35.jpg,Leukoplakia,learn,0,0.7839,0.7569,4.5397,0.8194,6.4700
+oraltrid,OralTriD/OLK/Images/OLK-n36.jpg,Leukoplakia,learn,1,0.7944,0.7517,4.5132,0.8952,5.1994
+oraltrid,OralTriD/OLK/Images/OLK-n37.jpg,Leukoplakia,learn,1,0.7122,0.6155,3.0412,0.5908,4.0520
+oraltrid,OralTriD/OLK/Images/OLK-n38.jpg,Leukoplakia,learn,2,0.7375,0.6914,4.5042,0.7792,6.8055
+oraltrid,OralTriD/OLK/Images/OLK-n39.jpg,Leukoplakia,learn,3,0.7227,0.7040,4.1566,0.7142,6.2782
+oraltrid,OralTriD/OLK/Images/OLK-n4.jpg,Leukoplakia,learn,2,0.7472,0.7081,3.7770,0.6690,4.0134
+oraltrid,OralTriD/OLK/Images/OLK-n40.jpg,Leukoplakia,learn,0,0.8156,0.7698,5.1710,0.8152,7.0022
+oraltrid,OralTriD/OLK/Images/OLK-n41.jpg,Leukoplakia,learn,0,0.7287,0.6914,4.6212,0.8505,3.8292
+oraltrid,OralTriD/OLK/Images/OLK-n42.jpg,Leukoplakia,learn,3,0.7518,0.7184,5.3806,0.7496,4.0126
+oraltrid,OralTriD/OLK/Images/OLK-n43.jpg,Leukoplakia,learn,3,0.7781,0.7546,5.3194,0.8456,5.6262
+oraltrid,OralTriD/OLK/Images/OLK-n44.jpg,Leukoplakia,learn,1,0.7675,0.7209,4.3418,0.8945,4.8943
+oraltrid,OralTriD/OLK/Images/OLK-n45.jpg,Leukoplakia,learn,3,0.7247,0.6640,4.2881,0.6804,7.0185
+oraltrid,OralTriD/OLK/Images/OLK-n46.jpg,Leukoplakia,learn,1,0.6975,0.6843,3.6408,0.7918,3.4948
+oraltrid,OralTriD/OLK/Images/OLK-n47.jpg,Leukoplakia,learn,1,0.7367,0.6912,4.9108,0.6992,5.0675
+oraltrid,OralTriD/OLK/Images/OLK-n48.jpg,Leukoplakia,learn,1,0.7359,0.7071,3.7867,0.3840,5.8447
+oraltrid,OralTriD/OLK/Images/OLK-n49.jpg,Leukoplakia,learn,4,0.7539,0.6942,4.7258,0.8463,6.5995
+oraltrid,OralTriD/OLK/Images/OLK-n5.jpg,Leukoplakia,learn,0,0.7576,0.7240,3.3905,0.7175,6.4902
+oraltrid,OralTriD/OLK/Images/OLK-n50.jpg,Leukoplakia,learn,3,0.7581,0.7034,4.5465,0.8475,3.9786
+oraltrid,OralTriD/OLK/Images/OLK-n51.jpg,Leukoplakia,learn,0,0.7632,0.7385,4.3805,0.7808,5.2901
+oraltrid,OralTriD/OLK/Images/OLK-n52.jpg,Leukoplakia,learn,4,0.7512,0.7210,4.8450,0.7838,3.4192
+oraltrid,OralTriD/OLK/Images/OLK-n53.jpg,Leukoplakia,learn,3,0.7366,0.7267,5.1720,0.7576,6.2627
+oraltrid,OralTriD/OLK/Images/OLK-n54.jpg,Leukoplakia,learn,3,0.7847,0.7250,3.9334,0.7475,3.7208
+oraltrid,OralTriD/OLK/Images/OLK-n55.jpg,Leukoplakia,learn,1,0.7257,0.6796,3.6648,0.4804,5.7685
+oraltrid,OralTriD/OLK/Images/OLK-n56.jpg,Leukoplakia,learn,3,0.7472,0.7341,4.9972,0.8103,6.2881
+oraltrid,OralTriD/OLK/Images/OLK-n57.jpg,Leukoplakia,learn,1,0.7915,0.7653,4.6013,0.6767,3.4373
+oraltrid,OralTriD/OLK/Images/OLK-n58.jpg,Leukoplakia,learn,0,0.7436,0.7224,3.9546,0.7906,7.0760
+oraltrid,OralTriD/OLK/Images/OLK-n59.jpg,Leukoplakia,learn,0,0.6968,0.6166,3.7995,0.7275,5.6440
+oraltrid,OralTriD/OLK/Images/OLK-n6.jpg,Leukoplakia,learn,4,0.7773,0.7434,3.9822,0.9540,6.0193
+oraltrid,OralTriD/OLK/Images/OLK-n60.jpg,Leukoplakia,learn,1,0.7514,0.7282,5.1531,0.8239,4.5140
+oraltrid,OralTriD/OLK/Images/OLK-n61.jpg,Leukoplakia,learn,1,0.7697,0.7589,5.5418,0.9044,5.0186
+oraltrid,OralTriD/OLK/Images/OLK-n62.jpg,Leukoplakia,learn,2,0.7489,0.7066,4.4568,0.8045,3.8457
+oraltrid,OralTriD/OLK/Images/OLK-n63.jpg,Leukoplakia,learn,2,0.7810,0.7569,6.0073,0.8460,4.6570
+oraltrid,OralTriD/OLK/Images/OLK-n64.jpg,Leukoplakia,learn,4,0.7619,0.7509,4.8797,0.9008,4.9357
+oraltrid,OralTriD/OLK/Images/OLK-n65.jpg,Leukoplakia,learn,4,0.7666,0.7419,3.7461,0.8445,3.7501
+oraltrid,OralTriD/OLK/Images/OLK-n66.jpg,Leukoplakia,learn,4,0.7862,0.7816,4.6759,0.8071,2.4219
+oraltrid,OralTriD/OLK/Images/OLK-n67.jpg,Leukoplakia,learn,0,0.7950,0.7776,5.3265,0.8520,6.7272
+oraltrid,OralTriD/OLK/Images/OLK-n68.jpg,Leukoplakia,learn,2,0.7882,0.7579,5.1371,0.8268,6.3698
+oraltrid,OralTriD/OLK/Images/OLK-n69.jpg,Leukoplakia,learn,3,0.7725,0.7653,5.7376,0.7908,3.6401
+oraltrid,OralTriD/OLK/Images/OLK-n7.jpg,Leukoplakia,learn,4,0.7381,0.7034,4.0547,0.7973,7.5753
+oraltrid,OralTriD/OLK/Images/OLK-n70.jpg,Leukoplakia,learn,2,0.7224,0.6958,3.8371,0.6922,5.4306
+oraltrid,OralTriD/OLK/Images/OLK-n71.jpg,Leukoplakia,learn,2,0.7514,0.7123,4.6761,0.7906,3.5881
+oraltrid,OralTriD/OLK/Images/OLK-n72.jpg,Leukoplakia,learn,4,0.7347,0.6516,4.2177,0.6685,5.6640
+oraltrid,OralTriD/OLK/Images/OLK-n73.jpg,Leukoplakia,learn,1,0.7894,0.7620,4.3133,0.7309,3.2673
+oraltrid,OralTriD/OLK/Images/OLK-n74.jpg,Leukoplakia,learn,0,0.7379,0.7215,5.6805,0.7644,4.3967
+oraltrid,OralTriD/OLK/Images/OLK-n75.jpg,Leukoplakia,learn,3,0.7757,0.7432,5.7788,0.8155,5.4585
+oraltrid,OralTriD/OLK/Images/OLK-n76.jpg,Leukoplakia,learn,3,0.7807,0.7623,4.7815,0.8897,6.2741
+oraltrid,OralTriD/OLK/Images/OLK-n77.jpg,Leukoplakia,learn,2,0.7056,0.5947,3.9963,0.7138,4.8622
+oraltrid,OralTriD/OLK/Images/OLK-n78.jpg,Leukoplakia,learn,3,0.7601,0.6896,4.8227,0.7007,6.2620
+oraltrid,OralTriD/OLK/Images/OLK-n79.jpg,Leukoplakia,learn,3,0.7975,0.7663,5.4039,0.8205,5.1021
+oraltrid,OralTriD/OLK/Images/OLK-n8.jpg,Leukoplakia,learn,0,0.7373,0.6805,5.1225,0.8906,5.4365
+oraltrid,OralTriD/OLK/Images/OLK-n80.jpg,Leukoplakia,learn,1,0.7521,0.6944,5.0150,0.7028,5.1782
+oraltrid,OralTriD/OLK/Images/OLK-n81.jpg,Leukoplakia,learn,1,0.7124,0.6675,5.3926,0.7522,5.2722
+oraltrid,OralTriD/OLK/Images/OLK-n82.jpg,Leukoplakia,learn,4,0.7406,0.7267,3.7253,0.9288,7.5440
+oraltrid,OralTriD/OLK/Images/OLK-n83.jpg,Leukoplakia,learn,4,0.7544,0.6983,4.4148,0.7683,5.5922
+oraltrid,OralTriD/OLK/Images/OLK-n84.jpg,Leukoplakia,learn,4,0.7787,0.7517,3.8306,0.7308,4.1974
+oraltrid,OralTriD/OLK/Images/OLK-n85.jpg,Leukoplakia,learn,2,0.7757,0.7498,5.1250,0.8168,4.5956
+oraltrid,OralTriD/OLK/Images/OLK-n86.jpg,Leukoplakia,learn,1,0.7539,0.7083,3.7361,0.7360,3.4669
+oraltrid,OralTriD/OLK/Images/OLK-n87.jpg,Leukoplakia,learn,0,0.7309,0.7069,5.3912,0.7461,5.9300
+oraltrid,OralTriD/OLK/Images/OLK-n88.jpg,Leukoplakia,learn,3,0.7766,0.7516,4.6390,0.7376,3.9916
+oraltrid,OralTriD/OLK/Images/OLK-n89.jpg,Leukoplakia,learn,3,0.7377,0.6622,4.8043,0.7791,6.0494
+oraltrid,OralTriD/OLK/Images/OLK-n9.jpg,Leukoplakia,learn,0,0.7992,0.7855,5.5470,0.7844,9.1278
+oraltrid,OralTriD/OLK/Images/OLK-n90.jpg,Leukoplakia,learn,4,0.7815,0.7347,4.0962,0.6189,4.4142
+oraltrid,OralTriD/OLK/Images/OLK-n91.jpg,Leukoplakia,learn,3,0.6976,0.6976,4.9039,0.7636,6.4013
+oraltrid,OralTriD/OLK/Images/OLK-n92.jpg,Leukoplakia,learn,4,0.7678,0.7503,5.5000,0.9372,4.8018
+oraltrid,OralTriD/OLK/Images/OLK-n93.jpg,Leukoplakia,learn,4,0.8047,0.7342,4.3322,0.7605,6.0703
+oraltrid,OralTriD/OLK/Images/OLK-n94.jpg,Leukoplakia,learn,4,0.7546,0.6853,4.2719,0.7654,4.7804
+oraltrid,OralTriD/OLK/Images/OLK-n95.jpg,Leukoplakia,learn,3,0.7111,0.6775,4.6205,0.6133,6.0467
+oraltrid,OralTriD/OLK/Images/OLK-n96.jpg,Leukoplakia,learn,1,0.7595,0.7315,4.4061,0.8168,3.3139
+oraltrid,OralTriD/OLK/Images/OLK-n97.jpg,Leukoplakia,learn,0,0.7632,0.7339,4.7560,0.8331,3.6959
+oraltrid,OralTriD/OLK/Images/OLK-n98.jpg,Leukoplakia,learn,3,0.7944,0.7773,5.0831,0.8241,5.1709
+oraltrid,OralTriD/OLK/Images/OLK-n99.jpg,Leukoplakia,learn,1,0.7552,0.7045,4.2408,0.8690,7.9008
+oraltrid,OralTriD/OLP/Images/OLP-n1.jpg,Lichen planus,learn,1,0.7393,0.6941,4.7210,0.7401,5.6087
+oraltrid,OralTriD/OLP/Images/OLP-n10.jpg,Lichen planus,learn,4,0.7625,0.6975,4.8938,0.5936,3.1659
+oraltrid,OralTriD/OLP/Images/OLP-n100.jpg,Lichen planus,learn,3,0.6870,0.6773,5.2776,0.8701,5.6967
+oraltrid,OralTriD/OLP/Images/OLP-n101.jpg,Lichen planus,learn,1,0.7636,0.6756,5.9856,1.0202,5.5136
+oraltrid,OralTriD/OLP/Images/OLP-n102.jpg,Lichen planus,learn,4,0.7617,0.7401,4.5434,0.8426,5.7702
+oraltrid,OralTriD/OLP/Images/OLP-n103.jpg,Lichen planus,learn,2,0.7810,0.7534,4.7091,0.8242,5.2063
+oraltrid,OralTriD/OLP/Images/OLP-n104.jpg,Lichen planus,learn,0,0.7525,0.7209,4.2226,0.8215,3.4468
+oraltrid,OralTriD/OLP/Images/OLP-n105.jpg,Lichen planus,learn,0,0.7747,0.7384,3.9202,0.7669,4.8172
+oraltrid,OralTriD/OLP/Images/OLP-n106.jpg,Lichen planus,learn,4,0.7583,0.7549,4.9648,0.7436,3.4615
+oraltrid,OralTriD/OLP/Images/OLP-n107.jpg,Lichen planus,learn,1,0.7715,0.7659,4.6863,0.8464,2.9637
+oraltrid,OralTriD/OLP/Images/OLP-n108.jpg,Lichen planus,learn,3,0.7632,0.7030,4.9985,0.6659,5.8561
+oraltrid,OralTriD/OLP/Images/OLP-n109.jpg,Lichen planus,learn,0,0.7643,0.7430,4.6486,0.8668,3.0808
+oraltrid,OralTriD/OLP/Images/OLP-n11.jpg,Lichen planus,learn,0,0.7485,0.7236,4.4998,0.7725,5.8971
+oraltrid,OralTriD/OLP/Images/OLP-n110.jpg,Lichen planus,learn,4,0.7566,0.6665,4.6009,0.7246,5.6535
+oraltrid,OralTriD/OLP/Images/OLP-n111.jpg,Lichen planus,learn,4,0.7566,0.7098,5.1333,0.7851,7.0880
+oraltrid,OralTriD/OLP/Images/OLP-n112.jpg,Lichen planus,learn,4,0.7590,0.7226,4.6468,0.8493,3.2303
+oraltrid,OralTriD/OLP/Images/OLP-n113.jpg,Lichen planus,learn,2,0.7116,0.6440,4.0490,0.6682,3.7001
+oraltrid,OralTriD/OLP/Images/OLP-n114.jpg,Lichen planus,learn,0,0.7675,0.6866,4.4962,0.7290,4.9149
+oraltrid,OralTriD/OLP/Images/OLP-n115.jpg,Lichen planus,learn,1,0.7767,0.7235,4.6193,0.8908,5.3335
+oraltrid,OralTriD/OLP/Images/OLP-n116.jpg,Lichen planus,learn,0,0.7607,0.7385,4.7393,0.7682,5.2356
+oraltrid,OralTriD/OLP/Images/OLP-n117.jpg,Lichen planus,learn,1,0.7922,0.7867,5.6734,0.9614,4.2810
+oraltrid,OralTriD/OLP/Images/OLP-n118.jpg,Lichen planus,learn,4,0.7920,0.7272,3.7469,0.7642,3.7185
+oraltrid,OralTriD/OLP/Images/OLP-n119.jpg,Lichen planus,learn,0,0.7777,0.7106,4.3121,0.6928,4.6277
+oraltrid,OralTriD/OLP/Images/OLP-n12.jpg,Lichen planus,learn,3,0.7534,0.7047,4.2814,0.8249,4.8786
+oraltrid,OralTriD/OLP/Images/OLP-n120.jpg,Lichen planus,learn,3,0.7738,0.6914,3.8870,0.6984,3.7811
+oraltrid,OralTriD/OLP/Images/OLP-n121.jpg,Lichen planus,learn,4,0.7667,0.7394,4.7289,0.8000,6.8020
+oraltrid,OralTriD/OLP/Images/OLP-n122.jpg,Lichen planus,learn,4,0.7550,0.7445,4.7517,0.7916,3.4016
+oraltrid,OralTriD/OLP/Images/OLP-n123.jpg,Lichen planus,learn,3,0.7669,0.7416,4.1816,0.9022,4.1592
+oraltrid,OralTriD/OLP/Images/OLP-n124.jpg,Lichen planus,learn,1,0.7636,0.6993,4.5651,0.7573,5.0689
+oraltrid,OralTriD/OLP/Images/OLP-n125.jpg,Lichen planus,learn,2,0.7776,0.7339,3.7626,0.7288,4.3038
+oraltrid,OralTriD/OLP/Images/OLP-n126.jpg,Lichen planus,learn,2,0.7769,0.7361,4.4595,0.8372,3.3465
+oraltrid,OralTriD/OLP/Images/OLP-n127.jpg,Lichen planus,learn,0,0.7173,0.6024,4.5142,0.6921,4.2592
+oraltrid,OralTriD/OLP/Images/OLP-n128.jpg,Lichen planus,learn,3,0.7845,0.7622,3.9374,0.7658,2.2826
+oraltrid,OralTriD/OLP/Images/OLP-n129.jpg,Lichen planus,learn,0,0.7324,0.6678,4.7068,0.7729,4.5915
+oraltrid,OralTriD/OLP/Images/OLP-n13.jpg,Lichen planus,learn,0,0.7961,0.7451,4.4680,0.8657,4.6341
+oraltrid,OralTriD/OLP/Images/OLP-n130.jpg,Lichen planus,learn,3,0.7948,0.7285,4.6490,0.7664,4.9159
+oraltrid,OralTriD/OLP/Images/OLP-n131.jpg,Lichen planus,learn,2,0.6942,0.6479,3.8011,0.7723,3.2985
+oraltrid,OralTriD/OLP/Images/OLP-n132.jpg,Lichen planus,learn,4,0.7464,0.6544,4.3088,0.8072,7.5901
+oraltrid,OralTriD/OLP/Images/OLP-n133.jpg,Lichen planus,learn,0,0.7687,0.7415,4.5241,0.8234,3.3054
+oraltrid,OralTriD/OLP/Images/OLP-n134.jpg,Lichen planus,learn,2,0.6904,0.5983,4.3796,0.8136,2.4107
+oraltrid,OralTriD/OLP/Images/OLP-n135.jpg,Lichen planus,learn,0,0.7585,0.7164,4.5711,0.8985,3.6606
+oraltrid,OralTriD/OLP/Images/OLP-n136.jpg,Lichen planus,learn,0,0.7859,0.7724,5.1499,0.9656,3.3946
+oraltrid,OralTriD/OLP/Images/OLP-n137.jpg,Lichen planus,learn,0,0.7870,0.7710,5.2426,0.8692,2.8661
+oraltrid,OralTriD/OLP/Images/OLP-n138.jpg,Lichen planus,learn,4,0.7839,0.7462,4.1317,0.7808,3.7250
+oraltrid,OralTriD/OLP/Images/OLP-n139.jpg,Lichen planus,learn,0,0.7699,0.6514,4.3660,0.7757,5.5881
+oraltrid,OralTriD/OLP/Images/OLP-n14.jpg,Lichen planus,learn,3,0.7045,0.6664,5.1065,0.7084,3.4909
+oraltrid,OralTriD/OLP/Images/OLP-n140.jpg,Lichen planus,learn,2,0.7374,0.6872,4.5343,0.6678,3.9039
+oraltrid,OralTriD/OLP/Images/OLP-n141.jpg,Lichen planus,learn,3,0.7518,0.7481,4.7703,0.9289,4.2355
+oraltrid,OralTriD/OLP/Images/OLP-n142.jpg,Lichen planus,learn,0,0.7124,0.6878,4.8398,0.6251,2.9851
+oraltrid,OralTriD/OLP/Images/OLP-n143.jpg,Lichen planus,learn,1,0.7465,0.7046,5.4084,0.7732,3.9369
+oraltrid,OralTriD/OLP/Images/OLP-n144.jpg,Lichen planus,learn,0,0.7774,0.7357,4.5346,0.7024,5.1613
+oraltrid,OralTriD/OLP/Images/OLP-n145.jpg,Lichen planus,learn,0,0.6751,0.6334,4.8744,0.8276,3.0559
+oraltrid,OralTriD/OLP/Images/OLP-n146.jpg,Lichen planus,learn,4,0.7827,0.7594,4.9619,0.7637,5.8926
+oraltrid,OralTriD/OLP/Images/OLP-n147.jpg,Lichen planus,learn,3,0.7180,0.7078,5.1236,0.8928,6.5142
+oraltrid,OralTriD/OLP/Images/OLP-n148.jpg,Lichen planus,learn,2,0.6594,0.6583,5.7845,1.0076,3.1456
+oraltrid,OralTriD/OLP/Images/OLP-n149.jpg,Lichen planus,learn,2,0.7707,0.7216,3.9832,0.8154,4.1633
+oraltrid,OralTriD/OLP/Images/OLP-n15.jpg,Lichen planus,learn,2,0.7299,0.6701,4.2520,0.9327,3.0412
+oraltrid,OralTriD/OLP/Images/OLP-n150.jpg,Lichen planus,learn,4,0.7663,0.7619,5.0673,0.7821,4.6422
+oraltrid,OralTriD/OLP/Images/OLP-n151.jpg,Lichen planus,learn,0,0.7781,0.7475,4.7703,0.8192,4.7492
+oraltrid,OralTriD/OLP/Images/OLP-n152.jpg,Lichen planus,learn,2,0.7512,0.7028,3.7477,0.7304,4.1197
+oraltrid,OralTriD/OLP/Images/OLP-n153.jpg,Lichen planus,learn,2,0.7249,0.6921,5.2434,0.6873,3.0312
+oraltrid,OralTriD/OLP/Images/OLP-n154.jpg,Lichen planus,learn,2,0.7523,0.6415,4.0784,0.6308,3.4899
+oraltrid,OralTriD/OLP/Images/OLP-n155.jpg,Lichen planus,learn,2,0.7638,0.7223,4.7120,0.8950,4.5657
+oraltrid,OralTriD/OLP/Images/OLP-n156.jpg,Lichen planus,learn,2,0.7232,0.6203,4.0526,0.7489,3.9350
+oraltrid,OralTriD/OLP/Images/OLP-n157.jpg,Lichen planus,learn,4,0.7498,0.6829,4.3291,0.7387,3.1328
+oraltrid,OralTriD/OLP/Images/OLP-n158.jpg,Lichen planus,learn,3,0.7061,0.6929,5.6030,0.8650,6.0003
+oraltrid,OralTriD/OLP/Images/OLP-n159.jpg,Lichen planus,learn,4,0.7544,0.7062,4.3498,0.8054,4.0765
+oraltrid,OralTriD/OLP/Images/OLP-n16.jpg,Lichen planus,learn,1,0.7693,0.7202,4.5680,0.8743,3.8319
+oraltrid,OralTriD/OLP/Images/OLP-n160.jpg,Lichen planus,learn,2,0.7783,0.7233,4.1465,0.7855,5.3254
+oraltrid,OralTriD/OLP/Images/OLP-n161.jpg,Lichen planus,learn,3,0.7322,0.6392,3.6711,0.5701,3.8093
+oraltrid,OralTriD/OLP/Images/OLP-n162.jpg,Lichen planus,learn,2,0.7946,0.7245,3.9147,0.8227,5.5968
+oraltrid,OralTriD/OLP/Images/OLP-n163.jpg,Lichen planus,learn,0,0.7675,0.7326,4.1838,0.6956,4.0939
+oraltrid,OralTriD/OLP/Images/OLP-n164.jpg,Lichen planus,learn,3,0.7710,0.7345,5.2455,0.7305,5.8677
+oraltrid,OralTriD/OLP/Images/OLP-n165.jpg,Lichen planus,learn,3,0.7468,0.7019,5.7531,0.7052,4.3482
+oraltrid,OralTriD/OLP/Images/OLP-n166.jpg,Lichen planus,learn,3,0.7780,0.7260,4.7502,0.8416,6.0264
+oraltrid,OralTriD/OLP/Images/OLP-n167.jpg,Lichen planus,learn,0,0.7551,0.7168,4.7781,0.7521,4.6386
+oraltrid,OralTriD/OLP/Images/OLP-n168.jpg,Lichen planus,learn,0,0.7072,0.6505,5.4440,0.8599,3.9538
+oraltrid,OralTriD/OLP/Images/OLP-n169.jpg,Lichen planus,learn,2,0.7641,0.7153,4.9084,0.8969,4.7547
+oraltrid,OralTriD/OLP/Images/OLP-n17.jpg,Lichen planus,learn,3,0.7841,0.7262,4.3976,0.8404,6.8934
+oraltrid,OralTriD/OLP/Images/OLP-n170.jpg,Lichen planus,learn,0,0.7493,0.7223,4.6275,0.7935,6.0643
+oraltrid,OralTriD/OLP/Images/OLP-n171.jpg,Lichen planus,learn,4,0.7737,0.7244,4.8399,0.7710,3.7218
+oraltrid,OralTriD/OLP/Images/OLP-n172.jpg,Lichen planus,learn,0,0.7552,0.7265,5.3021,0.8791,2.4218
+oraltrid,OralTriD/OLP/Images/OLP-n173.jpg,Lichen planus,learn,1,0.7601,0.7382,4.2053,0.7520,3.0239
+oraltrid,OralTriD/OLP/Images/OLP-n174.jpg,Lichen planus,learn,4,0.7736,0.7255,4.6585,0.8043,5.2305
+oraltrid,OralTriD/OLP/Images/OLP-n175.jpg,Lichen planus,learn,0,0.7363,0.7363,5.1404,0.7569,4.4396
+oraltrid,OralTriD/OLP/Images/OLP-n176.jpg,Lichen planus,learn,1,0.7295,0.7022,4.6534,0.7215,6.4065
+oraltrid,OralTriD/OLP/Images/OLP-n177.jpg,Lichen planus,learn,2,0.7267,0.6700,3.9003,0.8143,6.3982
+oraltrid,OralTriD/OLP/Images/OLP-n178.jpg,Lichen planus,learn,3,0.7705,0.7469,5.1987,0.8574,3.5493
+oraltrid,OralTriD/OLP/Images/OLP-n179.jpg,Lichen planus,learn,0,0.7768,0.7174,4.1846,0.7378,4.8410
+oraltrid,OralTriD/OLP/Images/OLP-n18.jpg,Lichen planus,learn,1,0.7391,0.7138,4.3806,0.7310,4.6626
+oraltrid,OralTriD/OLP/Images/OLP-n180.jpg,Lichen planus,learn,1,0.7565,0.7199,4.4807,0.8370,4.3215
+oraltrid,OralTriD/OLP/Images/OLP-n181.jpg,Lichen planus,learn,0,0.7889,0.7586,5.4239,0.9598,3.6821
+oraltrid,OralTriD/OLP/Images/OLP-n182.jpg,Lichen planus,learn,3,0.7493,0.6890,3.5921,0.7034,5.0684
+oraltrid,OralTriD/OLP/Images/OLP-n183.jpg,Lichen planus,learn,4,0.7920,0.7363,4.5193,0.7650,5.0925
+oraltrid,OralTriD/OLP/Images/OLP-n184.jpg,Lichen planus,learn,3,0.7392,0.6472,4.7549,0.7238,4.6326
+oraltrid,OralTriD/OLP/Images/OLP-n185.jpg,Lichen planus,learn,1,0.7811,0.7454,5.1122,0.8426,4.7883
+oraltrid,OralTriD/OLP/Images/OLP-n186.jpg,Lichen planus,learn,2,0.7368,0.6969,4.5592,0.8813,5.3277
+oraltrid,OralTriD/OLP/Images/OLP-n187.jpg,Lichen planus,learn,2,0.7980,0.7204,4.3116,0.8727,5.4004
+oraltrid,OralTriD/OLP/Images/OLP-n188.jpg,Lichen planus,learn,3,0.7505,0.7271,4.3142,0.8351,3.0330
+oraltrid,OralTriD/OLP/Images/OLP-n189.jpg,Lichen planus,learn,0,0.7228,0.6776,3.9466,0.7206,3.6293
+oraltrid,OralTriD/OLP/Images/OLP-n19.jpg,Lichen planus,learn,3,0.7700,0.6924,4.6859,0.7942,5.7452
+oraltrid,OralTriD/OLP/Images/OLP-n190.jpg,Lichen planus,learn,3,0.7188,0.6254,3.6258,0.7103,3.2698
+oraltrid,OralTriD/OLP/Images/OLP-n191.jpg,Lichen planus,learn,4,0.7723,0.6731,3.6629,0.6643,7.2941
+oraltrid,OralTriD/OLP/Images/OLP-n192.jpg,Lichen planus,learn,0,0.7565,0.6657,4.0461,0.8412,4.8331
+oraltrid,OralTriD/OLP/Images/OLP-n193.jpg,Lichen planus,learn,4,0.7834,0.7210,4.8142,0.9090,4.3624
+oraltrid,OralTriD/OLP/Images/OLP-n194.jpg,Lichen planus,learn,1,0.7758,0.7094,4.9232,0.7739,4.7551
+oraltrid,OralTriD/OLP/Images/OLP-n195.jpg,Lichen planus,learn,1,0.7297,0.6515,4.0491,0.7328,4.7330
+oraltrid,OralTriD/OLP/Images/OLP-n196.jpg,Lichen planus,learn,1,0.7922,0.7867,5.6734,0.9614,4.2810
+oraltrid,OralTriD/OLP/Images/OLP-n197.jpg,Lichen planus,learn,3,0.7932,0.7675,4.9469,0.9799,4.1266
+oraltrid,OralTriD/OLP/Images/OLP-n198.jpg,Lichen planus,learn,3,0.7469,0.6879,4.4159,0.7289,3.8613
+oraltrid,OralTriD/OLP/Images/OLP-n199.jpg,Lichen planus,learn,2,0.7256,0.6734,5.0594,0.7170,4.2896
+oraltrid,OralTriD/OLP/Images/OLP-n2.jpg,Lichen planus,learn,4,0.7176,0.7152,5.1244,0.7266,4.6164
+oraltrid,OralTriD/OLP/Images/OLP-n20.jpg,Lichen planus,learn,1,0.7269,0.6654,3.5957,0.7127,4.0424
+oraltrid,OralTriD/OLP/Images/OLP-n200.jpg,Lichen planus,learn,1,0.7588,0.7299,4.3938,0.8659,3.3858
+oraltrid,OralTriD/OLP/Images/OLP-n201.jpg,Lichen planus,learn,1,0.7215,0.6624,4.8724,0.9673,3.6632
+oraltrid,OralTriD/OLP/Images/OLP-n202.jpg,Lichen planus,learn,2,0.7853,0.7327,4.2086,0.8256,4.8348
+oraltrid,OralTriD/OLP/Images/OLP-n203.jpg,Lichen planus,learn,3,0.7932,0.7276,4.1464,0.7450,4.2571
+oraltrid,OralTriD/OLP/Images/OLP-n204.jpg,Lichen planus,learn,2,0.7499,0.7132,4.6196,0.7957,5.5310
+oraltrid,OralTriD/OLP/Images/OLP-n205.jpg,Lichen planus,learn,3,0.7558,0.7272,4.1249,0.8347,5.6770
+oraltrid,OralTriD/OLP/Images/OLP-n206.jpg,Lichen planus,learn,0,0.7931,0.7463,3.4374,0.6547,4.0895
+oraltrid,OralTriD/OLP/Images/OLP-n207.jpg,Lichen planus,learn,3,0.7733,0.7617,4.3470,0.6638,3.7355
+oraltrid,OralTriD/OLP/Images/OLP-n208.jpg,Lichen planus,learn,0,0.7684,0.7037,4.8363,0.7383,5.7779
+oraltrid,OralTriD/OLP/Images/OLP-n209.jpg,Lichen planus,learn,4,0.7115,0.6391,4.2619,0.7928,6.0829
+oraltrid,OralTriD/OLP/Images/OLP-n21.jpg,Lichen planus,learn,4,0.7151,0.6703,3.7465,0.6807,4.2312
+oraltrid,OralTriD/OLP/Images/OLP-n210.jpg,Lichen planus,learn,2,0.8037,0.7412,4.6034,0.7991,5.5801
+oraltrid,OralTriD/OLP/Images/OLP-n211.jpg,Lichen planus,learn,1,0.7572,0.6331,3.7515,0.5023,5.0860
+oraltrid,OralTriD/OLP/Images/OLP-n212.jpg,Lichen planus,learn,2,0.7544,0.6980,4.8417,0.6851,3.2692
+oraltrid,OralTriD/OLP/Images/OLP-n213.jpg,Lichen planus,learn,2,0.7652,0.6549,4.3335,0.6695,4.4496
+oraltrid,OralTriD/OLP/Images/OLP-n214.jpg,Lichen planus,learn,2,0.7457,0.6479,4.1876,0.7071,4.7877
+oraltrid,OralTriD/OLP/Images/OLP-n215.jpg,Lichen planus,learn,1,0.7310,0.6979,5.0094,0.6883,2.8987
+oraltrid,OralTriD/OLP/Images/OLP-n216.jpg,Lichen planus,learn,4,0.8002,0.7357,4.8833,0.8104,5.6907
+oraltrid,OralTriD/OLP/Images/OLP-n217.jpg,Lichen planus,learn,3,0.7829,0.7602,4.5723,0.7858,3.7295
+oraltrid,OralTriD/OLP/Images/OLP-n218.jpg,Lichen planus,learn,0,0.7640,0.7180,4.8202,0.7270,4.7542
+oraltrid,OralTriD/OLP/Images/OLP-n219.jpg,Lichen planus,learn,3,0.7497,0.7150,4.4179,0.6108,4.7368
+oraltrid,OralTriD/OLP/Images/OLP-n22.jpg,Lichen planus,learn,0,0.7849,0.7276,4.6306,0.8970,3.9802
+oraltrid,OralTriD/OLP/Images/OLP-n220.jpg,Lichen planus,learn,0,0.7870,0.7710,5.2426,0.8692,2.8661
+oraltrid,OralTriD/OLP/Images/OLP-n221.jpg,Lichen planus,learn,1,0.7217,0.6813,4.0666,0.8375,2.9657
+oraltrid,OralTriD/OLP/Images/OLP-n222.jpg,Lichen planus,learn,4,0.7390,0.6420,4.5880,0.6544,4.0054
+oraltrid,OralTriD/OLP/Images/OLP-n223.jpg,Lichen planus,learn,3,0.7678,0.7262,4.0286,0.7292,4.9631
+oraltrid,OralTriD/OLP/Images/OLP-n224.jpg,Lichen planus,learn,3,0.7636,0.7355,3.8981,0.7876,3.5823
+oraltrid,OralTriD/OLP/Images/OLP-n225.jpg,Lichen planus,learn,1,0.7480,0.6884,5.1368,0.8037,5.6026
+oraltrid,OralTriD/OLP/Images/OLP-n226.jpg,Lichen planus,learn,0,0.7810,0.7552,4.3960,0.8924,3.9353
+oraltrid,OralTriD/OLP/Images/OLP-n227.jpg,Lichen planus,learn,1,0.7839,0.7049,3.3878,0.7364,3.0880
+oraltrid,OralTriD/OLP/Images/OLP-n228.jpg,Lichen planus,learn,2,0.7615,0.6611,4.2163,0.6985,4.1232
+oraltrid,OralTriD/OLP/Images/OLP-n229.jpg,Lichen planus,learn,2,0.7482,0.6597,4.6324,0.7719,5.2871
+oraltrid,OralTriD/OLP/Images/OLP-n23.jpg,Lichen planus,learn,4,0.8155,0.7946,4.8268,0.7902,3.1034
+oraltrid,OralTriD/OLP/Images/OLP-n230.jpg,Lichen planus,learn,3,0.7845,0.7622,3.9374,0.7658,2.2826
+oraltrid,OralTriD/OLP/Images/OLP-n231.jpg,Lichen planus,learn,4,0.7840,0.7647,4.2457,0.7843,4.6275
+oraltrid,OralTriD/OLP/Images/OLP-n232.jpg,Lichen planus,learn,4,0.7889,0.7509,5.4279,0.9111,3.6680
+oraltrid,OralTriD/OLP/Images/OLP-n233.jpg,Lichen planus,learn,1,0.7461,0.7398,4.9893,0.8455,3.6941
+oraltrid,OralTriD/OLP/Images/OLP-n234.jpg,Lichen planus,learn,3,0.6695,0.5838,5.0623,0.7212,5.9560
+oraltrid,OralTriD/OLP/Images/OLP-n235.jpg,Lichen planus,learn,4,0.7716,0.7384,5.8745,0.9475,4.6553
+oraltrid,OralTriD/OLP/Images/OLP-n236.jpg,Lichen planus,learn,2,0.7885,0.7098,3.9447,0.7104,6.3305
+oraltrid,OralTriD/OLP/Images/OLP-n237.jpg,Lichen planus,learn,4,0.7648,0.7196,4.2509,0.8061,4.9020
+oraltrid,OralTriD/OLP/Images/OLP-n238.jpg,Lichen planus,learn,3,0.7422,0.6752,4.9280,0.6754,4.1718
+oraltrid,OralTriD/OLP/Images/OLP-n239.jpg,Lichen planus,learn,0,0.7852,0.7772,4.5465,0.7510,6.1115
+oraltrid,OralTriD/OLP/Images/OLP-n24.jpg,Lichen planus,learn,2,0.7549,0.6891,4.6025,0.8484,3.6597
+oraltrid,OralTriD/OLP/Images/OLP-n240.jpg,Lichen planus,learn,3,0.7373,0.7257,5.5508,0.8022,2.9707
+oraltrid,OralTriD/OLP/Images/OLP-n241.jpg,Lichen planus,learn,3,0.7043,0.6061,4.5374,0.7694,5.2707
+oraltrid,OralTriD/OLP/Images/OLP-n242.jpg,Lichen planus,learn,4,0.7421,0.6839,4.8387,0.9123,3.3903
+oraltrid,OralTriD/OLP/Images/OLP-n243.jpg,Lichen planus,learn,1,0.6838,0.6838,5.3188,0.6422,4.5048
+oraltrid,OralTriD/OLP/Images/OLP-n244.jpg,Lichen planus,learn,1,0.7041,0.7041,4.0276,0.8044,4.6129
+oraltrid,OralTriD/OLP/Images/OLP-n245.jpg,Lichen planus,learn,1,0.7838,0.7712,5.0125,0.8845,2.9672
+oraltrid,OralTriD/OLP/Images/OLP-n246.jpg,Lichen planus,learn,1,0.7726,0.7663,4.5781,0.7939,3.3450
+oraltrid,OralTriD/OLP/Images/OLP-n247.jpg,Lichen planus,learn,4,0.7179,0.6364,4.0626,0.6524,2.8969
+oraltrid,OralTriD/OLP/Images/OLP-n248.jpg,Lichen planus,learn,0,0.7673,0.7399,4.3669,0.7040,5.2371
+oraltrid,OralTriD/OLP/Images/OLP-n249.jpg,Lichen planus,learn,4,0.7979,0.7558,5.5010,0.9017,3.8033
+oraltrid,OralTriD/OLP/Images/OLP-n25.jpg,Lichen planus,learn,4,0.7747,0.7526,4.8965,0.8814,4.3533
+oraltrid,OralTriD/OLP/Images/OLP-n250.jpg,Lichen planus,learn,1,0.7530,0.7253,5.2120,0.7883,3.9748
+oraltrid,OralTriD/OLP/Images/OLP-n251.jpg,Lichen planus,learn,3,0.7556,0.7155,3.9643,0.8356,5.7890
+oraltrid,OralTriD/OLP/Images/OLP-n252.jpg,Lichen planus,learn,2,0.7883,0.7770,4.2090,0.7912,3.5582
+oraltrid,OralTriD/OLP/Images/OLP-n253.jpg,Lichen planus,learn,3,0.7894,0.7499,4.8505,0.7866,3.7675
+oraltrid,OralTriD/OLP/Images/OLP-n254.jpg,Lichen planus,learn,3,0.7722,0.7436,4.7806,0.8026,4.2979
+oraltrid,OralTriD/OLP/Images/OLP-n255.jpg,Lichen planus,learn,3,0.7395,0.6793,4.8570,0.6939,6.0149
+oraltrid,OralTriD/OLP/Images/OLP-n256.jpg,Lichen planus,learn,2,0.7952,0.7167,4.5519,0.7705,5.2393
+oraltrid,OralTriD/OLP/Images/OLP-n257.jpg,Lichen planus,learn,0,0.7582,0.6977,4.8553,0.7268,5.8734
+oraltrid,OralTriD/OLP/Images/OLP-n258.jpg,Lichen planus,learn,4,0.7723,0.6758,4.1177,0.8444,6.8825
+oraltrid,OralTriD/OLP/Images/OLP-n259.jpg,Lichen planus,learn,1,0.7500,0.6899,4.4480,0.5850,5.6239
+oraltrid,OralTriD/OLP/Images/OLP-n26.jpg,Lichen planus,learn,0,0.7830,0.7199,4.1394,0.7739,5.5105
+oraltrid,OralTriD/OLP/Images/OLP-n260.jpg,Lichen planus,learn,2,0.7994,0.7287,4.1950,0.8659,4.2994
+oraltrid,OralTriD/OLP/Images/OLP-n261.jpg,Lichen planus,learn,1,0.7861,0.7566,4.6107,0.9137,2.8772
+oraltrid,OralTriD/OLP/Images/OLP-n262.jpg,Lichen planus,learn,1,0.6878,0.6561,4.3554,0.8453,5.3998
+oraltrid,OralTriD/OLP/Images/OLP-n263.jpg,Lichen planus,learn,3,0.7645,0.6518,4.2452,0.6973,6.7337
+oraltrid,OralTriD/OLP/Images/OLP-n264.jpg,Lichen planus,learn,1,0.6747,0.5641,5.5666,0.5690,4.4185
+oraltrid,OralTriD/OLP/Images/OLP-n265.jpg,Lichen planus,learn,1,0.7492,0.7030,4.5676,0.8876,4.7214
+oraltrid,OralTriD/OLP/Images/OLP-n266.jpg,Lichen planus,learn,2,0.7873,0.7174,4.7079,0.7718,3.9889
+oraltrid,OralTriD/OLP/Images/OLP-n267.jpg,Lichen planus,learn,3,0.7529,0.6923,3.8525,0.6725,3.9957
+oraltrid,OralTriD/OLP/Images/OLP-n268.jpg,Lichen planus,learn,0,0.7814,0.7290,4.5550,0.7410,3.0859
+oraltrid,OralTriD/OLP/Images/OLP-n269.jpg,Lichen planus,learn,3,0.7161,0.6221,4.3189,0.5537,4.2802
+oraltrid,OralTriD/OLP/Images/OLP-n27.jpg,Lichen planus,learn,2,0.7771,0.7347,5.3526,0.8485,4.0578
+oraltrid,OralTriD/OLP/Images/OLP-n270.jpg,Lichen planus,learn,3,0.7454,0.6705,4.8285,0.6434,2.1324
+oraltrid,OralTriD/OLP/Images/OLP-n271.jpg,Lichen planus,learn,3,0.7394,0.7394,4.3845,0.7375,4.9058
+oraltrid,OralTriD/OLP/Images/OLP-n272.jpg,Lichen planus,learn,0,0.8054,0.7836,5.2133,0.8874,3.1083
+oraltrid,OralTriD/OLP/Images/OLP-n273.jpg,Lichen planus,learn,4,0.7829,0.7552,4.5064,0.7853,3.3858
+oraltrid,OralTriD/OLP/Images/OLP-n274.jpg,Lichen planus,learn,2,0.7213,0.6925,5.1952,0.9450,3.2141
+oraltrid,OralTriD/OLP/Images/OLP-n275.jpg,Lichen planus,learn,1,0.8013,0.7633,5.4477,0.8832,3.3643
+oraltrid,OralTriD/OLP/Images/OLP-n276.jpg,Lichen planus,learn,3,0.7562,0.7465,5.0259,0.7398,6.3127
+oraltrid,OralTriD/OLP/Images/OLP-n277.jpg,Lichen planus,learn,4,0.7752,0.7287,4.0311,0.7033,3.9343
+oraltrid,OralTriD/OLP/Images/OLP-n278.jpg,Lichen planus,learn,1,0.7566,0.7091,4.9321,0.8237,4.9468
+oraltrid,OralTriD/OLP/Images/OLP-n279.jpg,Lichen planus,learn,1,0.7542,0.7344,4.0525,0.8690,3.5700
+oraltrid,OralTriD/OLP/Images/OLP-n28.jpg,Lichen planus,learn,4,0.7317,0.7088,4.0092,0.8163,3.7721
+oraltrid,OralTriD/OLP/Images/OLP-n280.jpg,Lichen planus,learn,4,0.7344,0.6672,4.2771,0.7594,8.1102
+oraltrid,OralTriD/OLP/Images/OLP-n281.jpg,Lichen planus,learn,3,0.7759,0.7653,5.2780,0.8861,4.3965
+oraltrid,OralTriD/OLP/Images/OLP-n282.jpg,Lichen planus,learn,0,0.7146,0.6517,3.8892,0.7228,4.4484
+oraltrid,OralTriD/OLP/Images/OLP-n283.jpg,Lichen planus,learn,0,0.7813,0.7314,3.9309,0.7477,4.7402
+oraltrid,OralTriD/OLP/Images/OLP-n284.jpg,Lichen planus,learn,0,0.7551,0.7168,4.7781,0.7521,4.6386
+oraltrid,OralTriD/OLP/Images/OLP-n285.jpg,Lichen planus,learn,3,0.7521,0.7355,4.0882,0.7640,3.3986
+oraltrid,OralTriD/OLP/Images/OLP-n286.jpg,Lichen planus,learn,4,0.7581,0.7157,4.2848,0.7397,2.8956
+oraltrid,OralTriD/OLP/Images/OLP-n287.jpg,Lichen planus,learn,0,0.7506,0.6903,5.0580,0.7567,4.2820
+oraltrid,OralTriD/OLP/Images/OLP-n288.jpg,Lichen planus,learn,0,0.7722,0.7041,4.3203,0.7289,5.1591
+oraltrid,OralTriD/OLP/Images/OLP-n289.jpg,Lichen planus,learn,3,0.7180,0.6132,4.4650,0.6770,4.9212
+oraltrid,OralTriD/OLP/Images/OLP-n29.jpg,Lichen planus,learn,4,0.7462,0.7142,4.0301,0.7985,3.7244
+oraltrid,OralTriD/OLP/Images/OLP-n290.jpg,Lichen planus,learn,4,0.8155,0.7946,4.8268,0.7902,3.1034
+oraltrid,OralTriD/OLP/Images/OLP-n291.jpg,Lichen planus,learn,4,0.7555,0.7247,4.1809,0.7792,4.0363
+oraltrid,OralTriD/OLP/Images/OLP-n292.jpg,Lichen planus,learn,2,0.7637,0.7348,4.3887,0.6572,5.3243
+oraltrid,OralTriD/OLP/Images/OLP-n293.jpg,Lichen planus,learn,2,0.7481,0.6737,4.5479,0.6001,4.6764
+oraltrid,OralTriD/OLP/Images/OLP-n3.jpg,Lichen planus,learn,4,0.6839,0.6209,4.4486,0.7143,3.6647
+oraltrid,OralTriD/OLP/Images/OLP-n30.jpg,Lichen planus,learn,1,0.7735,0.7126,5.0767,0.8091,4.8752
+oraltrid,OralTriD/OLP/Images/OLP-n31.jpg,Lichen planus,learn,1,0.7846,0.7532,4.7742,0.8977,4.6609
+oraltrid,OralTriD/OLP/Images/OLP-n32.jpg,Lichen planus,learn,2,0.7563,0.7246,5.0587,0.8312,2.9855
+oraltrid,OralTriD/OLP/Images/OLP-n33.jpg,Lichen planus,learn,3,0.7823,0.7216,3.8094,0.9325,2.6166
+oraltrid,OralTriD/OLP/Images/OLP-n34.jpg,Lichen planus,learn,4,0.7849,0.7513,4.2652,0.8026,4.3417
+oraltrid,OralTriD/OLP/Images/OLP-n35.jpg,Lichen planus,learn,2,0.7190,0.6435,4.2188,0.6639,3.5174
+oraltrid,OralTriD/OLP/Images/OLP-n36.jpg,Lichen planus,learn,3,0.7780,0.7260,4.7502,0.8416,6.0264
+oraltrid,OralTriD/OLP/Images/OLP-n37.jpg,Lichen planus,learn,4,0.7610,0.7089,4.9605,0.6697,6.6964
+oraltrid,OralTriD/OLP/Images/OLP-n38.jpg,Lichen planus,learn,2,0.8033,0.7439,4.0065,0.7807,6.3922
+oraltrid,OralTriD/OLP/Images/OLP-n39.jpg,Lichen planus,learn,3,0.7859,0.7292,4.6550,0.7802,3.5929
+oraltrid,OralTriD/OLP/Images/OLP-n4.jpg,Lichen planus,learn,3,0.7297,0.7031,3.9637,0.7329,6.2852
+oraltrid,OralTriD/OLP/Images/OLP-n40.jpg,Lichen planus,learn,1,0.7619,0.7406,4.2645,0.9257,4.2755
+oraltrid,OralTriD/OLP/Images/OLP-n41.jpg,Lichen planus,learn,0,0.7631,0.7421,4.8911,0.7217,6.1528
+oraltrid,OralTriD/OLP/Images/OLP-n42.jpg,Lichen planus,learn,0,0.7445,0.6880,4.0103,0.7594,5.8222
+oraltrid,OralTriD/OLP/Images/OLP-n43.jpg,Lichen planus,learn,4,0.7507,0.7258,3.6935,0.8010,2.7952
+oraltrid,OralTriD/OLP/Images/OLP-n44.jpg,Lichen planus,learn,1,0.7405,0.7380,3.5942,0.7777,5.4433
+oraltrid,OralTriD/OLP/Images/OLP-n45.jpg,Lichen planus,learn,1,0.7582,0.7527,4.9253,0.6799,3.4278
+oraltrid,OralTriD/OLP/Images/OLP-n46.jpg,Lichen planus,learn,0,0.7506,0.6903,5.0580,0.7567,4.2820
+oraltrid,OralTriD/OLP/Images/OLP-n47.jpg,Lichen planus,learn,4,0.7689,0.7326,5.5584,0.8297,5.6078
+oraltrid,OralTriD/OLP/Images/OLP-n48.jpg,Lichen planus,learn,1,0.7770,0.7770,4.9200,0.7509,4.9357
+oraltrid,OralTriD/OLP/Images/OLP-n49.jpg,Lichen planus,learn,1,0.7125,0.5860,3.3540,0.3255,5.3287
+oraltrid,OralTriD/OLP/Images/OLP-n5.jpg,Lichen planus,learn,2,0.7075,0.6548,4.7321,0.7041,4.7138
+oraltrid,OralTriD/OLP/Images/OLP-n50.jpg,Lichen planus,learn,1,0.7573,0.6968,4.4533,0.8140,4.3362
+oraltrid,OralTriD/OLP/Images/OLP-n51.jpg,Lichen planus,learn,2,0.7654,0.7412,5.2572,0.7315,6.0855
+oraltrid,OralTriD/OLP/Images/OLP-n52.jpg,Lichen planus,learn,4,0.7912,0.7300,3.9177,0.8088,6.1494
+oraltrid,OralTriD/OLP/Images/OLP-n53.jpg,Lichen planus,learn,1,0.7235,0.6878,4.9069,0.7578,4.5963
+oraltrid,OralTriD/OLP/Images/OLP-n54.jpg,Lichen planus,learn,0,0.7765,0.7076,4.8117,0.7126,5.1755
+oraltrid,OralTriD/OLP/Images/OLP-n55.jpg,Lichen planus,learn,3,0.7525,0.7227,4.2847,0.7661,4.0313
+oraltrid,OralTriD/OLP/Images/OLP-n56.jpg,Lichen planus,learn,2,0.7426,0.6975,5.4662,0.9461,3.7873
+oraltrid,OralTriD/OLP/Images/OLP-n57.jpg,Lichen planus,learn,1,0.7481,0.6653,4.3608,0.7139,4.2489
+oraltrid,OralTriD/OLP/Images/OLP-n58.jpg,Lichen planus,learn,4,0.7842,0.7203,4.7060,0.7360,4.7021
+oraltrid,OralTriD/OLP/Images/OLP-n59.jpg,Lichen planus,learn,4,0.7528,0.7264,4.1715,0.8617,3.5783
+oraltrid,OralTriD/OLP/Images/OLP-n6.jpg,Lichen planus,learn,1,0.7474,0.7463,4.0038,0.6967,3.7133
+oraltrid,OralTriD/OLP/Images/OLP-n60.jpg,Lichen planus,learn,2,0.7018,0.6695,5.4630,0.9500,3.0614
+oraltrid,OralTriD/OLP/Images/OLP-n61.jpg,Lichen planus,learn,4,0.7979,0.7558,5.5010,0.9017,3.8033
+oraltrid,OralTriD/OLP/Images/OLP-n62.jpg,Lichen planus,learn,2,0.7984,0.7584,3.7064,0.7989,3.3370
+oraltrid,OralTriD/OLP/Images/OLP-n63.jpg,Lichen planus,learn,3,0.7096,0.6671,4.7350,0.6750,3.2993
+oraltrid,OralTriD/OLP/Images/OLP-n64.jpg,Lichen planus,learn,0,0.7764,0.7261,3.7568,0.5810,3.8228
+oraltrid,OralTriD/OLP/Images/OLP-n65.jpg,Lichen planus,learn,2,0.7688,0.6920,5.0096,0.7522,4.7858
+oraltrid,OralTriD/OLP/Images/OLP-n66.jpg,Lichen planus,learn,1,0.7817,0.7626,4.8411,0.7461,4.4447
+oraltrid,OralTriD/OLP/Images/OLP-n67.jpg,Lichen planus,learn,2,0.7926,0.7694,5.0291,0.8666,3.8582
+oraltrid,OralTriD/OLP/Images/OLP-n68.jpg,Lichen planus,learn,4,0.7707,0.7288,4.8102,0.8604,4.2266
+oraltrid,OralTriD/OLP/Images/OLP-n69.jpg,Lichen planus,learn,1,0.7838,0.7712,5.0125,0.8845,2.9672
+oraltrid,OralTriD/OLP/Images/OLP-n7.jpg,Lichen planus,learn,1,0.7289,0.6525,4.6009,0.7305,5.1811
+oraltrid,OralTriD/OLP/Images/OLP-n70.jpg,Lichen planus,learn,4,0.7652,0.7344,4.6681,0.8419,6.0340
+oraltrid,OralTriD/OLP/Images/OLP-n71.jpg,Lichen planus,learn,0,0.7414,0.7144,3.2011,0.7327,6.7728
+oraltrid,OralTriD/OLP/Images/OLP-n72.jpg,Lichen planus,learn,0,0.7314,0.6331,4.7833,0.7118,3.7818
+oraltrid,OralTriD/OLP/Images/OLP-n73.jpg,Lichen planus,learn,2,0.7383,0.7168,4.2150,0.8981,5.6062
+oraltrid,OralTriD/OLP/Images/OLP-n74.jpg,Lichen planus,learn,2,0.6909,0.6396,5.6656,0.7366,3.2330
+oraltrid,OralTriD/OLP/Images/OLP-n75.jpg,Lichen planus,learn,1,0.7435,0.7013,4.1831,0.7957,3.2982
+oraltrid,OralTriD/OLP/Images/OLP-n76.jpg,Lichen planus,learn,3,0.6867,0.6217,3.9304,0.6657,5.2623
+oraltrid,OralTriD/OLP/Images/OLP-n77.jpg,Lichen planus,learn,2,0.7489,0.7044,4.2506,0.7540,4.5651
+oraltrid,OralTriD/OLP/Images/OLP-n78.jpg,Lichen planus,learn,0,0.7715,0.7416,4.5667,0.8020,5.0533
+oraltrid,OralTriD/OLP/Images/OLP-n79.jpg,Lichen planus,learn,2,0.7397,0.7332,4.3413,0.8622,5.4125
+oraltrid,OralTriD/OLP/Images/OLP-n8.jpg,Lichen planus,learn,2,0.6547,0.5867,4.8016,0.8261,3.4678
+oraltrid,OralTriD/OLP/Images/OLP-n80.jpg,Lichen planus,learn,1,0.7724,0.7212,4.4596,0.7479,5.5136
+oraltrid,OralTriD/OLP/Images/OLP-n81.jpg,Lichen planus,learn,2,0.7656,0.7249,4.8708,0.8299,3.6054
+oraltrid,OralTriD/OLP/Images/OLP-n82.jpg,Lichen planus,learn,1,0.7559,0.6473,4.6226,0.7535,4.3840
+oraltrid,OralTriD/OLP/Images/OLP-n83.jpg,Lichen planus,learn,1,0.8013,0.7633,5.4477,0.8832,3.3643
+oraltrid,OralTriD/OLP/Images/OLP-n84.jpg,Lichen planus,learn,4,0.7433,0.7385,4.0990,0.8407,4.8936
+oraltrid,OralTriD/OLP/Images/OLP-n85.jpg,Lichen planus,learn,3,0.8023,0.7254,4.2525,0.7917,5.0815
+oraltrid,OralTriD/OLP/Images/OLP-n86.jpg,Lichen planus,learn,4,0.7073,0.6433,3.6971,0.7300,7.1080
+oraltrid,OralTriD/OLP/Images/OLP-n87.jpg,Lichen planus,learn,4,0.7460,0.7133,4.4756,0.8158,3.7559
+oraltrid,OralTriD/OLP/Images/OLP-n88.jpg,Lichen planus,learn,4,0.7533,0.7130,3.7890,0.8761,4.6396
+oraltrid,OralTriD/OLP/Images/OLP-n89.jpg,Lichen planus,learn,2,0.7695,0.6769,3.8650,0.6483,3.9139
+oraltrid,OralTriD/OLP/Images/OLP-n9.jpg,Lichen planus,learn,3,0.7410,0.6890,5.1315,0.7327,6.7501
+oraltrid,OralTriD/OLP/Images/OLP-n90.jpg,Lichen planus,learn,0,0.7566,0.7078,3.5641,0.6856,3.8391
+oraltrid,OralTriD/OLP/Images/OLP-n91.jpg,Lichen planus,learn,0,0.7783,0.7419,4.8298,0.8137,3.9997
+oraltrid,OralTriD/OLP/Images/OLP-n92.jpg,Lichen planus,learn,4,0.7723,0.7288,3.6843,0.7081,5.2481
+oraltrid,OralTriD/OLP/Images/OLP-n93.jpg,Lichen planus,learn,1,0.6998,0.6848,4.1821,0.7826,7.4095
+oraltrid,OralTriD/OLP/Images/OLP-n94.jpg,Lichen planus,learn,2,0.7328,0.7096,4.8256,0.9116,3.6900
+oraltrid,OralTriD/OLP/Images/OLP-n95.jpg,Lichen planus,learn,0,0.7745,0.7140,4.1153,0.7836,4.2079
+oraltrid,OralTriD/OLP/Images/OLP-n96.jpg,Lichen planus,learn,2,0.7883,0.7636,3.6954,0.7582,3.5872
+oraltrid,OralTriD/OLP/Images/OLP-n97.jpg,Lichen planus,learn,3,0.7506,0.6795,4.9806,0.8700,4.3022
+oraltrid,OralTriD/OLP/Images/OLP-n98.jpg,Lichen planus,learn,0,0.7473,0.6662,4.6662,0.7545,3.4361
+oraltrid,OralTriD/OLP/Images/OLP-n99.jpg,Lichen planus,learn,1,0.7554,0.7342,4.3000,0.8666,2.6999
+caltech,caltech_0001,Thing,learn,1,0.0815,0.1329,,,
+caltech,caltech_0002,Thing,learn,1,0.0494,0.1104,,,
+caltech,caltech_0003,Thing,learn,1,0.0687,0.1550,,,
+caltech,caltech_0004,Thing,learn,1,0.0187,0.1007,,,
+caltech,caltech_0005,Thing,learn,1,0.0513,0.1159,,,
+caltech,caltech_0006,Thing,learn,1,0.0170,0.1079,,,
+caltech,caltech_0007,Thing,learn,1,0.0599,0.1292,,,
+caltech,caltech_0008,Thing,learn,1,0.1040,0.1629,,,
+caltech,caltech_0009,Thing,learn,1,0.0146,0.1047,,,
+caltech,caltech_0010,Thing,learn,1,0.0730,0.1463,,,
+caltech,caltech_0011,Thing,learn,1,-0.0098,0.1042,,,
+caltech,caltech_0012,Thing,learn,1,0.0722,0.1376,,,
+caltech,caltech_0013,Thing,learn,1,0.0201,0.0820,,,
+caltech,caltech_0014,Thing,learn,1,0.0703,0.1247,,,
+caltech,caltech_0015,Thing,learn,1,0.1007,0.1631,,,
+caltech,caltech_0016,Thing,learn,1,0.0565,0.1130,,,
+caltech,caltech_0017,Thing,learn,1,0.0439,0.1239,,,
+caltech,caltech_0018,Thing,learn,1,0.0096,0.0960,,,
+caltech,caltech_0019,Thing,learn,1,0.0061,0.0638,,,
+caltech,caltech_0020,Thing,learn,1,0.0055,0.0721,,,
+caltech,caltech_0021,Thing,learn,3,0.1621,0.2022,,,
+caltech,caltech_0022,Thing,learn,3,0.0845,0.1438,,,
+caltech,caltech_0023,Thing,learn,3,0.1775,0.2034,,,
+caltech,caltech_0024,Thing,learn,3,0.0436,0.0869,,,
+caltech,caltech_0025,Thing,learn,3,0.1345,0.1759,,,
+caltech,caltech_0026,Thing,learn,3,0.0928,0.1415,,,
+caltech,caltech_0027,Thing,learn,3,0.0255,0.0999,,,
+caltech,caltech_0028,Thing,learn,3,0.0181,0.0745,,,
+caltech,caltech_0029,Thing,learn,3,0.0318,0.0854,,,
+caltech,caltech_0030,Thing,learn,3,0.0710,0.1190,,,
+caltech,caltech_0031,Thing,learn,3,0.0739,0.1146,,,
+caltech,caltech_0032,Thing,learn,3,0.1247,0.1567,,,
+caltech,caltech_0033,Thing,learn,3,0.0957,0.1552,,,
+caltech,caltech_0034,Thing,learn,3,0.1355,0.1453,,,
+caltech,caltech_0035,Thing,learn,3,0.1068,0.1505,,,
+caltech,caltech_0036,Thing,learn,3,0.1262,0.1528,,,
+caltech,caltech_0037,Thing,learn,3,0.1016,0.1560,,,
+caltech,caltech_0038,Thing,learn,3,0.0992,0.1439,,,
+caltech,caltech_0039,Thing,learn,3,0.1337,0.1440,,,
+caltech,caltech_0040,Thing,learn,3,0.0507,0.1269,,,
+caltech,caltech_0041,Thing,learn,3,0.0320,0.1186,,,
+caltech,caltech_0042,Thing,learn,3,0.0281,0.0999,,,
+caltech,caltech_0043,Thing,learn,3,0.0814,0.2231,,,
+caltech,caltech_0044,Thing,learn,3,0.1254,0.1327,,,
+caltech,caltech_0045,Thing,learn,3,0.0438,0.1119,,,
+caltech,caltech_0046,Thing,learn,3,0.0558,0.1155,,,
+caltech,caltech_0047,Thing,learn,3,0.1185,0.1602,,,
+caltech,caltech_0048,Thing,learn,3,0.0428,0.0948,,,
+caltech,caltech_0049,Thing,learn,3,0.0154,0.0754,,,
+caltech,caltech_0050,Thing,learn,3,0.0310,0.1019,,,
+caltech,caltech_0051,Thing,learn,4,0.0317,0.0925,,,
+caltech,caltech_0052,Thing,learn,4,0.0103,0.0649,,,
+caltech,caltech_0053,Thing,learn,4,-0.0077,0.0522,,,
+caltech,caltech_0054,Thing,learn,4,-0.0166,0.0434,,,
+caltech,caltech_0055,Thing,learn,4,0.0495,0.0956,,,
+caltech,caltech_0056,Thing,learn,4,-0.0281,0.0201,,,
+caltech,caltech_0057,Thing,learn,4,0.0355,0.0730,,,
+caltech,caltech_0058,Thing,learn,4,0.0286,0.0696,,,
+caltech,caltech_0059,Thing,learn,4,0.0021,0.0583,,,
+caltech,caltech_0060,Thing,learn,4,0.0143,0.0591,,,
+caltech,caltech_0061,Thing,learn,3,0.0309,0.0874,,,
+caltech,caltech_0062,Thing,learn,3,0.0276,0.1108,,,
+caltech,caltech_0063,Thing,learn,3,0.0137,0.0934,,,
+caltech,caltech_0064,Thing,learn,3,-0.0112,0.0862,,,
+caltech,caltech_0065,Thing,learn,3,0.0130,0.1090,,,
+caltech,caltech_0066,Thing,learn,3,0.0018,0.0892,,,
+caltech,caltech_0067,Thing,learn,3,0.0449,0.1056,,,
+caltech,caltech_0068,Thing,learn,3,0.0382,0.1104,,,
+caltech,caltech_0069,Thing,learn,3,-0.0291,0.0643,,,
+caltech,caltech_0070,Thing,learn,3,0.0186,0.1097,,,
+caltech,caltech_0071,Thing,learn,1,-0.0475,0.0581,,,
+caltech,caltech_0072,Thing,learn,1,-0.0131,0.0899,,,
+caltech,caltech_0073,Thing,learn,1,0.0124,0.0810,,,
+caltech,caltech_0074,Thing,learn,1,0.0348,0.1133,,,
+caltech,caltech_0075,Thing,learn,1,0.0707,0.1197,,,
+caltech,caltech_0076,Thing,learn,1,0.1038,0.1348,,,
+caltech,caltech_0077,Thing,learn,1,0.0434,0.1183,,,
+caltech,caltech_0078,Thing,learn,1,0.0557,0.1224,,,
+caltech,caltech_0079,Thing,learn,1,0.0503,0.1117,,,
+caltech,caltech_0080,Thing,learn,1,0.0230,0.1163,,,
+caltech,caltech_0081,Thing,learn,0,-0.0475,0.0335,,,
+caltech,caltech_0082,Thing,learn,0,-0.0340,0.0794,,,
+caltech,caltech_0083,Thing,learn,0,0.0725,0.1253,,,
+caltech,caltech_0084,Thing,learn,0,0.0087,0.0884,,,
+caltech,caltech_0085,Thing,learn,0,-0.0087,0.0619,,,
+caltech,caltech_0086,Thing,learn,0,0.0201,0.0952,,,
+caltech,caltech_0087,Thing,learn,0,0.0068,0.1052,,,
+caltech,caltech_0088,Thing,learn,0,-0.0105,0.0698,,,
+caltech,caltech_0089,Thing,learn,0,0.0124,0.0903,,,
+caltech,caltech_0090,Thing,learn,0,-0.0317,0.0537,,,
+caltech,caltech_0091,Thing,learn,3,-0.0832,0.0534,,,
+caltech,caltech_0092,Thing,learn,3,-0.0091,0.0901,,,
+caltech,caltech_0093,Thing,learn,3,0.0238,0.1258,,,
+caltech,caltech_0094,Thing,learn,3,0.0382,0.1144,,,
+caltech,caltech_0095,Thing,learn,3,0.0472,0.1295,,,
+caltech,caltech_0096,Thing,learn,3,0.0638,0.1571,,,
+caltech,caltech_0097,Thing,learn,3,0.0281,0.0717,,,
+caltech,caltech_0098,Thing,learn,3,0.0827,0.1299,,,
+caltech,caltech_0099,Thing,learn,3,0.0838,0.0909,,,
+caltech,caltech_0100,Thing,learn,3,0.1022,0.1564,,,
+caltech,caltech_0101,Thing,learn,4,0.0235,0.0785,,,
+caltech,caltech_0102,Thing,learn,4,0.0223,0.0878,,,
+caltech,caltech_0103,Thing,learn,4,-0.0075,0.0562,,,
+caltech,caltech_0104,Thing,learn,4,0.0677,0.1030,,,
+caltech,caltech_0105,Thing,learn,4,0.0405,0.0886,,,
+caltech,caltech_0106,Thing,learn,4,0.0846,0.1004,,,
+caltech,caltech_0107,Thing,learn,4,0.0352,0.0699,,,
+caltech,caltech_0108,Thing,learn,4,-0.0021,0.0645,,,
+caltech,caltech_0109,Thing,learn,4,0.0011,0.0437,,,
+caltech,caltech_0110,Thing,learn,4,-0.0051,0.0749,,,
+caltech,caltech_0111,Thing,learn,4,0.0054,0.1078,,,
+caltech,caltech_0112,Thing,learn,4,0.0063,0.0952,,,
+caltech,caltech_0113,Thing,learn,4,-0.0174,0.0741,,,
+caltech,caltech_0114,Thing,learn,4,-0.0112,0.0991,,,
+caltech,caltech_0115,Thing,learn,4,0.0608,0.1363,,,
+caltech,caltech_0116,Thing,learn,4,-0.0162,0.0740,,,
+caltech,caltech_0117,Thing,learn,4,0.0793,0.1626,,,
+caltech,caltech_0118,Thing,learn,4,0.0600,0.1356,,,
+caltech,caltech_0119,Thing,learn,4,0.0478,0.1020,,,
+caltech,caltech_0120,Thing,learn,4,-0.0011,0.0998,,,
+caltech,caltech_0121,Thing,learn,1,0.1130,0.1751,,,
+caltech,caltech_0122,Thing,learn,1,0.0834,0.1169,,,
+caltech,caltech_0123,Thing,learn,1,0.1903,0.2671,,,
+caltech,caltech_0124,Thing,learn,1,0.1124,0.1510,,,
+caltech,caltech_0125,Thing,learn,1,0.0000,0.0423,,,
+caltech,caltech_0126,Thing,learn,1,0.1456,0.1976,,,
+caltech,caltech_0127,Thing,learn,1,0.1401,0.1451,,,
+caltech,caltech_0128,Thing,learn,1,0.0766,0.1156,,,
+caltech,caltech_0129,Thing,learn,1,0.1674,0.2032,,,
+caltech,caltech_0130,Thing,learn,1,0.1208,0.1951,,,
+caltech,caltech_0131,Thing,learn,1,0.0432,0.1258,,,
+caltech,caltech_0132,Thing,learn,1,0.1510,0.2134,,,
+caltech,caltech_0133,Thing,learn,1,0.0339,0.0896,,,
+caltech,caltech_0134,Thing,learn,1,0.0210,0.1065,,,
+caltech,caltech_0135,Thing,learn,1,0.0280,0.1056,,,
+caltech,caltech_0136,Thing,learn,1,0.0136,0.0918,,,
+caltech,caltech_0137,Thing,learn,1,0.0503,0.1098,,,
+caltech,caltech_0138,Thing,learn,1,0.2794,0.3621,,,
+caltech,caltech_0139,Thing,learn,1,0.0674,0.1443,,,
+caltech,caltech_0140,Thing,learn,1,0.0456,0.0966,,,
+caltech,caltech_0141,Thing,learn,0,0.0763,0.1271,,,
+caltech,caltech_0142,Thing,learn,0,0.1021,0.1504,,,
+caltech,caltech_0143,Thing,learn,0,-0.0083,0.0598,,,
+caltech,caltech_0144,Thing,learn,0,0.0184,0.0816,,,
+caltech,caltech_0145,Thing,learn,0,0.0038,0.0555,,,
+caltech,caltech_0146,Thing,learn,0,0.0370,0.1370,,,
+caltech,caltech_0147,Thing,learn,0,0.0631,0.1109,,,
+caltech,caltech_0148,Thing,learn,0,0.0115,0.0612,,,
+caltech,caltech_0149,Thing,learn,0,0.0278,0.0908,,,
+caltech,caltech_0150,Thing,learn,0,0.0285,0.0768,,,
+caltech,caltech_0151,Thing,learn,0,0.0147,0.0791,,,
+caltech,caltech_0152,Thing,learn,0,0.1013,0.1151,,,
+caltech,caltech_0153,Thing,learn,0,-0.0090,0.0388,,,
+caltech,caltech_0154,Thing,learn,0,0.0331,0.0756,,,
+caltech,caltech_0155,Thing,learn,0,0.0344,0.1129,,,
+caltech,caltech_0156,Thing,learn,0,-0.0216,0.0151,,,
+caltech,caltech_0157,Thing,learn,0,0.0250,0.0937,,,
+caltech,caltech_0158,Thing,learn,0,0.0142,0.0528,,,
+caltech,caltech_0159,Thing,learn,0,0.0434,0.0816,,,
+caltech,caltech_0160,Thing,learn,0,0.0235,0.0764,,,
+caltech,caltech_0161,Thing,learn,2,0.0416,0.1204,,,
+caltech,caltech_0162,Thing,learn,2,-0.0555,0.0579,,,
+caltech,caltech_0163,Thing,learn,2,0.0802,0.1137,,,
+caltech,caltech_0164,Thing,learn,2,0.0616,0.1188,,,
+caltech,caltech_0165,Thing,learn,2,0.0295,0.0874,,,
+caltech,caltech_0166,Thing,learn,2,0.0129,0.0743,,,
+caltech,caltech_0167,Thing,learn,2,-0.0196,0.0774,,,
+caltech,caltech_0168,Thing,learn,2,-0.0072,0.0855,,,
+caltech,caltech_0169,Thing,learn,2,-0.0136,0.0583,,,
+caltech,caltech_0170,Thing,learn,2,-0.0400,0.0449,,,
+caltech,caltech_0171,Thing,learn,2,0.0689,0.1226,,,
+caltech,caltech_0172,Thing,learn,2,0.0811,0.1360,,,
+caltech,caltech_0173,Thing,learn,2,0.0699,0.1114,,,
+caltech,caltech_0174,Thing,learn,2,0.0695,0.1197,,,
+caltech,caltech_0175,Thing,learn,2,0.0284,0.1039,,,
+caltech,caltech_0176,Thing,learn,2,0.1033,0.1359,,,
+caltech,caltech_0177,Thing,learn,2,0.0722,0.1127,,,
+caltech,caltech_0178,Thing,learn,2,0.0872,0.1223,,,
+caltech,caltech_0179,Thing,learn,2,0.0692,0.1126,,,
+caltech,caltech_0180,Thing,learn,2,0.0428,0.0938,,,
+caltech,caltech_0181,Thing,learn,1,-0.0704,0.1073,,,
+caltech,caltech_0182,Thing,learn,1,-0.0576,0.0967,,,
+caltech,caltech_0183,Thing,learn,1,0.0104,0.1205,,,
+caltech,caltech_0184,Thing,learn,1,0.0512,0.1387,,,
+caltech,caltech_0185,Thing,learn,1,-0.0663,0.0784,,,
+caltech,caltech_0186,Thing,learn,1,-0.0194,0.1006,,,
+caltech,caltech_0187,Thing,learn,1,-0.0291,0.0980,,,
+caltech,caltech_0188,Thing,learn,1,-0.0414,0.1223,,,
+caltech,caltech_0189,Thing,learn,1,-0.0326,0.1251,,,
+caltech,caltech_0190,Thing,learn,1,-0.0670,0.1058,,,
+caltech,caltech_0191,Thing,learn,1,-0.0251,0.0180,,,
+caltech,caltech_0192,Thing,learn,1,-0.0024,0.0549,,,
+caltech,caltech_0193,Thing,learn,1,0.0564,0.0938,,,
+caltech,caltech_0194,Thing,learn,1,0.0178,0.0579,,,
+caltech,caltech_0195,Thing,learn,1,0.0166,0.0602,,,
+caltech,caltech_0196,Thing,learn,1,0.0290,0.0741,,,
+caltech,caltech_0197,Thing,learn,1,0.0055,0.0344,,,
+caltech,caltech_0198,Thing,learn,1,-0.0470,0.0094,,,
+caltech,caltech_0199,Thing,learn,1,0.0159,0.0465,,,
+caltech,caltech_0200,Thing,learn,1,-0.0344,0.0350,,,
+caltech,caltech_0201,Thing,learn,4,-0.0032,0.0480,,,
+caltech,caltech_0202,Thing,learn,4,0.0371,0.0919,,,
+caltech,caltech_0203,Thing,learn,4,0.0231,0.0884,,,
+caltech,caltech_0204,Thing,learn,4,0.0236,0.1033,,,
+caltech,caltech_0205,Thing,learn,4,0.0665,0.1211,,,
+caltech,caltech_0206,Thing,learn,4,0.1501,0.1634,,,
+caltech,caltech_0207,Thing,learn,4,0.0798,0.1230,,,
+caltech,caltech_0208,Thing,learn,4,0.0380,0.0776,,,
+caltech,caltech_0209,Thing,learn,4,0.0361,0.1086,,,
+caltech,caltech_0210,Thing,learn,4,0.1621,0.1792,,,
+caltech,caltech_0211,Thing,learn,2,0.0836,0.1732,,,
+caltech,caltech_0212,Thing,learn,2,0.0257,0.1131,,,
+caltech,caltech_0213,Thing,learn,2,-0.0689,0.0438,,,
+caltech,caltech_0214,Thing,learn,2,0.0677,0.1433,,,
+caltech,caltech_0215,Thing,learn,2,0.0256,0.1333,,,
+caltech,caltech_0216,Thing,learn,2,-0.0492,0.0777,,,
+caltech,caltech_0217,Thing,learn,2,-0.0526,0.0530,,,
+caltech,caltech_0218,Thing,learn,2,-0.0549,0.0545,,,
+caltech,caltech_0219,Thing,learn,2,-0.0729,0.0485,,,
+caltech,caltech_0220,Thing,learn,2,0.0224,0.0966,,,
+caltech,caltech_0221,Thing,learn,4,-0.0157,0.0914,,,
+caltech,caltech_0222,Thing,learn,4,-0.0593,0.0400,,,
+caltech,caltech_0223,Thing,learn,4,-0.0541,0.0592,,,
+caltech,caltech_0224,Thing,learn,4,-0.0431,0.0632,,,
+caltech,caltech_0225,Thing,learn,4,-0.0478,0.0547,,,
+caltech,caltech_0226,Thing,learn,4,-0.0434,0.0603,,,
+caltech,caltech_0227,Thing,learn,4,-0.0382,0.0640,,,
+caltech,caltech_0228,Thing,learn,4,-0.0302,0.0656,,,
+caltech,caltech_0229,Thing,learn,4,-0.0561,0.0606,,,
+caltech,caltech_0230,Thing,learn,4,-0.0696,0.0448,,,
+caltech,caltech_0231,Thing,learn,4,0.0595,0.1174,,,
+caltech,caltech_0232,Thing,learn,4,0.0257,0.0816,,,
+caltech,caltech_0233,Thing,learn,4,0.0294,0.0910,,,
+caltech,caltech_0234,Thing,learn,4,-0.0092,0.0433,,,
+caltech,caltech_0235,Thing,learn,4,0.1047,0.1553,,,
+caltech,caltech_0236,Thing,learn,4,0.0285,0.0874,,,
+caltech,caltech_0237,Thing,learn,4,0.0013,0.0754,,,
+caltech,caltech_0238,Thing,learn,4,0.0269,0.0591,,,
+caltech,caltech_0239,Thing,learn,4,0.0154,0.0840,,,
+caltech,caltech_0240,Thing,learn,4,0.0052,0.0961,,,
+caltech,caltech_0241,Thing,learn,1,-0.0049,0.0909,,,
+caltech,caltech_0242,Thing,learn,1,0.0056,0.0730,,,
+caltech,caltech_0243,Thing,learn,1,-0.0161,0.0613,,,
+caltech,caltech_0244,Thing,learn,1,0.0185,0.0576,,,
+caltech,caltech_0245,Thing,learn,1,0.0253,0.0682,,,
+caltech,caltech_0246,Thing,learn,1,-0.0256,0.0500,,,
+caltech,caltech_0247,Thing,learn,1,0.0224,0.0691,,,
+caltech,caltech_0248,Thing,learn,1,-0.0155,0.0506,,,
+caltech,caltech_0249,Thing,learn,1,0.0123,0.0620,,,
+caltech,caltech_0250,Thing,learn,1,-0.0354,0.0287,,,
+caltech,caltech_0251,Thing,learn,1,0.0920,0.1335,,,
+caltech,caltech_0252,Thing,learn,1,0.0453,0.0919,,,
+caltech,caltech_0253,Thing,learn,1,0.0598,0.0692,,,
+caltech,caltech_0254,Thing,learn,1,0.0243,0.0925,,,
+caltech,caltech_0255,Thing,learn,1,0.0225,0.0746,,,
+caltech,caltech_0256,Thing,learn,1,0.0301,0.0913,,,
+caltech,caltech_0257,Thing,learn,1,0.0665,0.0971,,,
+caltech,caltech_0258,Thing,learn,1,0.0809,0.0978,,,
+caltech,caltech_0259,Thing,learn,1,0.0401,0.1138,,,
+caltech,caltech_0260,Thing,learn,1,0.0665,0.1128,,,
+caltech,caltech_0261,Thing,learn,4,-0.0350,0.0764,,,
+caltech,caltech_0262,Thing,learn,4,-0.0232,0.0835,,,
+caltech,caltech_0263,Thing,learn,4,-0.0524,0.0658,,,
+caltech,caltech_0264,Thing,learn,4,-0.0373,0.0707,,,
+caltech,caltech_0265,Thing,learn,4,0.0341,0.1120,,,
+caltech,caltech_0266,Thing,learn,4,-0.0203,0.0983,,,
+caltech,caltech_0267,Thing,learn,4,-0.0130,0.1066,,,
+caltech,caltech_0268,Thing,learn,4,0.0236,0.1086,,,
+caltech,caltech_0269,Thing,learn,4,-0.0133,0.0899,,,
+caltech,caltech_0270,Thing,learn,4,-0.0028,0.1203,,,
+caltech,caltech_0271,Thing,learn,3,0.0202,0.0891,,,
+caltech,caltech_0272,Thing,learn,3,0.0683,0.1482,,,
+caltech,caltech_0273,Thing,learn,3,0.0115,0.0912,,,
+caltech,caltech_0274,Thing,learn,3,0.1116,0.1083,,,
+caltech,caltech_0275,Thing,learn,3,0.0795,0.1477,,,
+caltech,caltech_0276,Thing,learn,3,0.0821,0.1124,,,
+caltech,caltech_0277,Thing,learn,3,0.0860,0.1374,,,
+caltech,caltech_0278,Thing,learn,3,0.0340,0.0628,,,
+caltech,caltech_0279,Thing,learn,3,0.0945,0.1430,,,
+caltech,caltech_0280,Thing,learn,3,0.0968,0.1306,,,
+caltech,caltech_0281,Thing,learn,1,0.0055,0.0696,,,
+caltech,caltech_0282,Thing,learn,1,-0.0379,0.0781,,,
+caltech,caltech_0283,Thing,learn,1,-0.0239,0.0886,,,
+caltech,caltech_0284,Thing,learn,1,0.0084,0.1006,,,
+caltech,caltech_0285,Thing,learn,1,-0.0088,0.0607,,,
+caltech,caltech_0286,Thing,learn,1,0.0050,0.0697,,,
+caltech,caltech_0287,Thing,learn,1,-0.0282,0.0591,,,
+caltech,caltech_0288,Thing,learn,1,-0.0795,0.0456,,,
+caltech,caltech_0289,Thing,learn,1,-0.0465,0.0474,,,
+caltech,caltech_0290,Thing,learn,1,0.0187,0.0849,,,
+caltech,caltech_0291,Thing,learn,3,0.1014,0.1198,,,
+caltech,caltech_0292,Thing,learn,3,0.0379,0.1022,,,
+caltech,caltech_0293,Thing,learn,3,0.0978,0.1318,,,
+caltech,caltech_0294,Thing,learn,3,0.0799,0.1188,,,
+caltech,caltech_0295,Thing,learn,3,-0.0029,0.0662,,,
+caltech,caltech_0296,Thing,learn,3,0.0585,0.1195,,,
+caltech,caltech_0297,Thing,learn,3,0.0048,0.0441,,,
+caltech,caltech_0298,Thing,learn,3,0.1201,0.1451,,,
+caltech,caltech_0299,Thing,learn,3,0.0690,0.1080,,,
+caltech,caltech_0300,Thing,learn,3,0.1079,0.1460,,,
+caltech,caltech_0301,Thing,learn,2,0.0418,0.0924,,,
+caltech,caltech_0302,Thing,learn,2,0.1177,0.1500,,,
+caltech,caltech_0303,Thing,learn,2,0.0502,0.0604,,,
+caltech,caltech_0304,Thing,learn,2,0.0333,0.0737,,,
+caltech,caltech_0305,Thing,learn,2,0.0344,0.0424,,,
+caltech,caltech_0306,Thing,learn,2,0.0810,0.1125,,,
+caltech,caltech_0307,Thing,learn,2,0.0863,0.1960,,,
+caltech,caltech_0308,Thing,learn,2,-0.0129,0.0691,,,
+caltech,caltech_0309,Thing,learn,2,0.0317,0.0737,,,
+caltech,caltech_0310,Thing,learn,2,0.0650,0.0979,,,
+caltech,caltech_0311,Thing,learn,4,0.0535,0.1066,,,
+caltech,caltech_0312,Thing,learn,4,-0.0077,0.0829,,,
+caltech,caltech_0313,Thing,learn,4,-0.0067,0.0742,,,
+caltech,caltech_0314,Thing,learn,4,0.0360,0.0838,,,
+caltech,caltech_0315,Thing,learn,4,0.0825,0.1231,,,
+caltech,caltech_0316,Thing,learn,4,0.0493,0.1109,,,
+caltech,caltech_0317,Thing,learn,4,-0.0044,0.0449,,,
+caltech,caltech_0318,Thing,learn,4,0.0398,0.0924,,,
+caltech,caltech_0319,Thing,learn,4,0.0691,0.1153,,,
+caltech,caltech_0320,Thing,learn,4,0.1113,0.1796,,,
+caltech,caltech_0321,Thing,learn,1,0.0430,0.0846,,,
+caltech,caltech_0322,Thing,learn,1,0.0752,0.1197,,,
+caltech,caltech_0323,Thing,learn,1,0.0788,0.1357,,,
+caltech,caltech_0324,Thing,learn,1,0.0591,0.1126,,,
+caltech,caltech_0325,Thing,learn,1,0.1141,0.1784,,,
+caltech,caltech_0326,Thing,learn,1,0.0495,0.0889,,,
+caltech,caltech_0327,Thing,learn,1,0.0826,0.1307,,,
+caltech,caltech_0328,Thing,learn,1,0.1018,0.1546,,,
+caltech,caltech_0329,Thing,learn,1,0.0529,0.0977,,,
+caltech,caltech_0330,Thing,learn,1,0.0955,0.1664,,,
+caltech,caltech_0331,Thing,learn,4,-0.0285,0.0792,,,
+caltech,caltech_0332,Thing,learn,4,-0.0421,0.0477,,,
+caltech,caltech_0333,Thing,learn,4,-0.0322,0.0568,,,
+caltech,caltech_0334,Thing,learn,4,-0.0735,0.0257,,,
+caltech,caltech_0335,Thing,learn,4,0.0107,0.0806,,,
+caltech,caltech_0336,Thing,learn,4,-0.0579,0.0565,,,
+caltech,caltech_0337,Thing,learn,4,-0.0388,0.0598,,,
+caltech,caltech_0338,Thing,learn,4,-0.0237,0.0766,,,
+caltech,caltech_0339,Thing,learn,4,-0.0293,0.0674,,,
+caltech,caltech_0340,Thing,learn,4,-0.0500,0.0495,,,
+caltech,caltech_0341,Thing,learn,4,0.0290,0.0718,,,
+caltech,caltech_0342,Thing,learn,4,-0.0085,0.0500,,,
+caltech,caltech_0343,Thing,learn,4,0.0053,0.0442,,,
+caltech,caltech_0344,Thing,learn,4,0.0505,0.0986,,,
+caltech,caltech_0345,Thing,learn,4,0.0993,0.1359,,,
+caltech,caltech_0346,Thing,learn,4,0.1359,0.1559,,,
+caltech,caltech_0347,Thing,learn,4,0.0467,0.1205,,,
+caltech,caltech_0348,Thing,learn,4,0.0409,0.0805,,,
+caltech,caltech_0349,Thing,learn,4,0.0394,0.1059,,,
+caltech,caltech_0350,Thing,learn,4,0.0816,0.1535,,,
+caltech,caltech_0351,Thing,learn,0,0.0822,0.1061,,,
+caltech,caltech_0352,Thing,learn,0,0.2213,0.2857,,,
+caltech,caltech_0353,Thing,learn,0,0.1651,0.1651,,,
+caltech,caltech_0354,Thing,learn,0,0.1357,0.1641,,,
+caltech,caltech_0355,Thing,learn,0,0.0694,0.1330,,,
+caltech,caltech_0356,Thing,learn,0,-0.0030,0.0675,,,
+caltech,caltech_0357,Thing,learn,0,0.0354,0.1207,,,
+caltech,caltech_0358,Thing,learn,0,0.1433,0.1515,,,
+caltech,caltech_0359,Thing,learn,0,0.1567,0.1567,,,
+caltech,caltech_0360,Thing,learn,0,0.1427,0.1427,,,
+caltech,caltech_0361,Thing,learn,0,0.0449,0.0835,,,
+caltech,caltech_0362,Thing,learn,0,0.0691,0.1314,,,
+caltech,caltech_0363,Thing,learn,0,0.0160,0.0652,,,
+caltech,caltech_0364,Thing,learn,0,-0.0203,0.0652,,,
+caltech,caltech_0365,Thing,learn,0,0.0302,0.0767,,,
+caltech,caltech_0366,Thing,learn,0,0.0631,0.1024,,,
+caltech,caltech_0367,Thing,learn,0,0.0446,0.1736,,,
+caltech,caltech_0368,Thing,learn,0,0.0524,0.1024,,,
+caltech,caltech_0369,Thing,learn,0,-0.0283,0.0594,,,
+caltech,caltech_0370,Thing,learn,0,0.0168,0.0863,,,
+caltech,caltech_0371,Thing,learn,2,0.0545,0.1344,,,
+caltech,caltech_0372,Thing,learn,2,0.0193,0.0854,,,
+caltech,caltech_0373,Thing,learn,2,-0.0059,0.0811,,,
+caltech,caltech_0374,Thing,learn,2,0.0337,0.1149,,,
+caltech,caltech_0375,Thing,learn,2,0.0559,0.1269,,,
+caltech,caltech_0376,Thing,learn,2,-0.0202,0.0626,,,
+caltech,caltech_0377,Thing,learn,2,0.0424,0.0969,,,
+caltech,caltech_0378,Thing,learn,2,0.0463,0.0975,,,
+caltech,caltech_0379,Thing,learn,2,0.0333,0.0918,,,
+caltech,caltech_0380,Thing,learn,2,0.0407,0.1090,,,
+caltech,caltech_0381,Thing,learn,0,-0.0119,0.1054,,,
+caltech,caltech_0382,Thing,learn,0,-0.0428,0.0845,,,
+caltech,caltech_0383,Thing,learn,0,-0.0386,0.0807,,,
+caltech,caltech_0384,Thing,learn,0,-0.0060,0.1093,,,
+caltech,caltech_0385,Thing,learn,0,-0.0183,0.0699,,,
+caltech,caltech_0386,Thing,learn,0,-0.0322,0.0800,,,
+caltech,caltech_0387,Thing,learn,0,-0.0495,0.0553,,,
+caltech,caltech_0388,Thing,learn,0,-0.0200,0.0970,,,
+caltech,caltech_0389,Thing,learn,0,0.0201,0.1176,,,
+caltech,caltech_0390,Thing,learn,0,-0.0557,0.0957,,,
+caltech,caltech_0391,Thing,learn,1,0.1032,0.1450,,,
+caltech,caltech_0392,Thing,learn,1,0.0687,0.1203,,,
+caltech,caltech_0393,Thing,learn,1,0.0964,0.1391,,,
+caltech,caltech_0394,Thing,learn,1,0.1448,0.1577,,,
+caltech,caltech_0395,Thing,learn,1,0.1150,0.1859,,,
+caltech,caltech_0396,Thing,learn,1,0.1004,0.1530,,,
+caltech,caltech_0397,Thing,learn,1,0.0413,0.1329,,,
+caltech,caltech_0398,Thing,learn,1,0.1121,0.1519,,,
+caltech,caltech_0399,Thing,learn,1,0.1084,0.1462,,,
+caltech,caltech_0400,Thing,learn,1,0.1117,0.1379,,,
+caltech,caltech_0401,Thing,learn,2,0.2219,0.2622,,,
+caltech,caltech_0402,Thing,learn,2,0.0496,0.1177,,,
+caltech,caltech_0403,Thing,learn,2,0.0474,0.1058,,,
+caltech,caltech_0404,Thing,learn,2,0.1634,0.2009,,,
+caltech,caltech_0405,Thing,learn,2,0.0819,0.1483,,,
+caltech,caltech_0406,Thing,learn,2,0.1252,0.2049,,,
+caltech,caltech_0407,Thing,learn,2,0.0443,0.1375,,,
+caltech,caltech_0408,Thing,learn,2,0.1176,0.1745,,,
+caltech,caltech_0409,Thing,learn,2,0.1700,0.2216,,,
+caltech,caltech_0410,Thing,learn,2,0.0863,0.1635,,,
+caltech,caltech_0411,Thing,learn,4,0.0725,0.1133,,,
+caltech,caltech_0412,Thing,learn,4,0.0348,0.0916,,,
+caltech,caltech_0413,Thing,learn,4,-0.0140,0.0806,,,
+caltech,caltech_0414,Thing,learn,4,0.0538,0.1116,,,
+caltech,caltech_0415,Thing,learn,4,-0.0360,0.0519,,,
+caltech,caltech_0416,Thing,learn,4,0.0145,0.0881,,,
+caltech,caltech_0417,Thing,learn,4,0.0588,0.0909,,,
+caltech,caltech_0418,Thing,learn,4,0.1230,0.1495,,,
+caltech,caltech_0419,Thing,learn,4,0.0467,0.0873,,,
+caltech,caltech_0420,Thing,learn,4,0.0439,0.0762,,,
+caltech,caltech_0421,Thing,learn,4,0.0614,0.1353,,,
+caltech,caltech_0422,Thing,learn,4,0.0326,0.1118,,,
+caltech,caltech_0423,Thing,learn,4,0.0181,0.0871,,,
+caltech,caltech_0424,Thing,learn,4,0.0707,0.1614,,,
+caltech,caltech_0425,Thing,learn,4,0.0913,0.1676,,,
+caltech,caltech_0426,Thing,learn,4,0.1064,0.1420,,,
+caltech,caltech_0427,Thing,learn,4,0.1390,0.1888,,,
+caltech,caltech_0428,Thing,learn,4,0.1133,0.1300,,,
+caltech,caltech_0429,Thing,learn,4,0.0402,0.0609,,,
+caltech,caltech_0430,Thing,learn,4,-0.0014,0.0741,,,
+caltech,caltech_0431,Thing,learn,0,0.0515,0.0872,,,
+caltech,caltech_0432,Thing,learn,0,-0.0370,0.0727,,,
+caltech,caltech_0433,Thing,learn,0,-0.0327,0.0710,,,
+caltech,caltech_0434,Thing,learn,0,-0.0347,0.0734,,,
+caltech,caltech_0435,Thing,learn,0,-0.0213,0.0421,,,
+caltech,caltech_0436,Thing,learn,0,0.1174,0.1390,,,
+caltech,caltech_0437,Thing,learn,0,0.0303,0.0724,,,
+caltech,caltech_0438,Thing,learn,0,0.0440,0.0830,,,
+caltech,caltech_0439,Thing,learn,0,-0.0015,0.0599,,,
+caltech,caltech_0440,Thing,learn,0,0.0450,0.0698,,,
+caltech,caltech_0441,Thing,learn,4,0.0209,0.0800,,,
+caltech,caltech_0442,Thing,learn,4,0.0558,0.1177,,,
+caltech,caltech_0443,Thing,learn,4,0.0076,0.0643,,,
+caltech,caltech_0444,Thing,learn,4,0.0301,0.1016,,,
+caltech,caltech_0445,Thing,learn,4,0.0186,0.0854,,,
+caltech,caltech_0446,Thing,learn,4,0.0191,0.0864,,,
+caltech,caltech_0447,Thing,learn,4,0.0660,0.1270,,,
+caltech,caltech_0448,Thing,learn,4,0.0339,0.0838,,,
+caltech,caltech_0449,Thing,learn,4,0.0206,0.0875,,,
+caltech,caltech_0450,Thing,learn,4,0.0059,0.0655,,,
+caltech,caltech_0451,Thing,learn,0,0.0862,0.1500,,,
+caltech,caltech_0452,Thing,learn,0,0.0471,0.0962,,,
+caltech,caltech_0453,Thing,learn,0,0.0670,0.1380,,,
+caltech,caltech_0454,Thing,learn,0,0.1155,0.1655,,,
+caltech,caltech_0455,Thing,learn,0,0.1309,0.1905,,,
+caltech,caltech_0456,Thing,learn,0,0.0642,0.1329,,,
+caltech,caltech_0457,Thing,learn,0,0.0836,0.1376,,,
+caltech,caltech_0458,Thing,learn,0,0.1496,0.2090,,,
+caltech,caltech_0459,Thing,learn,0,0.0048,0.0832,,,
+caltech,caltech_0460,Thing,learn,0,0.1908,0.2305,,,
+caltech,caltech_0461,Thing,learn,3,0.0395,0.1102,,,
+caltech,caltech_0462,Thing,learn,3,0.0444,0.0925,,,
+caltech,caltech_0463,Thing,learn,3,0.0541,0.1072,,,
+caltech,caltech_0464,Thing,learn,3,0.0524,0.0877,,,
+caltech,caltech_0465,Thing,learn,3,0.0205,0.0605,,,
+caltech,caltech_0466,Thing,learn,3,0.0414,0.0819,,,
+caltech,caltech_0467,Thing,learn,3,0.0574,0.1029,,,
+caltech,caltech_0468,Thing,learn,3,-0.0139,0.0424,,,
+caltech,caltech_0469,Thing,learn,3,0.0498,0.1124,,,
+caltech,caltech_0470,Thing,learn,3,0.0721,0.1153,,,
+caltech,caltech_0471,Thing,learn,4,0.0400,0.1224,,,
+caltech,caltech_0472,Thing,learn,4,0.0749,0.1204,,,
+caltech,caltech_0473,Thing,learn,4,0.0074,0.0747,,,
+caltech,caltech_0474,Thing,learn,4,0.0534,0.1231,,,
+caltech,caltech_0475,Thing,learn,4,0.0301,0.1082,,,
+caltech,caltech_0476,Thing,learn,4,0.0012,0.0599,,,
+caltech,caltech_0477,Thing,learn,4,0.0404,0.0838,,,
+caltech,caltech_0478,Thing,learn,4,0.0197,0.0812,,,
+caltech,caltech_0479,Thing,learn,4,0.0081,0.0819,,,
+caltech,caltech_0480,Thing,learn,4,-0.0154,0.0921,,,
+caltech,caltech_0481,Thing,learn,4,0.0192,0.0775,,,
+caltech,caltech_0482,Thing,learn,4,-0.0086,0.0513,,,
+caltech,caltech_0483,Thing,learn,4,0.0879,0.1213,,,
+caltech,caltech_0484,Thing,learn,4,0.0173,0.0473,,,
+caltech,caltech_0485,Thing,learn,4,0.0702,0.1275,,,
+caltech,caltech_0486,Thing,learn,4,0.0369,0.0939,,,
+caltech,caltech_0487,Thing,learn,4,0.0961,0.1563,,,
+caltech,caltech_0488,Thing,learn,4,0.0277,0.0567,,,
+caltech,caltech_0489,Thing,learn,4,0.0503,0.0723,,,
+caltech,caltech_0490,Thing,learn,4,-0.0089,0.0540,,,
+caltech,caltech_0491,Thing,learn,1,0.2277,0.2773,,,
+caltech,caltech_0492,Thing,learn,1,0.0772,0.1362,,,
+caltech,caltech_0493,Thing,learn,1,0.0562,0.1373,,,
+caltech,caltech_0494,Thing,learn,1,0.0758,0.1233,,,
+caltech,caltech_0495,Thing,learn,1,0.1128,0.1783,,,
+caltech,caltech_0496,Thing,learn,1,0.0799,0.1266,,,
+caltech,caltech_0497,Thing,learn,1,-0.0089,0.0792,,,
+caltech,caltech_0498,Thing,learn,1,-0.0024,0.1393,,,
+caltech,caltech_0499,Thing,learn,1,0.0099,0.0851,,,
+caltech,caltech_0500,Thing,learn,1,-0.0485,0.0723,,,
+code,code_0001,Healthy,learn,0,0.6150,0.5165,6.1600,0.8290,2.6686
+code,code_0002,Healthy,learn,3,0.7820,0.7475,5.3076,0.6837,1.6266
+code,code_0003,Healthy,learn,3,0.7714,0.7605,5.2668,0.8215,1.2345
+code,code_0004,Healthy,learn,2,0.8434,0.7982,4.7351,0.7371,0.1048
+code,code_0005,Healthy,learn,2,0.7289,0.6982,4.7597,0.7158,0.7632
+code,code_0006,Healthy,learn,4,0.8516,0.7989,4.7080,0.9293,0.7294
+code,code_0007,Healthy,learn,0,0.8125,0.7752,5.1137,0.8648,1.0327
+code,code_0008,Healthy,learn,3,0.6154,0.5693,5.3812,0.7082,3.3629
+code,code_0009,Healthy,learn,1,0.8360,0.7948,4.4857,0.8730,0.1719
+code,code_0010,Healthy,learn,0,0.7096,0.6723,7.1132,0.8863,-0.1177
+code,code_0011,Healthy,learn,2,0.7899,0.7304,5.9667,0.9339,0.6914
+code,code_0012,Healthy,learn,4,0.7833,0.7608,6.2505,0.9310,1.1071
+code,code_0013,Healthy,learn,3,0.6910,0.6120,6.7192,0.7573,-0.0012
+code,code_0014,Healthy,learn,3,0.8113,0.7925,7.2561,1.1098,1.0091
+code,code_0015,Healthy,learn,3,0.7654,0.7467,4.5814,0.7348,0.5387
+code,code_0016,Healthy,learn,3,0.7338,0.6806,5.0683,0.8723,0.9232
+code,code_0017,Healthy,learn,2,0.8052,0.7339,5.1829,1.0141,0.3121
+code,code_0018,Healthy,learn,0,0.7873,0.7556,5.1171,0.8009,1.4866
+code,code_0019,Healthy,learn,4,0.8123,0.7668,5.6833,0.8973,1.6756
+code,code_0020,Healthy,learn,2,0.8167,0.7656,5.5493,0.9243,0.5825
+code,code_0021,Healthy,learn,2,0.8013,0.7314,5.7765,0.7137,-0.5478
+code,code_0022,Healthy,learn,1,0.6943,0.6425,5.5502,0.7561,2.5138
+code,code_0023,Healthy,learn,0,0.7785,0.7450,5.9500,0.8929,0.4089
+code,code_0024,Healthy,learn,4,0.7445,0.6867,6.6164,0.7365,1.5744
+code,code_0025,Healthy,learn,3,0.6970,0.6002,5.4224,1.0079,0.2740
+code,code_0026,Healthy,learn,3,0.8287,0.7997,4.7375,0.9463,1.3635
+code,code_0027,Healthy,learn,2,0.8207,0.7647,5.3067,1.0055,0.0987
+code,code_0028,Healthy,learn,4,0.7750,0.7301,5.1021,0.8437,1.9221
+code,code_0029,Healthy,learn,2,0.7847,0.7346,4.9173,0.7677,-0.3394
+code,code_0030,Healthy,learn,2,0.7387,0.6929,7.2439,0.8244,0.1136
+code,code_0031,Healthy,learn,2,0.8342,0.7943,5.4838,1.0232,1.1715
+code,code_0032,Healthy,learn,1,0.8244,0.7831,5.2943,1.0003,0.9389
+code,code_0033,Healthy,learn,0,0.7641,0.7341,5.4260,0.9426,2.5477
+code,code_0034,Healthy,learn,2,0.8157,0.7723,5.9305,0.9372,0.7500
+code,code_0035,Healthy,learn,4,0.7590,0.6620,5.4283,0.8437,0.7104
+code,code_0036,Healthy,learn,0,0.8482,0.8182,5.0086,0.8830,0.8758
+code,code_0037,Healthy,learn,4,0.7457,0.6746,5.2461,0.7282,0.8340
+code,code_0038,Healthy,learn,4,0.8120,0.8072,5.9784,0.8584,0.7275
+code,code_0039,Healthy,learn,1,0.7399,0.7143,5.6602,0.9958,0.7562
+code,code_0040,Healthy,learn,3,0.7842,0.7724,5.4311,0.9094,1.0567
+code,code_0041,Healthy,learn,0,0.7519,0.7366,4.3049,0.7176,-0.6777
+code,code_0042,Healthy,learn,3,0.7541,0.6921,5.2851,0.8141,0.7949
+code,code_0043,Healthy,learn,3,0.7156,0.6414,5.1147,0.8066,0.3204
+code,code_0044,Healthy,learn,1,0.7836,0.7389,4.4957,0.6836,-0.0418
+code,code_0045,Healthy,learn,0,0.8151,0.7627,4.7810,0.9634,0.4576
+code,code_0046,Healthy,learn,4,0.7899,0.7722,4.8048,0.8008,0.7807
+code,code_0047,Healthy,learn,2,0.7061,0.6942,5.6565,0.7692,0.5254
+code,code_0048,Healthy,learn,4,0.8188,0.7510,6.7506,1.0569,0.3590
+code,code_0049,Healthy,learn,3,0.7478,0.7072,5.3035,0.8143,1.1286
+code,code_0050,Healthy,learn,3,0.7692,0.7465,5.3637,0.8256,0.7309
+code,code_0051,Healthy,learn,3,0.7472,0.7158,6.3628,0.7136,1.0897
+code,code_0052,Healthy,learn,0,0.8165,0.7686,5.6205,1.0739,1.3187
+code,code_0053,Healthy,learn,1,0.7273,0.6963,5.4793,0.7408,1.2575
+code,code_0054,Healthy,learn,2,0.7405,0.6870,5.1218,0.8754,2.7995
+code,code_0055,Healthy,learn,2,0.7121,0.6504,5.6900,0.6843,0.5074
+code,code_0056,Healthy,learn,0,0.8236,0.7917,4.9859,1.0863,0.7410
+code,code_0057,Healthy,learn,2,0.7619,0.6893,7.0768,0.8658,-0.4330
+code,code_0058,Healthy,learn,0,0.8266,0.7694,5.4785,1.0722,0.2459
+code,code_0059,Healthy,learn,3,0.8040,0.7799,5.4405,0.8780,0.9523
+code,code_0060,Healthy,learn,3,0.7882,0.7645,5.9675,0.9593,1.1560
+code,code_0061,Healthy,learn,4,0.7852,0.7288,4.8455,0.9782,0.7990
+code,code_0062,Healthy,learn,3,0.8094,0.7802,5.5481,0.9991,1.3209
+code,code_0063,Healthy,learn,1,0.7018,0.6716,6.1756,0.8079,1.0053
+code,code_0064,Healthy,learn,4,0.7576,0.7379,6.0142,0.9627,0.3815
+code,code_0065,Healthy,learn,2,0.7315,0.6983,6.2274,0.7705,-0.1955
+code,code_0066,Healthy,learn,1,0.7161,0.6888,4.0026,0.7103,0.0118
+code,code_0067,Healthy,learn,4,0.6688,0.6386,5.6286,0.7200,0.7427
+code,code_0068,Healthy,learn,1,0.7722,0.7407,4.4201,0.5474,-0.2870
+code,code_0069,Healthy,learn,0,0.8143,0.7474,5.9385,0.9397,1.6555
+code,code_0070,Healthy,learn,2,0.7859,0.7461,4.7066,0.6108,0.6440
+code,code_0071,Healthy,learn,3,0.6906,0.6261,5.0616,0.8824,0.2853
+code,code_0072,Healthy,learn,0,0.7742,0.7742,5.3217,0.8807,1.1880
+code,code_0073,Healthy,learn,2,0.8088,0.7759,5.4378,0.7786,0.1057
+code,code_0074,Healthy,learn,0,0.8236,0.7942,5.6085,0.9823,1.7780
+code,code_0075,Healthy,learn,3,0.8639,0.6448,6.1610,0.7610,0.5845
+code,code_0076,Healthy,learn,2,0.8639,0.6448,6.1610,0.7610,0.6277
+code,code_0077,Healthy,learn,1,0.7394,0.7136,6.7359,0.8424,0.1445
+code,code_0078,Healthy,learn,1,0.8287,0.7959,5.1360,0.9853,0.9082
+code,code_0079,Healthy,learn,2,0.7333,0.7052,4.9666,0.8715,2.1478
+code,code_0080,Healthy,learn,3,0.8297,0.7925,5.0496,1.0134,1.2819
+code,code_0081,Healthy,learn,4,0.7349,0.7069,6.0682,0.7797,0.9349
+code,code_0082,Healthy,learn,2,0.7873,0.7210,5.2565,1.0350,2.1775
+code,code_0083,Healthy,learn,0,0.8001,0.7641,5.3686,0.7882,-0.0372
+code,code_0084,Healthy,learn,4,0.7722,0.6799,5.8757,1.0552,0.7341
+code,code_0085,Healthy,learn,3,0.8292,0.7774,4.7513,0.9789,0.5830
+code,code_0086,Healthy,learn,3,0.6936,0.6307,6.4054,0.7531,1.2136
+code,code_0087,Healthy,learn,0,0.8212,0.7900,5.8067,0.9860,1.9177
+code,code_0088,Healthy,learn,1,0.8188,0.7927,6.8746,1.1545,1.2267
+code,code_0089,Healthy,learn,3,0.7834,0.7139,5.6486,1.1151,-0.3005
+code,code_0090,Healthy,learn,4,0.8208,0.7975,5.8074,0.8295,1.4092
+code,code_0091,Healthy,learn,2,0.7715,0.7579,4.2876,0.7999,1.2781
+code,code_0092,Healthy,learn,4,0.8253,0.7939,5.8032,0.9423,0.9582
+code,code_0093,Healthy,learn,4,0.7564,0.7117,6.6053,0.7584,0.6564
+code,code_0094,Healthy,learn,1,0.7532,0.6908,5.4742,1.0273,2.1147
+code,code_0095,Healthy,learn,4,0.8120,0.7727,5.1239,0.9945,0.8597
+code,code_0096,Healthy,learn,1,0.7963,0.7821,5.2934,0.8934,1.4608
+code,code_0097,Healthy,learn,1,0.7622,0.7622,5.4521,1.0662,1.8400
+code,code_0098,Healthy,learn,3,0.7374,0.6867,5.7501,0.8944,1.6737
+code,code_0099,Healthy,learn,3,0.6346,0.5444,6.3246,0.7432,-0.8068
+code,code_0100,Healthy,learn,0,0.8040,0.7832,6.0201,1.0898,1.2170
+code,code_0101,Healthy,learn,4,0.7196,0.6633,5.8382,0.9069,0.4253
+code,code_0102,Healthy,learn,0,0.7524,0.7276,6.8152,0.8135,0.2990
+code,code_0103,Healthy,learn,4,0.7072,0.6988,6.1331,1.0237,2.4102
+code,code_0104,Healthy,learn,0,0.7327,0.6913,6.3440,0.8070,-0.8658
+code,code_0105,Healthy,learn,3,0.7903,0.7573,5.1581,1.1005,0.8057
+code,code_0106,Healthy,learn,3,0.7575,0.6926,5.9226,0.8863,0.7147
+code,code_0107,Healthy,learn,3,0.8068,0.7400,6.5572,1.1952,1.0376
+code,code_0108,Healthy,learn,3,0.6794,0.6481,6.3609,0.6260,0.8154
+code,code_0109,Healthy,learn,2,0.7557,0.6998,5.8187,0.6864,0.0373
+code,code_0110,Healthy,learn,3,0.7598,0.7046,5.6894,0.8080,1.1284
+code,code_0111,Healthy,learn,1,0.7882,0.7693,5.5563,0.8947,0.3659
+code,code_0112,Healthy,learn,3,0.7508,0.7166,6.7700,0.6835,1.1585
+code,code_0113,Healthy,learn,2,0.7632,0.6969,4.9125,0.9267,0.0280
+code,code_0114,Healthy,learn,2,0.7171,0.6360,6.0812,0.9722,-0.0838
+code,code_0115,Healthy,learn,2,0.8390,0.7775,5.3758,0.9814,0.8621
+code,code_0116,Healthy,learn,2,0.7680,0.7381,6.3775,0.7959,1.4752
+code,code_0117,Healthy,learn,0,0.8110,0.7846,6.1669,1.0527,2.0289
+code,code_0118,Healthy,learn,0,0.7591,0.7001,5.1879,0.9443,1.6202
+code,code_0119,Healthy,learn,1,0.7946,0.7629,5.7808,0.8250,0.9714
+code,code_0120,Healthy,learn,0,0.7975,0.7659,5.8120,0.8255,0.3653
+code,code_0121,Healthy,learn,2,0.8240,0.7632,4.0703,0.9084,0.0924
+code,code_0122,Healthy,learn,3,0.7615,0.7100,4.3750,0.8303,1.2066
+code,code_0123,Healthy,learn,3,0.7429,0.7072,6.1220,1.0475,0.7157
+code,code_0124,Healthy,learn,2,0.7764,0.6911,5.5307,0.9425,1.4959
+code,code_0125,Healthy,learn,4,0.6786,0.6329,5.2242,0.7302,-0.5833
+code,code_0126,Healthy,learn,2,0.7833,0.7458,4.7684,0.9171,1.3167
+code,code_0127,Healthy,learn,0,0.7612,0.6959,6.1014,0.8534,-0.4642
+code,code_0128,Healthy,learn,3,0.7282,0.6912,4.5497,0.8089,0.2172
+code,code_0129,Healthy,learn,2,0.8276,0.7483,5.9762,1.0025,-0.0062
+code,code_0130,Healthy,learn,3,0.8086,0.7228,5.1737,1.1338,0.6761
+code,code_0131,Healthy,learn,2,0.7137,0.6367,5.3332,0.9063,-0.2055
+code,code_0132,Healthy,learn,2,0.7480,0.7148,6.5148,0.8076,-0.0418
+code,code_0133,Healthy,learn,0,0.7620,0.7290,5.4041,0.7371,0.4775
+code,code_0134,Healthy,learn,2,0.7577,0.7020,4.4739,0.9688,1.3244
+code,code_0135,Healthy,learn,3,0.8124,0.7568,6.0889,0.9819,1.2507
+code,code_0136,Healthy,learn,1,0.6446,0.5934,4.4357,0.9028,1.0288
+code,code_0137,Healthy,learn,3,0.8040,0.7963,5.4277,0.9876,1.1584
+code,code_0138,Healthy,learn,0,0.7157,0.6755,5.8130,0.9772,-1.0182
+code,code_0139,Healthy,learn,1,0.7945,0.7524,5.3545,0.9250,0.7622
+code,code_0140,Healthy,learn,2,0.8302,0.7835,5.6150,0.9663,1.7480
+code,code_0141,Healthy,learn,4,0.7891,0.7298,6.1405,0.9449,0.8171
+code,code_0142,Healthy,learn,1,0.7621,0.7554,6.3596,0.8872,2.1092
+code,code_0143,Healthy,learn,1,0.7820,0.7314,5.7761,0.9059,1.4480
+code,code_0144,Healthy,learn,2,0.8319,0.7874,4.9603,1.0241,0.8765
+code,code_0145,Healthy,learn,4,0.8198,0.7646,5.8949,1.2746,1.1755
+code,code_0146,Healthy,learn,4,0.8353,0.7853,6.2549,0.9742,0.7101
+code,code_0147,Healthy,learn,0,0.7455,0.6245,4.5371,0.8134,0.7987
+code,code_0148,Healthy,learn,1,0.7309,0.6811,4.7027,0.8495,0.8968
+code,code_0149,Healthy,learn,4,0.7823,0.7201,5.5998,0.8454,0.5180
+code,code_0150,Healthy,learn,0,0.7950,0.7719,5.3077,0.9473,2.0049
+code,code_0151,Healthy,learn,4,0.7698,0.7196,5.2271,0.8321,2.6397
+code,code_0152,Healthy,learn,1,0.8019,0.7541,5.4263,1.0291,0.1610
+code,code_0153,Healthy,learn,4,0.7203,0.6729,4.6267,0.8268,-0.1467
+code,code_0154,Healthy,learn,1,0.8323,0.7875,4.6692,0.9376,2.4074
+code,code_0155,Healthy,learn,2,0.8454,0.8040,5.6796,1.0128,0.8588
+code,code_0156,Healthy,learn,3,0.7574,0.6852,5.1582,0.9386,2.2276
+code,code_0157,Healthy,learn,0,0.7770,0.7014,5.5605,0.9604,0.9740
+code,code_0158,Healthy,learn,2,0.7708,0.6968,5.6542,0.9366,-0.0076
+code,code_0159,Healthy,learn,2,0.7832,0.7452,5.9451,0.8334,0.8224
+code,code_0160,Healthy,learn,3,0.8338,0.7980,6.1324,1.1770,1.4313
+code,code_0161,Healthy,learn,4,0.7712,0.7071,6.1125,0.8796,0.4104
+code,code_0162,Healthy,learn,3,0.7966,0.7453,5.6248,1.0635,-0.7571
+code,code_0163,Healthy,learn,2,0.8121,0.7736,5.6129,0.9206,2.2213
+code,code_0164,Healthy,learn,2,0.8109,0.7729,5.0690,0.9875,1.3480
+code,code_0165,Healthy,learn,2,0.8170,0.7814,4.8197,0.8239,0.7521
+code,code_0166,Healthy,learn,4,0.7998,0.7830,5.6445,0.8481,1.6341
+code,code_0167,Healthy,learn,1,0.7535,0.6743,5.6400,0.9527,1.4428
+code,code_0168,Healthy,learn,0,0.8004,0.7707,5.7883,0.8295,1.3592
+code,code_0169,Healthy,learn,1,0.7918,0.7670,5.5535,0.8782,1.9723
+code,code_0170,Healthy,learn,0,0.7693,0.7494,5.9356,0.9418,2.6927
+code,code_0171,Healthy,learn,0,0.7732,0.7264,6.1037,1.0345,0.1246
+code,code_0172,Healthy,learn,0,0.8169,0.7936,6.2528,1.0696,2.0977
+code,code_0173,Healthy,learn,3,0.7636,0.7087,7.0234,0.8590,0.3507
+code,code_0174,Healthy,learn,3,0.8251,0.7949,6.3308,0.9619,1.3451
+code,code_0175,Healthy,learn,3,0.8299,0.7849,6.2131,0.8950,0.2782
+code,code_0176,Healthy,learn,2,0.8286,0.7985,6.1001,1.0415,2.6345
+code,code_0177,Healthy,learn,3,0.7877,0.7539,6.2353,0.9530,0.5459
+code,code_0178,Healthy,learn,0,0.7300,0.7144,7.3533,0.8413,0.5370
+code,code_0179,Healthy,learn,4,0.7358,0.7109,6.1491,0.9220,0.5348
+code,code_0180,Healthy,learn,2,0.7691,0.7598,6.4130,0.9184,1.7136
+code,code_0181,Healthy,learn,4,0.7024,0.5997,5.0851,0.8589,0.7582
+code,code_0182,Healthy,learn,0,0.7147,0.6869,6.3786,0.8521,0.5631
+code,code_0183,Healthy,learn,2,0.8029,0.7834,7.4363,0.9814,0.2877
+code,code_0184,Healthy,learn,3,0.8259,0.7990,5.4927,0.9649,0.7637
+code,code_0185,Healthy,learn,2,0.7902,0.7405,6.1265,0.7624,0.9819
+code,code_0186,Healthy,learn,2,0.7790,0.7373,6.2250,0.8776,0.8221
+code,code_0187,Healthy,learn,0,0.7457,0.7240,5.0334,0.8345,1.9269
+code,code_0188,Healthy,learn,1,0.8258,0.7974,6.6167,0.9032,1.2115
+code,code_0189,Healthy,learn,1,0.7955,0.7485,5.1589,0.8551,0.5729
+code,code_0190,Healthy,learn,1,0.8111,0.7687,5.6223,1.0059,1.9420
+code,code_0191,Healthy,learn,3,0.8289,0.7939,5.8076,0.9771,0.7904
+code,code_0192,Healthy,learn,3,0.8436,0.7936,5.3288,0.9379,0.0475
+code,code_0193,Healthy,learn,3,0.7446,0.6860,5.7317,0.8161,0.2991
+code,code_0194,Healthy,learn,1,0.7804,0.7481,5.4732,0.8469,2.7392
+code,code_0195,Healthy,learn,4,0.7514,0.7142,5.1482,0.8836,1.7480
+code,code_0196,Healthy,learn,0,0.7497,0.7007,6.0257,0.7825,-0.5069
+code,code_0197,Healthy,learn,1,0.8485,0.8173,5.4048,0.9918,0.5826
+code,code_0198,Healthy,learn,0,0.7839,0.7422,6.3007,0.7402,-0.7994
+code,code_0199,Healthy,learn,1,0.7109,0.6353,5.4684,0.9018,0.1489
+code,code_0200,Healthy,learn,4,0.7979,0.7453,4.6285,0.8890,1.7435
+code,code_0201,Healthy,learn,1,0.7305,0.7015,4.8343,0.9102,1.0138
+code,code_0202,Healthy,learn,4,0.7910,0.7594,5.3201,0.9970,2.0871
+code,code_0203,Healthy,learn,2,0.8292,0.7779,4.9849,0.9395,0.8255
+code,code_0204,Healthy,learn,3,0.8344,0.8032,5.6700,1.0308,0.3574
+code,code_0205,Healthy,learn,2,0.8120,0.7404,4.8137,0.9100,0.2402
+code,code_0206,Healthy,learn,1,0.8180,0.7002,5.0272,0.8057,0.0815
+code,code_0207,Healthy,learn,3,0.8120,0.7881,5.3969,0.9048,1.1979
+code,code_0208,Healthy,learn,4,0.7864,0.7258,5.0613,0.8598,0.2540
+code,code_0209,Healthy,learn,1,0.7061,0.6388,5.1574,0.9777,0.2518
+code,code_0210,Healthy,learn,3,0.8093,0.7571,4.6117,0.9524,0.5906
+code,code_0211,Healthy,learn,1,0.7780,0.7491,5.4619,0.8853,-0.3712
+code,code_0212,Healthy,learn,3,0.7978,0.7622,5.4974,1.0175,1.5173
+code,code_0213,Healthy,learn,3,0.8073,0.7614,5.3579,1.0001,0.8488
+code,code_0214,Healthy,learn,2,0.8226,0.7227,4.9754,0.8978,0.9049
+code,code_0215,Healthy,learn,3,0.8087,0.7490,5.1864,0.9360,0.8075
+code,code_0216,Healthy,learn,1,0.8034,0.7566,5.3432,1.0578,0.9270
+code,code_0217,Healthy,learn,0,0.8353,0.8032,4.9974,1.0387,1.0963
+code,code_0218,Healthy,learn,0,0.8170,0.7831,5.2501,1.1242,1.8833
+code,code_0219,Healthy,learn,2,0.7477,0.6967,6.0614,0.9763,0.7985
+code,code_0220,Healthy,learn,4,0.7598,0.7114,5.0678,1.0197,1.6599
+code,code_0221,Healthy,learn,0,0.8185,0.7819,6.1486,0.8901,0.8427
+code,code_0222,Healthy,learn,2,0.7971,0.7508,6.1162,0.8233,0.9626
+code,code_0223,Healthy,learn,3,0.7910,0.7556,6.0463,0.8932,1.0360
+code,code_0224,Healthy,learn,1,0.8199,0.7680,5.9629,1.1374,1.0548
+code,code_0225,Healthy,learn,3,0.8283,0.7938,5.0880,0.9329,1.7800
+code,code_0226,Healthy,learn,1,0.6034,0.5421,6.5910,0.6926,0.1728
+code,code_0227,Healthy,learn,4,0.7818,0.7542,5.7524,0.7228,0.6600
+code,code_0228,Healthy,learn,2,0.7480,0.7399,6.2429,0.8024,1.1171
+code,code_0229,Healthy,learn,2,0.7846,0.7651,5.2917,0.7552,0.5799
+code,code_0230,Healthy,learn,0,0.7750,0.7449,6.1257,0.8045,2.0889
+code,code_0231,Healthy,learn,2,0.8067,0.7622,5.6238,0.8509,1.7502
+code,code_0232,Healthy,learn,4,0.7890,0.7242,5.2259,0.6149,-0.7249
+code,code_0233,Healthy,learn,0,0.7652,0.7318,5.8387,0.7060,0.3542
+code,code_0234,Healthy,learn,3,0.7572,0.6721,4.4602,0.8215,0.3486
+code,code_0235,Healthy,learn,2,0.7944,0.7654,5.5498,0.8696,1.4825
+code,code_0236,Healthy,learn,3,0.8008,0.7685,4.9729,0.9393,1.1210
+code,code_0237,Healthy,learn,3,0.7903,0.7583,5.3185,0.9815,0.3036
+code,code_0238,Healthy,learn,2,0.7284,0.7013,6.2340,0.9751,1.6713
+code,code_0239,Healthy,learn,1,0.6371,0.5601,6.8247,0.7509,-0.3203
+code,code_0240,Healthy,learn,3,0.8140,0.7858,6.0966,1.1636,1.9015
+code,code_0241,Healthy,learn,0,0.7718,0.7566,6.1311,1.0801,1.7984
+code,code_0242,Healthy,learn,2,0.7703,0.7233,5.6010,0.9219,1.5261
+code,code_0243,Healthy,learn,0,0.8130,0.7405,5.0857,1.0172,1.8228
+code,code_0244,Healthy,learn,3,0.7812,0.7030,5.5750,0.7196,-0.7741
+code,code_0245,Healthy,learn,3,0.8001,0.7809,5.3570,0.9064,1.0346
+code,code_0246,Healthy,learn,0,0.8328,0.7774,5.6228,1.0031,1.0002
+code,code_0247,Healthy,learn,3,0.7773,0.7093,5.5427,0.9479,1.5321
+code,code_0248,Healthy,learn,2,0.7552,0.7092,4.7728,0.9924,0.4358
+code,code_0249,Healthy,learn,3,0.7721,0.7451,6.2693,0.8312,1.2561
+code,code_0250,Healthy,learn,0,0.8110,0.7969,5.0361,0.8952,1.0364
+code,code_0251,Healthy,learn,0,0.7829,0.7319,6.0419,0.7820,1.0009
+code,code_0252,Healthy,learn,2,0.7911,0.7677,4.8565,0.7638,1.3871
+code,code_0253,Healthy,learn,0,0.8059,0.7673,5.8099,0.9965,0.0762
+code,code_0254,Healthy,learn,1,0.6983,0.6207,5.8955,0.9388,0.9733
+code,code_0255,Healthy,learn,3,0.8056,0.7711,5.4717,0.9327,0.6489
+code,code_0256,Healthy,learn,0,0.7663,0.7543,5.1114,0.8634,1.2959
+code,code_0257,Healthy,learn,3,0.7333,0.6788,6.4837,0.9405,1.3924
+code,code_0258,Healthy,learn,0,0.7745,0.7176,4.9598,0.8257,0.2232
+code,code_0259,Healthy,learn,0,0.7437,0.7134,6.1546,0.8564,0.6403
+code,code_0260,Healthy,learn,2,0.7135,0.6921,5.9952,1.0047,0.5259
+code,code_0261,Healthy,learn,3,0.8455,0.7922,4.3366,0.8759,0.3628
+code,code_0262,Healthy,learn,0,0.7265,0.7048,5.8696,0.8547,0.1063
+code,code_0263,Healthy,learn,1,0.7433,0.6558,6.5586,0.8820,-0.0941
+code,code_0264,Healthy,learn,4,0.8088,0.7590,5.3132,0.8414,0.2554
+code,code_0265,Healthy,learn,4,0.7568,0.7568,6.3936,1.0082,1.5667
+code,code_0266,Healthy,learn,2,0.8416,0.7827,5.2594,1.0341,1.0727
+code,code_0267,Healthy,learn,2,0.7909,0.7265,5.7598,1.2657,1.0815
+code,code_0268,Healthy,learn,1,0.7769,0.7457,6.0073,0.7971,1.3613
+code,code_0269,Healthy,learn,3,0.7443,0.7329,6.0629,0.9501,1.1365
+code,code_0270,Healthy,learn,2,0.7572,0.7184,5.9014,1.0290,1.2302
+code,code_0271,Healthy,learn,1,0.7345,0.7029,4.7052,0.8741,1.2096
+code,code_0272,Healthy,learn,0,0.7743,0.7303,5.4010,0.8711,1.9006
+code,code_0273,Healthy,learn,0,0.7592,0.7413,4.8777,0.7785,0.6799
+code,code_0274,Healthy,learn,4,0.7949,0.7420,5.6512,0.7927,0.7449
+code,code_0275,Healthy,learn,2,0.7320,0.6951,6.0933,0.9314,1.0587
+code,code_0276,Healthy,learn,2,0.8133,0.7816,6.1850,1.1905,1.2377
+code,code_0277,Healthy,learn,2,0.7918,0.7560,6.2490,0.8575,0.8695
+code,code_0278,Healthy,learn,3,0.8229,0.7832,5.8585,1.0338,0.4935
+code,code_0279,Healthy,learn,0,0.8048,0.7726,5.3112,0.9153,0.9835
+code,code_0280,Healthy,learn,0,0.6879,0.6572,6.2776,1.0228,1.8893
+code,code_0281,Healthy,learn,1,0.8007,0.7550,5.5743,0.8701,0.9367
+code,code_0282,Healthy,learn,2,0.7985,0.7543,5.1352,0.8490,0.5193
+code,code_0283,Healthy,learn,3,0.8162,0.7728,6.2291,1.0286,0.5544
+code,code_0284,Healthy,learn,2,0.7933,0.7530,5.8127,0.8158,1.4505
+code,code_0285,Healthy,learn,2,0.7898,0.7454,5.8796,0.9040,1.0780
+code,code_0286,Healthy,learn,4,0.8268,0.7836,5.0997,0.9017,-0.2626
+code,code_0287,Healthy,learn,0,0.8228,0.8100,5.5340,0.9113,-0.2583
+code,code_0288,Healthy,learn,2,0.8078,0.7441,6.1033,1.0386,2.5427
+code,code_0289,Healthy,learn,2,0.8271,0.7867,6.6249,1.1631,1.8053
+code,code_0290,Healthy,learn,2,0.7931,0.7610,6.2627,0.7997,1.0264
+code,code_0291,Healthy,learn,4,0.7754,0.7104,5.8928,0.8310,2.4900
+code,code_0292,Healthy,learn,1,0.7344,0.6943,6.1218,0.8223,2.2317
+code,code_0293,Healthy,learn,4,0.7521,0.6988,6.3486,0.9301,0.7437
+code,code_0294,Healthy,learn,1,0.8189,0.7702,5.8461,0.8211,0.5017
+code,code_0295,Healthy,learn,2,0.7698,0.7062,4.6206,0.7807,0.7038
+code,code_0296,Healthy,learn,2,0.7721,0.7302,4.7472,0.7575,0.8337
+code,code_0297,Healthy,learn,4,0.8188,0.7902,6.2831,1.1722,0.6502
+code,code_0298,Healthy,learn,2,0.8214,0.7624,5.5128,1.1035,0.5441
+code,code_0299,Healthy,learn,1,0.8050,0.7637,6.1167,1.0168,2.0543
+code,code_0300,Healthy,learn,0,0.8036,0.7195,5.3612,0.8847,0.7135
+code,code_0301,OPMD,try,1,0.6874,0.6147,3.5190,0.6196,1.2098
+code,code_0302,OPMD,try,4,0.6523,0.6523,6.3983,1.1171,4.5373
+code,code_0303,OPMD,try,4,0.6081,0.6081,5.8393,1.0547,3.3421
+code,code_0304,OPMD,try,4,0.7585,0.7293,6.4139,1.0898,4.0195
+code,code_0305,OPMD,try,4,0.6707,0.6465,6.4325,0.9937,1.8950
+code,code_0306,OPMD,try,4,0.5547,0.5292,6.6825,1.0278,3.1444
+code,code_0307,OPMD,try,4,0.7545,0.6976,6.2648,1.0494,2.8654
+code,code_0308,OPMD,try,4,0.7159,0.6672,6.2290,0.8518,1.1470
+code,code_0309,OPMD,try,0,0.7192,0.7048,4.7146,0.8794,3.0947
+code,code_0310,OPMD,try,4,0.7837,0.7574,5.7342,0.9978,2.4142
+code,code_0311,OPMD,try,4,0.7444,0.7229,5.8612,1.0493,3.0439
+code,code_0312,OPMD,try,2,0.8168,0.7891,6.9128,1.0332,2.3033
+code,code_0313,OPMD,try,0,0.7169,0.7047,5.3692,0.9829,2.2534
+code,code_0314,Cancer,try,1,0.7319,0.7319,4.9990,0.8556,4.4629
+code,code_0315,Cancer,try,2,0.7493,0.7386,5.7697,1.1548,3.7678
+code,code_0316,Cancer,try,1,0.7041,0.7041,6.1340,0.9350,2.5134
+code,code_0317,Cancer,try,0,0.6134,0.5993,5.1508,0.9269,3.1084
+code,code_0318,Cancer,try,3,0.7924,0.7800,4.9330,0.8634,1.7590
+code,code_0319,Cancer,try,3,0.4425,0.4749,6.0784,0.9497,6.3721
+code,code_0320,Cancer,try,0,0.7075,0.7075,6.5443,1.0625,5.8516
+isic,isic_0001,Skin,learn,4,0.6791,0.8372,,,
+isic,isic_0002,Skin,learn,0,0.2723,0.4118,,,
+isic,isic_0003,Skin,learn,2,0.3488,0.5226,,,
+isic,isic_0004,Skin,learn,2,0.3315,0.4881,,,
+isic,isic_0005,Skin,learn,1,0.3327,0.5627,,,
+isic,isic_0006,Skin,learn,0,0.4327,0.6021,,,
+isic,isic_0007,Skin,learn,3,0.3517,0.4976,,,
+isic,isic_0008,Skin,learn,1,0.3391,0.5725,,,
+isic,isic_0009,Skin,learn,3,0.3368,0.4415,,,
+isic,isic_0010,Skin,learn,2,0.2934,0.4316,,,
+isic,isic_0011,Skin,learn,1,0.2138,0.3614,,,
+isic,isic_0012,Skin,learn,4,0.2657,0.4011,,,
+isic,isic_0013,Skin,learn,0,0.4182,0.5775,,,
+isic,isic_0014,Skin,learn,3,0.5830,0.7244,,,
+isic,isic_0015,Skin,learn,3,0.4148,0.5879,,,
+isic,isic_0016,Skin,learn,1,0.0936,0.1934,,,
+isic,isic_0017,Skin,learn,1,0.2327,0.4211,,,
+isic,isic_0018,Skin,learn,0,0.3398,0.4847,,,
+isic,isic_0019,Skin,learn,4,0.2761,0.4248,,,
+isic,isic_0020,Skin,learn,4,0.2945,0.4329,,,
+isic,isic_0021,Skin,learn,1,0.4327,0.5959,,,
+isic,isic_0022,Skin,learn,0,0.3755,0.5441,,,
+isic,isic_0023,Skin,learn,0,0.3903,0.5614,,,
+isic,isic_0024,Skin,learn,0,0.3872,0.5574,,,
+isic,isic_0025,Skin,learn,4,0.4626,0.6236,,,
+isic,isic_0026,Skin,learn,4,0.3723,0.5332,,,
+isic,isic_0027,Skin,learn,0,0.3622,0.5478,,,
+isic,isic_0028,Skin,learn,3,0.3139,0.4720,,,
+isic,isic_0029,Skin,learn,0,0.5702,0.7417,,,
+isic,isic_0030,Skin,learn,1,0.3883,0.5351,,,
+isic,isic_0031,Skin,learn,2,0.3712,0.5206,,,
+isic,isic_0032,Skin,learn,3,0.3317,0.4563,,,
+isic,isic_0033,Skin,learn,4,0.4214,0.5844,,,
+isic,isic_0034,Skin,learn,0,0.3579,0.5265,,,
+isic,isic_0035,Skin,learn,0,0.2580,0.4081,,,
+isic,isic_0036,Skin,learn,1,0.3109,0.5590,,,
+isic,isic_0037,Skin,learn,1,0.3420,0.5386,,,
+isic,isic_0038,Skin,learn,4,0.3594,0.5413,,,
+isic,isic_0039,Skin,learn,3,0.3590,0.5135,,,
+isic,isic_0040,Skin,learn,1,0.2998,0.4618,,,
+isic,isic_0041,Skin,learn,4,0.2608,0.3318,,,
+isic,isic_0042,Skin,learn,2,0.3706,0.5469,,,
+isic,isic_0043,Skin,learn,2,0.2822,0.4301,,,
+isic,isic_0044,Skin,learn,2,0.3278,0.4917,,,
+isic,isic_0045,Skin,learn,0,0.3249,0.4892,,,
+isic,isic_0046,Skin,learn,4,0.2256,0.3873,,,
+isic,isic_0047,Skin,learn,0,0.2669,0.3890,,,
+isic,isic_0048,Skin,learn,0,0.3473,0.5124,,,
+isic,isic_0049,Skin,learn,1,0.3294,0.4225,,,
+isic,isic_0050,Skin,learn,1,0.4299,0.5942,,,
+isic,isic_0051,Skin,learn,0,0.4301,0.6113,,,
+isic,isic_0052,Skin,learn,0,0.3330,0.4875,,,
+isic,isic_0053,Skin,learn,3,0.3626,0.4879,,,
+isic,isic_0054,Skin,learn,4,0.3583,0.5283,,,
+isic,isic_0055,Skin,learn,0,0.2889,0.4104,,,
+isic,isic_0056,Skin,learn,1,0.3906,0.5745,,,
+isic,isic_0057,Skin,learn,2,0.2775,0.4050,,,
+isic,isic_0058,Skin,learn,4,0.2979,0.4334,,,
+isic,isic_0059,Skin,learn,3,0.3628,0.5494,,,
+isic,isic_0060,Skin,learn,3,0.5413,0.7154,,,
+isic,isic_0061,Skin,learn,2,0.3721,0.5537,,,
+isic,isic_0062,Skin,learn,2,0.3611,0.5287,,,
+isic,isic_0063,Skin,learn,0,0.3667,0.5371,,,
+isic,isic_0064,Skin,learn,4,0.3360,0.4864,,,
+isic,isic_0065,Skin,learn,4,0.2922,0.4691,,,
+isic,isic_0066,Skin,learn,0,0.3201,0.4994,,,
+isic,isic_0067,Skin,learn,3,0.3761,0.5534,,,
+isic,isic_0068,Skin,learn,0,0.4007,0.5554,,,
+isic,isic_0069,Skin,learn,3,0.3770,0.5513,,,
+isic,isic_0070,Skin,learn,4,0.3862,0.5652,,,
+isic,isic_0071,Skin,learn,0,0.3021,0.4660,,,
+isic,isic_0072,Skin,learn,2,0.3512,0.5303,,,
+isic,isic_0073,Skin,learn,0,0.3341,0.5086,,,
+isic,isic_0074,Skin,learn,2,0.4084,0.5764,,,
+isic,isic_0075,Skin,learn,4,0.5253,0.6792,,,
+isic,isic_0076,Skin,learn,0,0.4446,0.6069,,,
+isic,isic_0077,Skin,learn,1,0.4621,0.6215,,,
+isic,isic_0078,Skin,learn,4,0.2950,0.4430,,,
+isic,isic_0079,Skin,learn,1,0.1102,0.2774,,,
+isic,isic_0080,Skin,learn,0,0.3927,0.5694,,,
+isic,isic_0081,Skin,learn,2,0.2896,0.4397,,,
+isic,isic_0082,Skin,learn,2,0.4329,0.5978,,,
+isic,isic_0083,Skin,learn,3,0.4030,0.6031,,,
+isic,isic_0084,Skin,learn,1,0.3693,0.5925,,,
+isic,isic_0085,Skin,learn,4,0.3711,0.5336,,,
+isic,isic_0086,Skin,learn,2,0.3502,0.5265,,,
+isic,isic_0087,Skin,learn,1,0.4140,0.5895,,,
+isic,isic_0088,Skin,learn,4,0.3505,0.5098,,,
+isic,isic_0089,Skin,learn,4,0.4549,0.6250,,,
+isic,isic_0090,Skin,learn,2,0.3654,0.5325,,,
+isic,isic_0091,Skin,learn,0,0.3214,0.4705,,,
+isic,isic_0092,Skin,learn,2,0.3598,0.5303,,,
+isic,isic_0093,Skin,learn,2,0.4453,0.6121,,,
+isic,isic_0094,Skin,learn,0,0.2991,0.4530,,,
+isic,isic_0095,Skin,learn,3,0.3688,0.5469,,,
+isic,isic_0096,Skin,learn,4,0.3078,0.4497,,,
+isic,isic_0097,Skin,learn,0,0.4217,0.5925,,,
+isic,isic_0098,Skin,learn,3,0.3479,0.5213,,,
+isic,isic_0099,Skin,learn,0,0.2897,0.4006,,,
+isic,isic_0100,Skin,learn,3,0.3434,0.4874,,,
+isic,isic_0101,Skin,learn,2,0.3022,0.4424,,,
+isic,isic_0102,Skin,learn,0,0.4294,0.5544,,,
+isic,isic_0103,Skin,learn,4,0.2611,0.3806,,,
+isic,isic_0104,Skin,learn,0,0.3571,0.4975,,,
+isic,isic_0105,Skin,learn,2,0.3242,0.4759,,,
+isic,isic_0106,Skin,learn,0,0.3159,0.4551,,,
+isic,isic_0107,Skin,learn,4,0.3648,0.4759,,,
+isic,isic_0108,Skin,learn,3,0.3193,0.4657,,,
+isic,isic_0109,Skin,learn,4,0.3142,0.4784,,,
+isic,isic_0110,Skin,learn,2,0.3710,0.5214,,,
+isic,isic_0111,Skin,learn,2,0.3369,0.5035,,,
+isic,isic_0112,Skin,learn,3,0.2997,0.4555,,,
+isic,isic_0113,Skin,learn,3,0.3359,0.4818,,,
+isic,isic_0114,Skin,learn,4,0.3376,0.4946,,,
+isic,isic_0115,Skin,learn,0,0.3541,0.5224,,,
+isic,isic_0116,Skin,learn,3,0.3074,0.4689,,,
+isic,isic_0117,Skin,learn,0,0.3643,0.5464,,,
+isic,isic_0118,Skin,learn,1,0.2664,0.4064,,,
+isic,isic_0119,Skin,learn,4,0.3080,0.4693,,,
+isic,isic_0120,Skin,learn,1,0.2506,0.4878,,,
+isic,isic_0121,Skin,learn,3,0.4218,0.5978,,,
+isic,isic_0122,Skin,learn,2,0.3204,0.4892,,,
+isic,isic_0123,Skin,learn,1,0.2398,0.4407,,,
+isic,isic_0124,Skin,learn,1,0.3468,0.5393,,,
+isic,isic_0125,Skin,learn,2,0.3554,0.5288,,,
+isic,isic_0126,Skin,learn,3,0.3251,0.5025,,,
+isic,isic_0127,Skin,learn,3,0.3710,0.5387,,,
+isic,isic_0128,Skin,learn,4,0.3547,0.5277,,,
+isic,isic_0129,Skin,learn,4,0.2386,0.4181,,,
+isic,isic_0130,Skin,learn,3,0.1726,0.3021,,,
+isic,isic_0131,Skin,learn,3,0.3168,0.4808,,,
+isic,isic_0132,Skin,learn,1,0.2838,0.5160,,,
+isic,isic_0133,Skin,learn,2,0.5487,0.7072,,,
+isic,isic_0134,Skin,learn,0,0.3832,0.5300,,,
+isic,isic_0135,Skin,learn,1,0.2422,0.4051,,,

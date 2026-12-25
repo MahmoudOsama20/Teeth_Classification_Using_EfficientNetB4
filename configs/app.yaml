@@ -1,6 +1,7 @@
 # What the app needs besides the model file. The numbers of a model come only from our own photos, from
 # the models of the cross-validation that had not seen them, never from photos of other sources:
 #   python -m oralcls.confidence
+# The limits of the checks were set by python -m oralcls.safety_training, before their test.
 _base_: data.yaml
 
 app:
@@ -9,6 +10,10 @@ app:
   temperature: 1.00                        # corrects the confidence shown, 1 changes nothing
   cancer_limit: 0.3761                     # alarm if mouth and oral cancer together are above this
   heatmap: grad_cam                        # the way to make it, picked by oralcls.heatmap_rules
+  limits:                                  # what a photo has to reach, see oralcls.safety
+    sharpness: 2.24                        # that it is sharp
+    sure: 0.584                            # that the model is sure of its first answer
+    # The checks for a mouth (0.533) and for a sore (1.27) broke their rules, see reports/safety.md
 
 earlier:                                   # the app's model until Phase 5, see reports/evaluation.md
   picked: dinov2_small_tuned               # in configs/train/models.yaml

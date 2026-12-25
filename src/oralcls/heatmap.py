@@ -230,6 +230,17 @@ def explain(
     return chances, classes, heatmaps(model, ready, [classes], way)[0].numpy()
 
 
+def save_picture(image: np.ndarray, heat: np.ndarray, out: str | Path) -> Path:
+    """The photo next to its spotlight, as a PNG file."""
+    scale = min(1, 1024 / max(image.shape[:2]))  # photos of a phone are far larger than needed
+    shown = cv2.resize(image, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
+    both = np.concatenate([shown, spotlight(shown, heat)], axis=1)
+    out = Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(cv2.imencode(".png", cv2.cvtColor(both, cv2.COLOR_RGB2BGR))[1].tobytes())
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Draw what the model used in a photo.")
     parser.add_argument("photo")
@@ -251,13 +262,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{chances[i]:4.0%}  {CLASS_INFO[i].name}")
     names = " or ".join(CLASS_INFO[i].in_a_sentence for i in classes)
     print(f"The heatmap shows what speaks for {names}.\n{NOTE}")
-    out = Path(args.out) / f"{Path(args.photo).stem}.png"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    scale = min(1, 1024 / max(image.shape[:2]))  # photos of a phone are far larger than needed
-    shown = cv2.resize(image, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
-    both = np.concatenate([shown, spotlight(shown, heat)], axis=1)
-    out.write_bytes(cv2.imencode(".png", cv2.cvtColor(both, cv2.COLOR_RGB2BGR))[1].tobytes())
-    print(f"written to {out}")
+    print(
+        f"written to {save_picture(image, heat, Path(args.out) / f'{Path(args.photo).stem}.png')}"
+    )
     return 0
 
 
