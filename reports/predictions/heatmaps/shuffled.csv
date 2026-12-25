@@ -1,0 +1,1501 @@
+photo,way,compared,agreement
+Autooral_dataset/Test/data_test/0000.png,patch_map,second answer,0.3672
+Autooral_dataset/Test/data_test/0001.png,patch_map,second answer,-0.2381
+Autooral_dataset/Test/data_test/0002.png,patch_map,second answer,0.1523
+Autooral_dataset/Test/data_test/0003.png,patch_map,second answer,-0.9213
+Autooral_dataset/Test/data_test/0005.png,patch_map,second answer,0.4227
+Autooral_dataset/Test/data_test/0009.png,patch_map,second answer,-0.4265
+Autooral_dataset/Test/data_test/0017.png,patch_map,second answer,-0.6639
+Autooral_dataset/Test/data_test/0018.png,patch_map,second answer,-0.7100
+Autooral_dataset/Test/data_test/0019.png,patch_map,second answer,-0.1652
+Autooral_dataset/Test/data_test/0020.png,patch_map,second answer,-0.1977
+Autooral_dataset/Test/data_test/0021.png,patch_map,second answer,-0.0506
+Autooral_dataset/Test/data_test/0023.png,patch_map,second answer,-0.4322
+Autooral_dataset/Test/data_test/0024.png,patch_map,second answer,-0.3779
+Autooral_dataset/Test/data_test/0025.png,patch_map,second answer,-0.5959
+Autooral_dataset/Test/data_test/0026.png,patch_map,second answer,-0.9729
+Autooral_dataset/Test/data_test/0027.png,patch_map,second answer,-0.2672
+Autooral_dataset/Train/data_train/0002.png,patch_map,second answer,-0.5895
+Autooral_dataset/Train/data_train/0185.png,patch_map,second answer,-0.6936
+Autooral_dataset/Train/data_train/0013.png,patch_map,second answer,0.3043
+Autooral_dataset/Train/data_train/0188.png,patch_map,second answer,0.2622
+Autooral_dataset/Train/data_train/0016.png,patch_map,second answer,-0.3963
+Autooral_dataset/Train/data_train/0028.png,patch_map,second answer,0.4183
+Autooral_dataset/Train/data_train/0213.png,patch_map,second answer,0.3908
+Autooral_dataset/Train/data_train/0218.png,patch_map,second answer,0.1135
+Autooral_dataset/Train/data_train/0049.png,patch_map,second answer,-0.2688
+Autooral_dataset/Train/data_train/0056.png,patch_map,second answer,0.2613
+Autooral_dataset/Train/data_train/0057.png,patch_map,second answer,-0.4001
+Autooral_dataset/Train/data_train/0240.png,patch_map,second answer,0.0533
+Autooral_dataset/Train/data_train/0243.png,patch_map,second answer,0.2415
+Autooral_dataset/Train/data_train/0072.png,patch_map,second answer,-0.0901
+Autooral_dataset/Train/data_train/0249.png,patch_map,second answer,-0.1731
+Autooral_dataset/Train/data_train/0076.png,patch_map,second answer,-0.7678
+Autooral_dataset/Train/data_train/0085.png,patch_map,second answer,-0.3687
+Autooral_dataset/Train/data_train/0264.png,patch_map,second answer,-0.5054
+Autooral_dataset/Train/data_train/0270.png,patch_map,second answer,-0.7145
+Autooral_dataset/Train/data_train/0272.png,patch_map,second answer,-0.1473
+Autooral_dataset/Train/data_train/0109.png,patch_map,second answer,-0.4516
+Autooral_dataset/Train/data_train/0112.png,patch_map,second answer,0.7650
+Autooral_dataset/Train/data_train/0130.png,patch_map,second answer,-0.7460
+Autooral_dataset/Train/data_train/0308.png,patch_map,second answer,-0.2970
+Autooral_dataset/Train/data_train/0169.png,patch_map,second answer,-0.3476
+Autooral_dataset/Train/data_train/0314.png,patch_map,second answer,-0.2241
+Autooral_dataset/Train/data_train/0319.png,patch_map,second answer,-0.3549
+Autooral_dataset/Train/data_train/0320.png,patch_map,second answer,0.0723
+Autooral_dataset/Train/data_train/0321.png,patch_map,second answer,-0.6235
+Autooral_dataset/Train/data_train/0324.png,patch_map,second answer,-0.1820
+Autooral_dataset/Train/data_train/0326.png,patch_map,second answer,-0.6253
+Autooral_dataset/Train/data_train/0327.png,patch_map,second answer,-0.5613
+Autooral_dataset/Train/data_train/0328.png,patch_map,second answer,-0.5095
+Autooral_dataset/Train/data_train/0329.png,patch_map,second answer,-0.4082
+Autooral_dataset/Train/data_train/0331.png,patch_map,second answer,-0.1998
+Autooral_dataset/Train/data_train/0332.png,patch_map,second answer,-0.1032
+Autooral_dataset/Train/data_train/0333.png,patch_map,second answer,-0.3134
+Autooral_dataset/Train/data_train/0334.png,patch_map,second answer,-0.0109
+Autooral_dataset/Train/data_train/0338.png,patch_map,second answer,-0.7599
+Autooral_dataset/Train/data_train/0342.png,patch_map,second answer,-0.0418
+Autooral_dataset/Train/data_train/0346.png,patch_map,second answer,-0.3371
+Autooral_dataset/Train/data_train/0351.png,patch_map,second answer,0.2968
+Autooral_dataset/Train/data_train/0356.png,patch_map,second answer,0.3358
+Autooral_dataset/Train/data_train/0358.png,patch_map,second answer,0.3547
+Autooral_dataset/Train/data_train/0362.png,patch_map,second answer,0.6405
+Autooral_dataset/Train/data_train/0365.png,patch_map,second answer,-0.5734
+Autooral_dataset/Train/data_train/0366.png,patch_map,second answer,-0.5767
+Autooral_dataset/Train/data_train/0368.png,patch_map,second answer,0.4887
+Autooral_dataset/Train/data_train/0369.png,patch_map,second answer,0.5988
+Autooral_dataset/Train/data_train/0370.png,patch_map,second answer,0.6028
+Autooral_dataset/Train/data_train/0371.png,patch_map,second answer,0.0518
+Autooral_dataset/Train/data_train/0372.png,patch_map,second answer,-0.2676
+Autooral_dataset/Train/data_train/0373.png,patch_map,second answer,0.3525
+Autooral_dataset/Train/data_train/0374.png,patch_map,second answer,0.1780
+Autooral_dataset/Train/data_train/0375.png,patch_map,second answer,0.0563
+Autooral_dataset/Train/data_train/0376.png,patch_map,second answer,-0.2069
+Autooral_dataset/Val/data_val/0000.png,patch_map,second answer,-0.5517
+Autooral_dataset/Val/data_val/0001.png,patch_map,second answer,-0.4089
+Autooral_dataset/Val/data_val/0003.png,patch_map,second answer,-0.2425
+Autooral_dataset/Val/data_val/0005.png,patch_map,second answer,-0.1541
+Autooral_dataset/Val/data_val/0011.png,patch_map,second answer,-0.1995
+Autooral_dataset/Val/data_val/0012.png,patch_map,second answer,-0.1498
+Autooral_dataset/Val/data_val/0013.png,patch_map,second answer,0.1269
+Autooral_dataset/Val/data_val/0014.png,patch_map,second answer,-0.1431
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,patch_map,second answer,-0.1785
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,patch_map,second answer,-0.2987
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,patch_map,second answer,0.3335
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,patch_map,second answer,-0.7054
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,patch_map,second answer,-0.1342
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,patch_map,second answer,-0.6781
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,patch_map,second answer,-0.1934
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,patch_map,second answer,-0.9359
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,patch_map,second answer,-0.1946
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,patch_map,second answer,-0.7397
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,patch_map,second answer,-0.9408
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,patch_map,second answer,-0.7261
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,patch_map,second answer,-0.1872
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,patch_map,second answer,-0.9761
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,patch_map,second answer,-0.4950
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,patch_map,second answer,0.0500
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,patch_map,second answer,-0.7037
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,patch_map,second answer,0.2420
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,patch_map,second answer,-0.4820
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,patch_map,second answer,0.2055
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,patch_map,second answer,0.1314
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,patch_map,second answer,-0.4145
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,patch_map,second answer,-0.4176
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,patch_map,second answer,-0.4532
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,patch_map,second answer,-0.1940
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,patch_map,second answer,-0.7059
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,patch_map,second answer,-0.3914
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,patch_map,second answer,-0.7250
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,patch_map,second answer,-0.0415
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,patch_map,second answer,-0.3266
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,patch_map,second answer,0.0900
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,patch_map,second answer,-0.9114
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,patch_map,second answer,-0.8702
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,patch_map,second answer,0.0822
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,patch_map,second answer,0.4928
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,patch_map,second answer,-0.3371
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,patch_map,second answer,-0.9709
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,patch_map,second answer,0.0898
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,patch_map,second answer,0.3690
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,patch_map,second answer,0.4015
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,patch_map,second answer,0.2974
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,patch_map,second answer,-0.7808
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,patch_map,second answer,0.0912
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,patch_map,second answer,-0.0964
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,patch_map,second answer,0.2414
+Autooral_dataset/Test/data_test/0000.png,patch_map,shuffled 0,-0.1353
+Autooral_dataset/Test/data_test/0001.png,patch_map,shuffled 0,0.1308
+Autooral_dataset/Test/data_test/0002.png,patch_map,shuffled 0,0.4197
+Autooral_dataset/Test/data_test/0003.png,patch_map,shuffled 0,-0.1520
+Autooral_dataset/Test/data_test/0005.png,patch_map,shuffled 0,0.2368
+Autooral_dataset/Test/data_test/0009.png,patch_map,shuffled 0,-0.0227
+Autooral_dataset/Test/data_test/0017.png,patch_map,shuffled 0,-0.3131
+Autooral_dataset/Test/data_test/0018.png,patch_map,shuffled 0,0.4062
+Autooral_dataset/Test/data_test/0019.png,patch_map,shuffled 0,0.2863
+Autooral_dataset/Test/data_test/0020.png,patch_map,shuffled 0,-0.2253
+Autooral_dataset/Test/data_test/0021.png,patch_map,shuffled 0,-0.1183
+Autooral_dataset/Test/data_test/0023.png,patch_map,shuffled 0,0.0260
+Autooral_dataset/Test/data_test/0024.png,patch_map,shuffled 0,0.1125
+Autooral_dataset/Test/data_test/0025.png,patch_map,shuffled 0,0.3158
+Autooral_dataset/Test/data_test/0026.png,patch_map,shuffled 0,0.2550
+Autooral_dataset/Test/data_test/0027.png,patch_map,shuffled 0,-0.0067
+Autooral_dataset/Train/data_train/0002.png,patch_map,shuffled 0,-0.3405
+Autooral_dataset/Train/data_train/0185.png,patch_map,shuffled 0,0.6460
+Autooral_dataset/Train/data_train/0013.png,patch_map,shuffled 0,0.0414
+Autooral_dataset/Train/data_train/0188.png,patch_map,shuffled 0,0.6634
+Autooral_dataset/Train/data_train/0016.png,patch_map,shuffled 0,0.3675
+Autooral_dataset/Train/data_train/0028.png,patch_map,shuffled 0,0.2058
+Autooral_dataset/Train/data_train/0213.png,patch_map,shuffled 0,0.2835
+Autooral_dataset/Train/data_train/0218.png,patch_map,shuffled 0,0.1693
+Autooral_dataset/Train/data_train/0049.png,patch_map,shuffled 0,0.3763
+Autooral_dataset/Train/data_train/0056.png,patch_map,shuffled 0,-0.3701
+Autooral_dataset/Train/data_train/0057.png,patch_map,shuffled 0,-0.0520
+Autooral_dataset/Train/data_train/0240.png,patch_map,shuffled 0,-0.1540
+Autooral_dataset/Train/data_train/0243.png,patch_map,shuffled 0,-0.1936
+Autooral_dataset/Train/data_train/0072.png,patch_map,shuffled 0,0.1938
+Autooral_dataset/Train/data_train/0249.png,patch_map,shuffled 0,-0.2601
+Autooral_dataset/Train/data_train/0076.png,patch_map,shuffled 0,-0.4504
+Autooral_dataset/Train/data_train/0085.png,patch_map,shuffled 0,-0.3095
+Autooral_dataset/Train/data_train/0264.png,patch_map,shuffled 0,0.0175
+Autooral_dataset/Train/data_train/0270.png,patch_map,shuffled 0,-0.1497
+Autooral_dataset/Train/data_train/0272.png,patch_map,shuffled 0,-0.0877
+Autooral_dataset/Train/data_train/0109.png,patch_map,shuffled 0,-0.1549
+Autooral_dataset/Train/data_train/0112.png,patch_map,shuffled 0,0.6292
+Autooral_dataset/Train/data_train/0130.png,patch_map,shuffled 0,0.4917
+Autooral_dataset/Train/data_train/0308.png,patch_map,shuffled 0,0.3021
+Autooral_dataset/Train/data_train/0169.png,patch_map,shuffled 0,0.3398
+Autooral_dataset/Train/data_train/0314.png,patch_map,shuffled 0,0.4911
+Autooral_dataset/Train/data_train/0319.png,patch_map,shuffled 0,0.3186
+Autooral_dataset/Train/data_train/0320.png,patch_map,shuffled 0,-0.2755
+Autooral_dataset/Train/data_train/0321.png,patch_map,shuffled 0,0.1624
+Autooral_dataset/Train/data_train/0324.png,patch_map,shuffled 0,0.0664
+Autooral_dataset/Train/data_train/0326.png,patch_map,shuffled 0,0.4808
+Autooral_dataset/Train/data_train/0327.png,patch_map,shuffled 0,0.1822
+Autooral_dataset/Train/data_train/0328.png,patch_map,shuffled 0,0.3917
+Autooral_dataset/Train/data_train/0329.png,patch_map,shuffled 0,0.1772
+Autooral_dataset/Train/data_train/0331.png,patch_map,shuffled 0,0.4598
+Autooral_dataset/Train/data_train/0332.png,patch_map,shuffled 0,0.0129
+Autooral_dataset/Train/data_train/0333.png,patch_map,shuffled 0,0.1731
+Autooral_dataset/Train/data_train/0334.png,patch_map,shuffled 0,0.2515
+Autooral_dataset/Train/data_train/0338.png,patch_map,shuffled 0,0.5974
+Autooral_dataset/Train/data_train/0342.png,patch_map,shuffled 0,0.0337
+Autooral_dataset/Train/data_train/0346.png,patch_map,shuffled 0,-0.0937
+Autooral_dataset/Train/data_train/0351.png,patch_map,shuffled 0,-0.1627
+Autooral_dataset/Train/data_train/0356.png,patch_map,shuffled 0,-0.1883
+Autooral_dataset/Train/data_train/0358.png,patch_map,shuffled 0,0.5039
+Autooral_dataset/Train/data_train/0362.png,patch_map,shuffled 0,-0.1526
+Autooral_dataset/Train/data_train/0365.png,patch_map,shuffled 0,-0.7096
+Autooral_dataset/Train/data_train/0366.png,patch_map,shuffled 0,0.2385
+Autooral_dataset/Train/data_train/0368.png,patch_map,shuffled 0,0.1602
+Autooral_dataset/Train/data_train/0369.png,patch_map,shuffled 0,0.7005
+Autooral_dataset/Train/data_train/0370.png,patch_map,shuffled 0,-0.5012
+Autooral_dataset/Train/data_train/0371.png,patch_map,shuffled 0,0.3711
+Autooral_dataset/Train/data_train/0372.png,patch_map,shuffled 0,-0.4942
+Autooral_dataset/Train/data_train/0373.png,patch_map,shuffled 0,0.3904
+Autooral_dataset/Train/data_train/0374.png,patch_map,shuffled 0,0.0385
+Autooral_dataset/Train/data_train/0375.png,patch_map,shuffled 0,0.2340
+Autooral_dataset/Train/data_train/0376.png,patch_map,shuffled 0,-0.4529
+Autooral_dataset/Val/data_val/0000.png,patch_map,shuffled 0,0.1612
+Autooral_dataset/Val/data_val/0001.png,patch_map,shuffled 0,0.3286
+Autooral_dataset/Val/data_val/0003.png,patch_map,shuffled 0,0.1120
+Autooral_dataset/Val/data_val/0005.png,patch_map,shuffled 0,-0.6090
+Autooral_dataset/Val/data_val/0011.png,patch_map,shuffled 0,0.6127
+Autooral_dataset/Val/data_val/0012.png,patch_map,shuffled 0,0.5422
+Autooral_dataset/Val/data_val/0013.png,patch_map,shuffled 0,0.2243
+Autooral_dataset/Val/data_val/0014.png,patch_map,shuffled 0,0.5534
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,patch_map,shuffled 0,0.1439
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,patch_map,shuffled 0,-0.0624
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,patch_map,shuffled 0,-0.5407
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,patch_map,shuffled 0,0.3631
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,patch_map,shuffled 0,0.4142
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,patch_map,shuffled 0,0.3455
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,patch_map,shuffled 0,0.3515
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,patch_map,shuffled 0,0.0125
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,patch_map,shuffled 0,0.1651
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,patch_map,shuffled 0,0.4351
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,patch_map,shuffled 0,0.1156
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,patch_map,shuffled 0,-0.0531
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,patch_map,shuffled 0,-0.0958
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,patch_map,shuffled 0,-0.0472
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,patch_map,shuffled 0,-0.1172
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,patch_map,shuffled 0,0.2112
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,patch_map,shuffled 0,0.4976
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,patch_map,shuffled 0,0.2476
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,patch_map,shuffled 0,0.6371
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,patch_map,shuffled 0,0.5081
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,patch_map,shuffled 0,-0.0748
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,patch_map,shuffled 0,-0.6199
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,patch_map,shuffled 0,0.0425
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,patch_map,shuffled 0,-0.1081
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,patch_map,shuffled 0,0.4160
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,patch_map,shuffled 0,-0.3194
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,patch_map,shuffled 0,0.1413
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,patch_map,shuffled 0,-0.0526
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,patch_map,shuffled 0,0.0031
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,patch_map,shuffled 0,-0.2375
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,patch_map,shuffled 0,0.1102
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,patch_map,shuffled 0,0.1024
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,patch_map,shuffled 0,0.2063
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,patch_map,shuffled 0,0.3308
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,patch_map,shuffled 0,0.2665
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,patch_map,shuffled 0,-0.3610
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,patch_map,shuffled 0,-0.3093
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,patch_map,shuffled 0,0.1486
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,patch_map,shuffled 0,-0.4145
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,patch_map,shuffled 0,-0.3234
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,patch_map,shuffled 0,-0.2694
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,patch_map,shuffled 0,0.1446
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,patch_map,shuffled 0,0.0380
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,patch_map,shuffled 0,-0.0604
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,patch_map,shuffled 0,0.2714
+Autooral_dataset/Test/data_test/0000.png,patch_map,shuffled 1,0.3499
+Autooral_dataset/Test/data_test/0001.png,patch_map,shuffled 1,-0.2120
+Autooral_dataset/Test/data_test/0002.png,patch_map,shuffled 1,0.2460
+Autooral_dataset/Test/data_test/0003.png,patch_map,shuffled 1,-0.2628
+Autooral_dataset/Test/data_test/0005.png,patch_map,shuffled 1,0.1931
+Autooral_dataset/Test/data_test/0009.png,patch_map,shuffled 1,-0.0908
+Autooral_dataset/Test/data_test/0017.png,patch_map,shuffled 1,0.2285
+Autooral_dataset/Test/data_test/0018.png,patch_map,shuffled 1,-0.0587
+Autooral_dataset/Test/data_test/0019.png,patch_map,shuffled 1,0.1443
+Autooral_dataset/Test/data_test/0020.png,patch_map,shuffled 1,0.1999
+Autooral_dataset/Test/data_test/0021.png,patch_map,shuffled 1,-0.0497
+Autooral_dataset/Test/data_test/0023.png,patch_map,shuffled 1,-0.0820
+Autooral_dataset/Test/data_test/0024.png,patch_map,shuffled 1,-0.1908
+Autooral_dataset/Test/data_test/0025.png,patch_map,shuffled 1,-0.0252
+Autooral_dataset/Test/data_test/0026.png,patch_map,shuffled 1,-0.0998
+Autooral_dataset/Test/data_test/0027.png,patch_map,shuffled 1,0.1207
+Autooral_dataset/Train/data_train/0002.png,patch_map,shuffled 1,-0.5601
+Autooral_dataset/Train/data_train/0185.png,patch_map,shuffled 1,0.4218
+Autooral_dataset/Train/data_train/0013.png,patch_map,shuffled 1,-0.4453
+Autooral_dataset/Train/data_train/0188.png,patch_map,shuffled 1,-0.0371
+Autooral_dataset/Train/data_train/0016.png,patch_map,shuffled 1,-0.2939
+Autooral_dataset/Train/data_train/0028.png,patch_map,shuffled 1,0.0880
+Autooral_dataset/Train/data_train/0213.png,patch_map,shuffled 1,0.1908
+Autooral_dataset/Train/data_train/0218.png,patch_map,shuffled 1,-0.2047
+Autooral_dataset/Train/data_train/0049.png,patch_map,shuffled 1,0.4325
+Autooral_dataset/Train/data_train/0056.png,patch_map,shuffled 1,-0.4534
+Autooral_dataset/Train/data_train/0057.png,patch_map,shuffled 1,0.0682
+Autooral_dataset/Train/data_train/0240.png,patch_map,shuffled 1,0.1235
+Autooral_dataset/Train/data_train/0243.png,patch_map,shuffled 1,-0.3788
+Autooral_dataset/Train/data_train/0072.png,patch_map,shuffled 1,-0.3209
+Autooral_dataset/Train/data_train/0249.png,patch_map,shuffled 1,0.1376
+Autooral_dataset/Train/data_train/0076.png,patch_map,shuffled 1,-0.5605
+Autooral_dataset/Train/data_train/0085.png,patch_map,shuffled 1,-0.0732
+Autooral_dataset/Train/data_train/0264.png,patch_map,shuffled 1,-0.2082
+Autooral_dataset/Train/data_train/0270.png,patch_map,shuffled 1,-0.2584
+Autooral_dataset/Train/data_train/0272.png,patch_map,shuffled 1,-0.6632
+Autooral_dataset/Train/data_train/0109.png,patch_map,shuffled 1,-0.3369
+Autooral_dataset/Train/data_train/0112.png,patch_map,shuffled 1,0.6358
+Autooral_dataset/Train/data_train/0130.png,patch_map,shuffled 1,-0.5868
+Autooral_dataset/Train/data_train/0308.png,patch_map,shuffled 1,-0.1893
+Autooral_dataset/Train/data_train/0169.png,patch_map,shuffled 1,0.2032
+Autooral_dataset/Train/data_train/0314.png,patch_map,shuffled 1,0.2744
+Autooral_dataset/Train/data_train/0319.png,patch_map,shuffled 1,0.0482
+Autooral_dataset/Train/data_train/0320.png,patch_map,shuffled 1,0.2224
+Autooral_dataset/Train/data_train/0321.png,patch_map,shuffled 1,0.3570
+Autooral_dataset/Train/data_train/0324.png,patch_map,shuffled 1,0.0818
+Autooral_dataset/Train/data_train/0326.png,patch_map,shuffled 1,-0.3781
+Autooral_dataset/Train/data_train/0327.png,patch_map,shuffled 1,0.1130
+Autooral_dataset/Train/data_train/0328.png,patch_map,shuffled 1,0.2076
+Autooral_dataset/Train/data_train/0329.png,patch_map,shuffled 1,-0.0344
+Autooral_dataset/Train/data_train/0331.png,patch_map,shuffled 1,0.5221
+Autooral_dataset/Train/data_train/0332.png,patch_map,shuffled 1,-0.0317
+Autooral_dataset/Train/data_train/0333.png,patch_map,shuffled 1,0.1576
+Autooral_dataset/Train/data_train/0334.png,patch_map,shuffled 1,0.1684
+Autooral_dataset/Train/data_train/0338.png,patch_map,shuffled 1,0.4524
+Autooral_dataset/Train/data_train/0342.png,patch_map,shuffled 1,-0.1368
+Autooral_dataset/Train/data_train/0346.png,patch_map,shuffled 1,-0.1367
+Autooral_dataset/Train/data_train/0351.png,patch_map,shuffled 1,0.2305
+Autooral_dataset/Train/data_train/0356.png,patch_map,shuffled 1,0.0526
+Autooral_dataset/Train/data_train/0358.png,patch_map,shuffled 1,-0.4001
+Autooral_dataset/Train/data_train/0362.png,patch_map,shuffled 1,0.2938
+Autooral_dataset/Train/data_train/0365.png,patch_map,shuffled 1,0.6680
+Autooral_dataset/Train/data_train/0366.png,patch_map,shuffled 1,0.1819
+Autooral_dataset/Train/data_train/0368.png,patch_map,shuffled 1,-0.0296
+Autooral_dataset/Train/data_train/0369.png,patch_map,shuffled 1,-0.1200
+Autooral_dataset/Train/data_train/0370.png,patch_map,shuffled 1,0.6577
+Autooral_dataset/Train/data_train/0371.png,patch_map,shuffled 1,0.0725
+Autooral_dataset/Train/data_train/0372.png,patch_map,shuffled 1,-0.4579
+Autooral_dataset/Train/data_train/0373.png,patch_map,shuffled 1,-0.4606
+Autooral_dataset/Train/data_train/0374.png,patch_map,shuffled 1,0.0131
+Autooral_dataset/Train/data_train/0375.png,patch_map,shuffled 1,-0.2873
+Autooral_dataset/Train/data_train/0376.png,patch_map,shuffled 1,-0.5265
+Autooral_dataset/Val/data_val/0000.png,patch_map,shuffled 1,0.0434
+Autooral_dataset/Val/data_val/0001.png,patch_map,shuffled 1,0.2709
+Autooral_dataset/Val/data_val/0003.png,patch_map,shuffled 1,0.0232
+Autooral_dataset/Val/data_val/0005.png,patch_map,shuffled 1,-0.6456
+Autooral_dataset/Val/data_val/0011.png,patch_map,shuffled 1,-0.0125
+Autooral_dataset/Val/data_val/0012.png,patch_map,shuffled 1,0.3437
+Autooral_dataset/Val/data_val/0013.png,patch_map,shuffled 1,-0.1079
+Autooral_dataset/Val/data_val/0014.png,patch_map,shuffled 1,-0.1770
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,patch_map,shuffled 1,-0.1432
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,patch_map,shuffled 1,0.3561
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,patch_map,shuffled 1,0.2875
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,patch_map,shuffled 1,-0.0527
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,patch_map,shuffled 1,-0.2764
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,patch_map,shuffled 1,0.1422
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,patch_map,shuffled 1,-0.4127
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,patch_map,shuffled 1,-0.0907
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,patch_map,shuffled 1,0.4519
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,patch_map,shuffled 1,-0.2953
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,patch_map,shuffled 1,-0.2049
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,patch_map,shuffled 1,-0.1104
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,patch_map,shuffled 1,0.2176
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,patch_map,shuffled 1,-0.2215
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,patch_map,shuffled 1,-0.2293
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,patch_map,shuffled 1,-0.2716
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,patch_map,shuffled 1,-0.5086
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,patch_map,shuffled 1,-0.2733
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,patch_map,shuffled 1,-0.4118
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,patch_map,shuffled 1,0.3228
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,patch_map,shuffled 1,-0.1190
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,patch_map,shuffled 1,-0.3908
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,patch_map,shuffled 1,-0.5383
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,patch_map,shuffled 1,-0.3125
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,patch_map,shuffled 1,0.3311
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,patch_map,shuffled 1,0.3011
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,patch_map,shuffled 1,0.0829
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,patch_map,shuffled 1,-0.0846
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,patch_map,shuffled 1,-0.0026
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,patch_map,shuffled 1,0.2063
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,patch_map,shuffled 1,0.0906
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,patch_map,shuffled 1,0.0070
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,patch_map,shuffled 1,0.1429
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,patch_map,shuffled 1,-0.3130
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,patch_map,shuffled 1,-0.2472
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,patch_map,shuffled 1,-0.5067
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,patch_map,shuffled 1,0.3910
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,patch_map,shuffled 1,-0.0745
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,patch_map,shuffled 1,0.5458
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,patch_map,shuffled 1,0.2013
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,patch_map,shuffled 1,0.1724
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,patch_map,shuffled 1,-0.2028
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,patch_map,shuffled 1,-0.1950
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,patch_map,shuffled 1,-0.2260
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,patch_map,shuffled 1,-0.3061
+Autooral_dataset/Test/data_test/0000.png,patch_map,shuffled 2,0.1738
+Autooral_dataset/Test/data_test/0001.png,patch_map,shuffled 2,-0.1443
+Autooral_dataset/Test/data_test/0002.png,patch_map,shuffled 2,-0.3704
+Autooral_dataset/Test/data_test/0003.png,patch_map,shuffled 2,0.1942
+Autooral_dataset/Test/data_test/0005.png,patch_map,shuffled 2,0.0340
+Autooral_dataset/Test/data_test/0009.png,patch_map,shuffled 2,0.0386
+Autooral_dataset/Test/data_test/0017.png,patch_map,shuffled 2,-0.0483
+Autooral_dataset/Test/data_test/0018.png,patch_map,shuffled 2,0.2899
+Autooral_dataset/Test/data_test/0019.png,patch_map,shuffled 2,0.1205
+Autooral_dataset/Test/data_test/0020.png,patch_map,shuffled 2,-0.3616
+Autooral_dataset/Test/data_test/0021.png,patch_map,shuffled 2,0.1084
+Autooral_dataset/Test/data_test/0023.png,patch_map,shuffled 2,-0.0054
+Autooral_dataset/Test/data_test/0024.png,patch_map,shuffled 2,-0.2712
+Autooral_dataset/Test/data_test/0025.png,patch_map,shuffled 2,-0.0437
+Autooral_dataset/Test/data_test/0026.png,patch_map,shuffled 2,-0.1674
+Autooral_dataset/Test/data_test/0027.png,patch_map,shuffled 2,0.3506
+Autooral_dataset/Train/data_train/0002.png,patch_map,shuffled 2,0.4517
+Autooral_dataset/Train/data_train/0185.png,patch_map,shuffled 2,-0.6711
+Autooral_dataset/Train/data_train/0013.png,patch_map,shuffled 2,-0.0110
+Autooral_dataset/Train/data_train/0188.png,patch_map,shuffled 2,-0.2651
+Autooral_dataset/Train/data_train/0016.png,patch_map,shuffled 2,-0.0068
+Autooral_dataset/Train/data_train/0028.png,patch_map,shuffled 2,0.2078
+Autooral_dataset/Train/data_train/0213.png,patch_map,shuffled 2,0.1481
+Autooral_dataset/Train/data_train/0218.png,patch_map,shuffled 2,-0.0771
+Autooral_dataset/Train/data_train/0049.png,patch_map,shuffled 2,-0.3333
+Autooral_dataset/Train/data_train/0056.png,patch_map,shuffled 2,0.5029
+Autooral_dataset/Train/data_train/0057.png,patch_map,shuffled 2,0.1738
+Autooral_dataset/Train/data_train/0240.png,patch_map,shuffled 2,-0.0085
+Autooral_dataset/Train/data_train/0243.png,patch_map,shuffled 2,0.1944
+Autooral_dataset/Train/data_train/0072.png,patch_map,shuffled 2,-0.1627
+Autooral_dataset/Train/data_train/0249.png,patch_map,shuffled 2,0.0625
+Autooral_dataset/Train/data_train/0076.png,patch_map,shuffled 2,0.5694
+Autooral_dataset/Train/data_train/0085.png,patch_map,shuffled 2,-0.3232
+Autooral_dataset/Train/data_train/0264.png,patch_map,shuffled 2,-0.0814
+Autooral_dataset/Train/data_train/0270.png,patch_map,shuffled 2,0.1202
+Autooral_dataset/Train/data_train/0272.png,patch_map,shuffled 2,0.6123
+Autooral_dataset/Train/data_train/0109.png,patch_map,shuffled 2,0.1442
+Autooral_dataset/Train/data_train/0112.png,patch_map,shuffled 2,-0.5541
+Autooral_dataset/Train/data_train/0130.png,patch_map,shuffled 2,-0.1128
+Autooral_dataset/Train/data_train/0308.png,patch_map,shuffled 2,0.0824
+Autooral_dataset/Train/data_train/0169.png,patch_map,shuffled 2,0.0507
+Autooral_dataset/Train/data_train/0314.png,patch_map,shuffled 2,-0.3094
+Autooral_dataset/Train/data_train/0319.png,patch_map,shuffled 2,-0.2390
+Autooral_dataset/Train/data_train/0320.png,patch_map,shuffled 2,-0.0622
+Autooral_dataset/Train/data_train/0321.png,patch_map,shuffled 2,0.4848
+Autooral_dataset/Train/data_train/0324.png,patch_map,shuffled 2,-0.0280
+Autooral_dataset/Train/data_train/0326.png,patch_map,shuffled 2,-0.4013
+Autooral_dataset/Train/data_train/0327.png,patch_map,shuffled 2,-0.1867
+Autooral_dataset/Train/data_train/0328.png,patch_map,shuffled 2,-0.3363
+Autooral_dataset/Train/data_train/0329.png,patch_map,shuffled 2,-0.0560
+Autooral_dataset/Train/data_train/0331.png,patch_map,shuffled 2,-0.4538
+Autooral_dataset/Train/data_train/0332.png,patch_map,shuffled 2,-0.1411
+Autooral_dataset/Train/data_train/0333.png,patch_map,shuffled 2,-0.2808
+Autooral_dataset/Train/data_train/0334.png,patch_map,shuffled 2,-0.2002
+Autooral_dataset/Train/data_train/0338.png,patch_map,shuffled 2,0.7914
+Autooral_dataset/Train/data_train/0342.png,patch_map,shuffled 2,-0.0094
+Autooral_dataset/Train/data_train/0346.png,patch_map,shuffled 2,0.1736
+Autooral_dataset/Train/data_train/0351.png,patch_map,shuffled 2,0.4301
+Autooral_dataset/Train/data_train/0356.png,patch_map,shuffled 2,0.1419
+Autooral_dataset/Train/data_train/0358.png,patch_map,shuffled 2,-0.1835
+Autooral_dataset/Train/data_train/0362.png,patch_map,shuffled 2,0.1099
+Autooral_dataset/Train/data_train/0365.png,patch_map,shuffled 2,0.7249
+Autooral_dataset/Train/data_train/0366.png,patch_map,shuffled 2,-0.1561
+Autooral_dataset/Train/data_train/0368.png,patch_map,shuffled 2,0.2039
+Autooral_dataset/Train/data_train/0369.png,patch_map,shuffled 2,0.0380
+Autooral_dataset/Train/data_train/0370.png,patch_map,shuffled 2,0.3104
+Autooral_dataset/Train/data_train/0371.png,patch_map,shuffled 2,-0.3208
+Autooral_dataset/Train/data_train/0372.png,patch_map,shuffled 2,0.4340
+Autooral_dataset/Train/data_train/0373.png,patch_map,shuffled 2,-0.4025
+Autooral_dataset/Train/data_train/0374.png,patch_map,shuffled 2,-0.0270
+Autooral_dataset/Train/data_train/0375.png,patch_map,shuffled 2,-0.0699
+Autooral_dataset/Train/data_train/0376.png,patch_map,shuffled 2,0.5508
+Autooral_dataset/Val/data_val/0000.png,patch_map,shuffled 2,-0.1570
+Autooral_dataset/Val/data_val/0001.png,patch_map,shuffled 2,-0.2944
+Autooral_dataset/Val/data_val/0003.png,patch_map,shuffled 2,-0.1535
+Autooral_dataset/Val/data_val/0005.png,patch_map,shuffled 2,0.6108
+Autooral_dataset/Val/data_val/0011.png,patch_map,shuffled 2,0.5548
+Autooral_dataset/Val/data_val/0012.png,patch_map,shuffled 2,-0.5259
+Autooral_dataset/Val/data_val/0013.png,patch_map,shuffled 2,-0.0084
+Autooral_dataset/Val/data_val/0014.png,patch_map,shuffled 2,0.0173
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,patch_map,shuffled 2,-0.0699
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,patch_map,shuffled 2,0.1246
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,patch_map,shuffled 2,0.4033
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,patch_map,shuffled 2,-0.2775
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,patch_map,shuffled 2,-0.4060
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,patch_map,shuffled 2,-0.3479
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,patch_map,shuffled 2,-0.2944
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,patch_map,shuffled 2,0.1056
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,patch_map,shuffled 2,0.5363
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,patch_map,shuffled 2,-0.1424
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,patch_map,shuffled 2,0.0885
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,patch_map,shuffled 2,0.1039
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,patch_map,shuffled 2,-0.2815
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,patch_map,shuffled 2,0.2106
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,patch_map,shuffled 2,0.2201
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,patch_map,shuffled 2,-0.2209
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,patch_map,shuffled 2,-0.4918
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,patch_map,shuffled 2,-0.1685
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,patch_map,shuffled 2,-0.5003
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,patch_map,shuffled 2,-0.4278
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,patch_map,shuffled 2,0.1000
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,patch_map,shuffled 2,0.5239
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,patch_map,shuffled 2,0.5129
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,patch_map,shuffled 2,0.1936
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,patch_map,shuffled 2,-0.3003
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,patch_map,shuffled 2,0.3161
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,patch_map,shuffled 2,-0.0581
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,patch_map,shuffled 2,0.2507
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,patch_map,shuffled 2,-0.0282
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,patch_map,shuffled 2,0.2161
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,patch_map,shuffled 2,-0.0602
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,patch_map,shuffled 2,-0.0225
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,patch_map,shuffled 2,-0.0787
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,patch_map,shuffled 2,0.2181
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,patch_map,shuffled 2,-0.2925
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,patch_map,shuffled 2,0.5029
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,patch_map,shuffled 2,0.3748
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,patch_map,shuffled 2,0.0222
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,patch_map,shuffled 2,0.4163
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,patch_map,shuffled 2,0.0046
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,patch_map,shuffled 2,-0.0035
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,patch_map,shuffled 2,-0.1930
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,patch_map,shuffled 2,0.3999
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,patch_map,shuffled 2,0.2099
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,patch_map,shuffled 2,-0.2600
+Autooral_dataset/Test/data_test/0000.png,patch_map,shuffled 3,0.1733
+Autooral_dataset/Test/data_test/0001.png,patch_map,shuffled 3,-0.1428
+Autooral_dataset/Test/data_test/0002.png,patch_map,shuffled 3,0.2800
+Autooral_dataset/Test/data_test/0003.png,patch_map,shuffled 3,0.4949
+Autooral_dataset/Test/data_test/0005.png,patch_map,shuffled 3,-0.2299
+Autooral_dataset/Test/data_test/0009.png,patch_map,shuffled 3,0.2709
+Autooral_dataset/Test/data_test/0017.png,patch_map,shuffled 3,0.0362
+Autooral_dataset/Test/data_test/0018.png,patch_map,shuffled 3,0.4134
+Autooral_dataset/Test/data_test/0019.png,patch_map,shuffled 3,0.2445
+Autooral_dataset/Test/data_test/0020.png,patch_map,shuffled 3,-0.2539
+Autooral_dataset/Test/data_test/0021.png,patch_map,shuffled 3,-0.1170
+Autooral_dataset/Test/data_test/0023.png,patch_map,shuffled 3,0.2172
+Autooral_dataset/Test/data_test/0024.png,patch_map,shuffled 3,-0.0014
+Autooral_dataset/Test/data_test/0025.png,patch_map,shuffled 3,-0.3926
+Autooral_dataset/Test/data_test/0026.png,patch_map,shuffled 3,-0.1637
+Autooral_dataset/Test/data_test/0027.png,patch_map,shuffled 3,-0.0173
+Autooral_dataset/Train/data_train/0002.png,patch_map,shuffled 3,0.5238
+Autooral_dataset/Train/data_train/0185.png,patch_map,shuffled 3,0.7435
+Autooral_dataset/Train/data_train/0013.png,patch_map,shuffled 3,0.1403
+Autooral_dataset/Train/data_train/0188.png,patch_map,shuffled 3,-0.6212
+Autooral_dataset/Train/data_train/0016.png,patch_map,shuffled 3,0.3765
+Autooral_dataset/Train/data_train/0028.png,patch_map,shuffled 3,0.0859
+Autooral_dataset/Train/data_train/0213.png,patch_map,shuffled 3,-0.2566
+Autooral_dataset/Train/data_train/0218.png,patch_map,shuffled 3,0.4757
+Autooral_dataset/Train/data_train/0049.png,patch_map,shuffled 3,0.1560
+Autooral_dataset/Train/data_train/0056.png,patch_map,shuffled 3,0.2659
+Autooral_dataset/Train/data_train/0057.png,patch_map,shuffled 3,-0.0080
+Autooral_dataset/Train/data_train/0240.png,patch_map,shuffled 3,-0.2019
+Autooral_dataset/Train/data_train/0243.png,patch_map,shuffled 3,0.3000
+Autooral_dataset/Train/data_train/0072.png,patch_map,shuffled 3,0.2219
+Autooral_dataset/Train/data_train/0249.png,patch_map,shuffled 3,-0.1697
+Autooral_dataset/Train/data_train/0076.png,patch_map,shuffled 3,0.0599
+Autooral_dataset/Train/data_train/0085.png,patch_map,shuffled 3,-0.3043
+Autooral_dataset/Train/data_train/0264.png,patch_map,shuffled 3,-0.0015
+Autooral_dataset/Train/data_train/0270.png,patch_map,shuffled 3,0.6197
+Autooral_dataset/Train/data_train/0272.png,patch_map,shuffled 3,0.1148
+Autooral_dataset/Train/data_train/0109.png,patch_map,shuffled 3,-0.0839
+Autooral_dataset/Train/data_train/0112.png,patch_map,shuffled 3,-0.0528
+Autooral_dataset/Train/data_train/0130.png,patch_map,shuffled 3,0.5589
+Autooral_dataset/Train/data_train/0308.png,patch_map,shuffled 3,0.2333
+Autooral_dataset/Train/data_train/0169.png,patch_map,shuffled 3,-0.2748
+Autooral_dataset/Train/data_train/0314.png,patch_map,shuffled 3,0.1493
+Autooral_dataset/Train/data_train/0319.png,patch_map,shuffled 3,0.6562
+Autooral_dataset/Train/data_train/0320.png,patch_map,shuffled 3,0.2461
+Autooral_dataset/Train/data_train/0321.png,patch_map,shuffled 3,-0.2292
+Autooral_dataset/Train/data_train/0324.png,patch_map,shuffled 3,-0.1084
+Autooral_dataset/Train/data_train/0326.png,patch_map,shuffled 3,-0.4845
+Autooral_dataset/Train/data_train/0327.png,patch_map,shuffled 3,0.3849
+Autooral_dataset/Train/data_train/0328.png,patch_map,shuffled 3,0.3621
+Autooral_dataset/Train/data_train/0329.png,patch_map,shuffled 3,-0.1778
+Autooral_dataset/Train/data_train/0331.png,patch_map,shuffled 3,0.1403
+Autooral_dataset/Train/data_train/0332.png,patch_map,shuffled 3,0.0366
+Autooral_dataset/Train/data_train/0333.png,patch_map,shuffled 3,0.2370
+Autooral_dataset/Train/data_train/0334.png,patch_map,shuffled 3,0.3698
+Autooral_dataset/Train/data_train/0338.png,patch_map,shuffled 3,0.6541
+Autooral_dataset/Train/data_train/0342.png,patch_map,shuffled 3,0.4049
+Autooral_dataset/Train/data_train/0346.png,patch_map,shuffled 3,0.0037
+Autooral_dataset/Train/data_train/0351.png,patch_map,shuffled 3,-0.0260
+Autooral_dataset/Train/data_train/0356.png,patch_map,shuffled 3,-0.0754
+Autooral_dataset/Train/data_train/0358.png,patch_map,shuffled 3,0.4207
+Autooral_dataset/Train/data_train/0362.png,patch_map,shuffled 3,-0.2364
+Autooral_dataset/Train/data_train/0365.png,patch_map,shuffled 3,0.7281
+Autooral_dataset/Train/data_train/0366.png,patch_map,shuffled 3,0.1388
+Autooral_dataset/Train/data_train/0368.png,patch_map,shuffled 3,0.2073
+Autooral_dataset/Train/data_train/0369.png,patch_map,shuffled 3,-0.6939
+Autooral_dataset/Train/data_train/0370.png,patch_map,shuffled 3,0.5274
+Autooral_dataset/Train/data_train/0371.png,patch_map,shuffled 3,0.5802
+Autooral_dataset/Train/data_train/0372.png,patch_map,shuffled 3,-0.0189
+Autooral_dataset/Train/data_train/0373.png,patch_map,shuffled 3,-0.3616
+Autooral_dataset/Train/data_train/0374.png,patch_map,shuffled 3,-0.0601
+Autooral_dataset/Train/data_train/0375.png,patch_map,shuffled 3,0.2327
+Autooral_dataset/Train/data_train/0376.png,patch_map,shuffled 3,-0.5461
+Autooral_dataset/Val/data_val/0000.png,patch_map,shuffled 3,-0.1839
+Autooral_dataset/Val/data_val/0001.png,patch_map,shuffled 3,0.6754
+Autooral_dataset/Val/data_val/0003.png,patch_map,shuffled 3,0.5424
+Autooral_dataset/Val/data_val/0005.png,patch_map,shuffled 3,-0.1597
+Autooral_dataset/Val/data_val/0011.png,patch_map,shuffled 3,0.6241
+Autooral_dataset/Val/data_val/0012.png,patch_map,shuffled 3,0.6466
+Autooral_dataset/Val/data_val/0013.png,patch_map,shuffled 3,0.2044
+Autooral_dataset/Val/data_val/0014.png,patch_map,shuffled 3,0.5148
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,patch_map,shuffled 3,-0.1768
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,patch_map,shuffled 3,0.0589
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,patch_map,shuffled 3,-0.4219
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,patch_map,shuffled 3,0.3980
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,patch_map,shuffled 3,-0.4217
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,patch_map,shuffled 3,-0.3119
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,patch_map,shuffled 3,-0.3890
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,patch_map,shuffled 3,0.1139
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,patch_map,shuffled 3,-0.2004
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,patch_map,shuffled 3,-0.4411
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,patch_map,shuffled 3,0.1731
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,patch_map,shuffled 3,0.0458
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,patch_map,shuffled 3,0.0424
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,patch_map,shuffled 3,0.1388
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,patch_map,shuffled 3,0.1047
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,patch_map,shuffled 3,-0.2748
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,patch_map,shuffled 3,-0.4914
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,patch_map,shuffled 3,-0.2534
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,patch_map,shuffled 3,-0.6483
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,patch_map,shuffled 3,0.4366
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,patch_map,shuffled 3,-0.0138
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,patch_map,shuffled 3,-0.0815
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,patch_map,shuffled 3,0.4824
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,patch_map,shuffled 3,0.5056
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,patch_map,shuffled 3,-0.0309
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,patch_map,shuffled 3,0.3171
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,patch_map,shuffled 3,-0.1430
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,patch_map,shuffled 3,-0.2355
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,patch_map,shuffled 3,0.0378
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,patch_map,shuffled 3,0.2100
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,patch_map,shuffled 3,-0.0806
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,patch_map,shuffled 3,0.1409
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,patch_map,shuffled 3,-0.0174
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,patch_map,shuffled 3,-0.2969
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,patch_map,shuffled 3,-0.2681
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,patch_map,shuffled 3,0.4466
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,patch_map,shuffled 3,0.3030
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,patch_map,shuffled 3,0.2436
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,patch_map,shuffled 3,0.2747
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,patch_map,shuffled 3,-0.3438
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,patch_map,shuffled 3,-0.2227
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,patch_map,shuffled 3,-0.2182
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,patch_map,shuffled 3,-0.4498
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,patch_map,shuffled 3,0.1059
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,patch_map,shuffled 3,-0.3111
+Autooral_dataset/Test/data_test/0000.png,patch_map,shuffled 4,0.2400
+Autooral_dataset/Test/data_test/0001.png,patch_map,shuffled 4,-0.1367
+Autooral_dataset/Test/data_test/0002.png,patch_map,shuffled 4,-0.2435
+Autooral_dataset/Test/data_test/0003.png,patch_map,shuffled 4,0.1695
+Autooral_dataset/Test/data_test/0005.png,patch_map,shuffled 4,-0.0488
+Autooral_dataset/Test/data_test/0009.png,patch_map,shuffled 4,0.0674
+Autooral_dataset/Test/data_test/0017.png,patch_map,shuffled 4,-0.1665
+Autooral_dataset/Test/data_test/0018.png,patch_map,shuffled 4,0.1720
+Autooral_dataset/Test/data_test/0019.png,patch_map,shuffled 4,0.2156
+Autooral_dataset/Test/data_test/0020.png,patch_map,shuffled 4,-0.4947
+Autooral_dataset/Test/data_test/0021.png,patch_map,shuffled 4,-0.0964
+Autooral_dataset/Test/data_test/0023.png,patch_map,shuffled 4,0.0139
+Autooral_dataset/Test/data_test/0024.png,patch_map,shuffled 4,-0.3896
+Autooral_dataset/Test/data_test/0025.png,patch_map,shuffled 4,-0.2000
+Autooral_dataset/Test/data_test/0026.png,patch_map,shuffled 4,0.1904
+Autooral_dataset/Test/data_test/0027.png,patch_map,shuffled 4,0.0720
+Autooral_dataset/Train/data_train/0002.png,patch_map,shuffled 4,0.4029
+Autooral_dataset/Train/data_train/0185.png,patch_map,shuffled 4,-0.7215
+Autooral_dataset/Train/data_train/0013.png,patch_map,shuffled 4,-0.2111
+Autooral_dataset/Train/data_train/0188.png,patch_map,shuffled 4,-0.2789
+Autooral_dataset/Train/data_train/0016.png,patch_map,shuffled 4,-0.0357
+Autooral_dataset/Train/data_train/0028.png,patch_map,shuffled 4,0.2345
+Autooral_dataset/Train/data_train/0213.png,patch_map,shuffled 4,0.1368
+Autooral_dataset/Train/data_train/0218.png,patch_map,shuffled 4,0.0317
+Autooral_dataset/Train/data_train/0049.png,patch_map,shuffled 4,-0.3258
+Autooral_dataset/Train/data_train/0056.png,patch_map,shuffled 4,0.3097
+Autooral_dataset/Train/data_train/0057.png,patch_map,shuffled 4,0.0488
+Autooral_dataset/Train/data_train/0240.png,patch_map,shuffled 4,0.0232
+Autooral_dataset/Train/data_train/0243.png,patch_map,shuffled 4,0.1746
+Autooral_dataset/Train/data_train/0072.png,patch_map,shuffled 4,-0.1089
+Autooral_dataset/Train/data_train/0249.png,patch_map,shuffled 4,0.0093
+Autooral_dataset/Train/data_train/0076.png,patch_map,shuffled 4,0.4965
+Autooral_dataset/Train/data_train/0085.png,patch_map,shuffled 4,-0.3813
+Autooral_dataset/Train/data_train/0264.png,patch_map,shuffled 4,-0.0868
+Autooral_dataset/Train/data_train/0270.png,patch_map,shuffled 4,0.0981
+Autooral_dataset/Train/data_train/0272.png,patch_map,shuffled 4,-0.4461
+Autooral_dataset/Train/data_train/0109.png,patch_map,shuffled 4,-0.3597
+Autooral_dataset/Train/data_train/0112.png,patch_map,shuffled 4,-0.3063
+Autooral_dataset/Train/data_train/0130.png,patch_map,shuffled 4,-0.2016
+Autooral_dataset/Train/data_train/0308.png,patch_map,shuffled 4,0.3322
+Autooral_dataset/Train/data_train/0169.png,patch_map,shuffled 4,-0.0978
+Autooral_dataset/Train/data_train/0314.png,patch_map,shuffled 4,-0.0581
+Autooral_dataset/Train/data_train/0319.png,patch_map,shuffled 4,-0.0540
+Autooral_dataset/Train/data_train/0320.png,patch_map,shuffled 4,0.2223
+Autooral_dataset/Train/data_train/0321.png,patch_map,shuffled 4,0.0996
+Autooral_dataset/Train/data_train/0324.png,patch_map,shuffled 4,-0.0664
+Autooral_dataset/Train/data_train/0326.png,patch_map,shuffled 4,-0.3558
+Autooral_dataset/Train/data_train/0327.png,patch_map,shuffled 4,-0.3037
+Autooral_dataset/Train/data_train/0328.png,patch_map,shuffled 4,-0.2172
+Autooral_dataset/Train/data_train/0329.png,patch_map,shuffled 4,0.0387
+Autooral_dataset/Train/data_train/0331.png,patch_map,shuffled 4,-0.2887
+Autooral_dataset/Train/data_train/0332.png,patch_map,shuffled 4,0.0012
+Autooral_dataset/Train/data_train/0333.png,patch_map,shuffled 4,-0.2595
+Autooral_dataset/Train/data_train/0334.png,patch_map,shuffled 4,-0.0506
+Autooral_dataset/Train/data_train/0338.png,patch_map,shuffled 4,0.6705
+Autooral_dataset/Train/data_train/0342.png,patch_map,shuffled 4,-0.0399
+Autooral_dataset/Train/data_train/0346.png,patch_map,shuffled 4,0.2298
+Autooral_dataset/Train/data_train/0351.png,patch_map,shuffled 4,0.3799
+Autooral_dataset/Train/data_train/0356.png,patch_map,shuffled 4,0.0217
+Autooral_dataset/Train/data_train/0358.png,patch_map,shuffled 4,-0.3802
+Autooral_dataset/Train/data_train/0362.png,patch_map,shuffled 4,0.2249
+Autooral_dataset/Train/data_train/0365.png,patch_map,shuffled 4,0.7523
+Autooral_dataset/Train/data_train/0366.png,patch_map,shuffled 4,-0.1344
+Autooral_dataset/Train/data_train/0368.png,patch_map,shuffled 4,0.1751
+Autooral_dataset/Train/data_train/0369.png,patch_map,shuffled 4,-0.0892
+Autooral_dataset/Train/data_train/0370.png,patch_map,shuffled 4,0.5313
+Autooral_dataset/Train/data_train/0371.png,patch_map,shuffled 4,-0.3141
+Autooral_dataset/Train/data_train/0372.png,patch_map,shuffled 4,0.4606
+Autooral_dataset/Train/data_train/0373.png,patch_map,shuffled 4,0.2890
+Autooral_dataset/Train/data_train/0374.png,patch_map,shuffled 4,-0.0570
+Autooral_dataset/Train/data_train/0375.png,patch_map,shuffled 4,-0.2906
+Autooral_dataset/Train/data_train/0376.png,patch_map,shuffled 4,0.3335
+Autooral_dataset/Val/data_val/0000.png,patch_map,shuffled 4,-0.0189
+Autooral_dataset/Val/data_val/0001.png,patch_map,shuffled 4,-0.1096
+Autooral_dataset/Val/data_val/0003.png,patch_map,shuffled 4,-0.1001
+Autooral_dataset/Val/data_val/0005.png,patch_map,shuffled 4,0.5000
+Autooral_dataset/Val/data_val/0011.png,patch_map,shuffled 4,0.3929
+Autooral_dataset/Val/data_val/0012.png,patch_map,shuffled 4,-0.5667
+Autooral_dataset/Val/data_val/0013.png,patch_map,shuffled 4,0.1295
+Autooral_dataset/Val/data_val/0014.png,patch_map,shuffled 4,-0.0859
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,patch_map,shuffled 4,-0.1227
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,patch_map,shuffled 4,0.1366
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,patch_map,shuffled 4,-0.2613
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,patch_map,shuffled 4,-0.0224
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,patch_map,shuffled 4,-0.2942
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,patch_map,shuffled 4,0.0208
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,patch_map,shuffled 4,-0.2559
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,patch_map,shuffled 4,0.0941
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,patch_map,shuffled 4,0.1511
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,patch_map,shuffled 4,0.0650
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,patch_map,shuffled 4,0.0204
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,patch_map,shuffled 4,-0.2687
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,patch_map,shuffled 4,0.2067
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,patch_map,shuffled 4,0.2257
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,patch_map,shuffled 4,0.0478
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,patch_map,shuffled 4,0.1079
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,patch_map,shuffled 4,0.1928
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,patch_map,shuffled 4,0.0532
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,patch_map,shuffled 4,-0.5140
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,patch_map,shuffled 4,-0.3579
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,patch_map,shuffled 4,0.1291
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,patch_map,shuffled 4,0.6427
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,patch_map,shuffled 4,0.5325
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,patch_map,shuffled 4,0.2829
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,patch_map,shuffled 4,-0.2977
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,patch_map,shuffled 4,-0.3437
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,patch_map,shuffled 4,-0.0453
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,patch_map,shuffled 4,0.2265
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,patch_map,shuffled 4,0.0415
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,patch_map,shuffled 4,-0.2544
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,patch_map,shuffled 4,-0.0513
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,patch_map,shuffled 4,0.0834
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,patch_map,shuffled 4,-0.0917
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,patch_map,shuffled 4,-0.2113
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,patch_map,shuffled 4,-0.1864
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,patch_map,shuffled 4,0.4412
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,patch_map,shuffled 4,-0.2872
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,patch_map,shuffled 4,0.0451
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,patch_map,shuffled 4,-0.2951
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,patch_map,shuffled 4,-0.0331
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,patch_map,shuffled 4,-0.1349
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,patch_map,shuffled 4,-0.2901
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,patch_map,shuffled 4,-0.2483
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,patch_map,shuffled 4,0.2313
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,patch_map,shuffled 4,0.1071
+Autooral_dataset/Test/data_test/0000.png,grad_cam,second answer,0.0464
+Autooral_dataset/Test/data_test/0001.png,grad_cam,second answer,-0.3326
+Autooral_dataset/Test/data_test/0002.png,grad_cam,second answer,-0.0196
+Autooral_dataset/Test/data_test/0003.png,grad_cam,second answer,-0.6819
+Autooral_dataset/Test/data_test/0005.png,grad_cam,second answer,0.0809
+Autooral_dataset/Test/data_test/0009.png,grad_cam,second answer,-0.1642
+Autooral_dataset/Test/data_test/0017.png,grad_cam,second answer,-0.3275
+Autooral_dataset/Test/data_test/0018.png,grad_cam,second answer,-0.5306
+Autooral_dataset/Test/data_test/0019.png,grad_cam,second answer,-0.5058
+Autooral_dataset/Test/data_test/0020.png,grad_cam,second answer,-0.7291
+Autooral_dataset/Test/data_test/0021.png,grad_cam,second answer,0.4247
+Autooral_dataset/Test/data_test/0023.png,grad_cam,second answer,-0.4724
+Autooral_dataset/Test/data_test/0024.png,grad_cam,second answer,-0.5169
+Autooral_dataset/Test/data_test/0025.png,grad_cam,second answer,-0.3589
+Autooral_dataset/Test/data_test/0026.png,grad_cam,second answer,-0.8519
+Autooral_dataset/Test/data_test/0027.png,grad_cam,second answer,-0.3243
+Autooral_dataset/Train/data_train/0002.png,grad_cam,second answer,-0.7294
+Autooral_dataset/Train/data_train/0185.png,grad_cam,second answer,-0.2165
+Autooral_dataset/Train/data_train/0013.png,grad_cam,second answer,-0.4729
+Autooral_dataset/Train/data_train/0188.png,grad_cam,second answer,-0.3357
+Autooral_dataset/Train/data_train/0016.png,grad_cam,second answer,-0.5896
+Autooral_dataset/Train/data_train/0028.png,grad_cam,second answer,-0.1490
+Autooral_dataset/Train/data_train/0213.png,grad_cam,second answer,-0.1494
+Autooral_dataset/Train/data_train/0218.png,grad_cam,second answer,0.1847
+Autooral_dataset/Train/data_train/0049.png,grad_cam,second answer,-0.3936
+Autooral_dataset/Train/data_train/0056.png,grad_cam,second answer,-0.4440
+Autooral_dataset/Train/data_train/0057.png,grad_cam,second answer,-0.2906
+Autooral_dataset/Train/data_train/0240.png,grad_cam,second answer,0.0882
+Autooral_dataset/Train/data_train/0243.png,grad_cam,second answer,0.5195
+Autooral_dataset/Train/data_train/0072.png,grad_cam,second answer,-0.1317
+Autooral_dataset/Train/data_train/0249.png,grad_cam,second answer,-0.5353
+Autooral_dataset/Train/data_train/0076.png,grad_cam,second answer,-0.8086
+Autooral_dataset/Train/data_train/0085.png,grad_cam,second answer,-0.6341
+Autooral_dataset/Train/data_train/0264.png,grad_cam,second answer,-0.6369
+Autooral_dataset/Train/data_train/0270.png,grad_cam,second answer,-0.8936
+Autooral_dataset/Train/data_train/0272.png,grad_cam,second answer,-0.2446
+Autooral_dataset/Train/data_train/0109.png,grad_cam,second answer,-0.6052
+Autooral_dataset/Train/data_train/0112.png,grad_cam,second answer,0.2079
+Autooral_dataset/Train/data_train/0130.png,grad_cam,second answer,-0.7635
+Autooral_dataset/Train/data_train/0308.png,grad_cam,second answer,-0.4889
+Autooral_dataset/Train/data_train/0169.png,grad_cam,second answer,-0.3810
+Autooral_dataset/Train/data_train/0314.png,grad_cam,second answer,-0.1181
+Autooral_dataset/Train/data_train/0319.png,grad_cam,second answer,-0.1842
+Autooral_dataset/Train/data_train/0320.png,grad_cam,second answer,0.1081
+Autooral_dataset/Train/data_train/0321.png,grad_cam,second answer,-0.4435
+Autooral_dataset/Train/data_train/0324.png,grad_cam,second answer,-0.5008
+Autooral_dataset/Train/data_train/0326.png,grad_cam,second answer,-0.5894
+Autooral_dataset/Train/data_train/0327.png,grad_cam,second answer,-0.2251
+Autooral_dataset/Train/data_train/0328.png,grad_cam,second answer,-0.3215
+Autooral_dataset/Train/data_train/0329.png,grad_cam,second answer,-0.3008
+Autooral_dataset/Train/data_train/0331.png,grad_cam,second answer,-0.4845
+Autooral_dataset/Train/data_train/0332.png,grad_cam,second answer,-0.4368
+Autooral_dataset/Train/data_train/0333.png,grad_cam,second answer,-0.4405
+Autooral_dataset/Train/data_train/0334.png,grad_cam,second answer,-0.2011
+Autooral_dataset/Train/data_train/0338.png,grad_cam,second answer,0.0113
+Autooral_dataset/Train/data_train/0342.png,grad_cam,second answer,-0.8057
+Autooral_dataset/Train/data_train/0346.png,grad_cam,second answer,-0.6114
+Autooral_dataset/Train/data_train/0351.png,grad_cam,second answer,-0.0358
+Autooral_dataset/Train/data_train/0356.png,grad_cam,second answer,-0.3189
+Autooral_dataset/Train/data_train/0358.png,grad_cam,second answer,-0.0783
+Autooral_dataset/Train/data_train/0362.png,grad_cam,second answer,0.3761
+Autooral_dataset/Train/data_train/0365.png,grad_cam,second answer,-0.8110
+Autooral_dataset/Train/data_train/0366.png,grad_cam,second answer,-0.6639
+Autooral_dataset/Train/data_train/0368.png,grad_cam,second answer,0.0562
+Autooral_dataset/Train/data_train/0369.png,grad_cam,second answer,0.2896
+Autooral_dataset/Train/data_train/0370.png,grad_cam,second answer,-0.1776
+Autooral_dataset/Train/data_train/0371.png,grad_cam,second answer,-0.5370
+Autooral_dataset/Train/data_train/0372.png,grad_cam,second answer,-0.5544
+Autooral_dataset/Train/data_train/0373.png,grad_cam,second answer,0.0422
+Autooral_dataset/Train/data_train/0374.png,grad_cam,second answer,0.2829
+Autooral_dataset/Train/data_train/0375.png,grad_cam,second answer,-0.5071
+Autooral_dataset/Train/data_train/0376.png,grad_cam,second answer,-0.0549
+Autooral_dataset/Val/data_val/0000.png,grad_cam,second answer,-0.2869
+Autooral_dataset/Val/data_val/0001.png,grad_cam,second answer,-0.1512
+Autooral_dataset/Val/data_val/0003.png,grad_cam,second answer,-0.2889
+Autooral_dataset/Val/data_val/0005.png,grad_cam,second answer,-0.7954
+Autooral_dataset/Val/data_val/0011.png,grad_cam,second answer,-0.4726
+Autooral_dataset/Val/data_val/0012.png,grad_cam,second answer,-0.2720
+Autooral_dataset/Val/data_val/0013.png,grad_cam,second answer,-0.3188
+Autooral_dataset/Val/data_val/0014.png,grad_cam,second answer,-0.2648
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,grad_cam,second answer,-0.5463
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,grad_cam,second answer,-0.3587
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,grad_cam,second answer,-0.1448
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,grad_cam,second answer,-0.3847
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,grad_cam,second answer,-0.1797
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,grad_cam,second answer,-0.5602
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,grad_cam,second answer,-0.4007
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,grad_cam,second answer,-0.5681
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,grad_cam,second answer,-0.7909
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,grad_cam,second answer,-0.7133
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,grad_cam,second answer,-0.5845
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,grad_cam,second answer,-0.5075
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,grad_cam,second answer,-0.6363
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,grad_cam,second answer,-0.6651
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,grad_cam,second answer,-0.6078
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,grad_cam,second answer,-0.4797
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,grad_cam,second answer,-0.4038
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,grad_cam,second answer,-0.0678
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,grad_cam,second answer,-0.2129
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,grad_cam,second answer,-0.1485
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,grad_cam,second answer,-0.0279
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,grad_cam,second answer,-0.1714
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,grad_cam,second answer,-0.1354
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,grad_cam,second answer,-0.2620
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,grad_cam,second answer,0.0360
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,grad_cam,second answer,-0.2759
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,grad_cam,second answer,-0.5512
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,grad_cam,second answer,-0.2300
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,grad_cam,second answer,0.0180
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,grad_cam,second answer,-0.4890
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,grad_cam,second answer,-0.1414
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,grad_cam,second answer,-0.4589
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,grad_cam,second answer,-0.5715
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,grad_cam,second answer,-0.0197
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,grad_cam,second answer,0.1558
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,grad_cam,second answer,-0.1250
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,grad_cam,second answer,-0.8305
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,grad_cam,second answer,0.1139
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,grad_cam,second answer,-0.1749
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,grad_cam,second answer,-0.1745
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,grad_cam,second answer,-0.0480
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,grad_cam,second answer,-0.6132
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,grad_cam,second answer,0.0360
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,grad_cam,second answer,-0.2531
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,grad_cam,second answer,-0.3802
+Autooral_dataset/Test/data_test/0000.png,grad_cam,shuffled 0,-0.3201
+Autooral_dataset/Test/data_test/0001.png,grad_cam,shuffled 0,0.1037
+Autooral_dataset/Test/data_test/0002.png,grad_cam,shuffled 0,-0.0569
+Autooral_dataset/Test/data_test/0003.png,grad_cam,shuffled 0,0.3793
+Autooral_dataset/Test/data_test/0005.png,grad_cam,shuffled 0,0.2254
+Autooral_dataset/Test/data_test/0009.png,grad_cam,shuffled 0,-0.0099
+Autooral_dataset/Test/data_test/0017.png,grad_cam,shuffled 0,0.2645
+Autooral_dataset/Test/data_test/0018.png,grad_cam,shuffled 0,0.2802
+Autooral_dataset/Test/data_test/0019.png,grad_cam,shuffled 0,-0.1502
+Autooral_dataset/Test/data_test/0020.png,grad_cam,shuffled 0,-0.2092
+Autooral_dataset/Test/data_test/0021.png,grad_cam,shuffled 0,-0.3649
+Autooral_dataset/Test/data_test/0023.png,grad_cam,shuffled 0,0.1452
+Autooral_dataset/Test/data_test/0024.png,grad_cam,shuffled 0,0.1758
+Autooral_dataset/Test/data_test/0025.png,grad_cam,shuffled 0,0.4907
+Autooral_dataset/Test/data_test/0026.png,grad_cam,shuffled 0,-0.2212
+Autooral_dataset/Test/data_test/0027.png,grad_cam,shuffled 0,0.2207
+Autooral_dataset/Train/data_train/0002.png,grad_cam,shuffled 0,0.0134
+Autooral_dataset/Train/data_train/0185.png,grad_cam,shuffled 0,0.5607
+Autooral_dataset/Train/data_train/0013.png,grad_cam,shuffled 0,0.1204
+Autooral_dataset/Train/data_train/0188.png,grad_cam,shuffled 0,0.6903
+Autooral_dataset/Train/data_train/0016.png,grad_cam,shuffled 0,0.2236
+Autooral_dataset/Train/data_train/0028.png,grad_cam,shuffled 0,0.3365
+Autooral_dataset/Train/data_train/0213.png,grad_cam,shuffled 0,0.3598
+Autooral_dataset/Train/data_train/0218.png,grad_cam,shuffled 0,0.0616
+Autooral_dataset/Train/data_train/0049.png,grad_cam,shuffled 0,-0.1187
+Autooral_dataset/Train/data_train/0056.png,grad_cam,shuffled 0,-0.0127
+Autooral_dataset/Train/data_train/0057.png,grad_cam,shuffled 0,-0.1076
+Autooral_dataset/Train/data_train/0240.png,grad_cam,shuffled 0,0.2246
+Autooral_dataset/Train/data_train/0243.png,grad_cam,shuffled 0,0.1145
+Autooral_dataset/Train/data_train/0072.png,grad_cam,shuffled 0,0.3482
+Autooral_dataset/Train/data_train/0249.png,grad_cam,shuffled 0,-0.2543
+Autooral_dataset/Train/data_train/0076.png,grad_cam,shuffled 0,0.3221
+Autooral_dataset/Train/data_train/0085.png,grad_cam,shuffled 0,-0.0159
+Autooral_dataset/Train/data_train/0264.png,grad_cam,shuffled 0,-0.1001
+Autooral_dataset/Train/data_train/0270.png,grad_cam,shuffled 0,0.0547
+Autooral_dataset/Train/data_train/0272.png,grad_cam,shuffled 0,-0.1052
+Autooral_dataset/Train/data_train/0109.png,grad_cam,shuffled 0,-0.0858
+Autooral_dataset/Train/data_train/0112.png,grad_cam,shuffled 0,-0.0710
+Autooral_dataset/Train/data_train/0130.png,grad_cam,shuffled 0,0.5406
+Autooral_dataset/Train/data_train/0308.png,grad_cam,shuffled 0,0.2117
+Autooral_dataset/Train/data_train/0169.png,grad_cam,shuffled 0,0.4904
+Autooral_dataset/Train/data_train/0314.png,grad_cam,shuffled 0,-0.0649
+Autooral_dataset/Train/data_train/0319.png,grad_cam,shuffled 0,0.2984
+Autooral_dataset/Train/data_train/0320.png,grad_cam,shuffled 0,-0.1839
+Autooral_dataset/Train/data_train/0321.png,grad_cam,shuffled 0,0.4366
+Autooral_dataset/Train/data_train/0324.png,grad_cam,shuffled 0,0.2255
+Autooral_dataset/Train/data_train/0326.png,grad_cam,shuffled 0,0.2926
+Autooral_dataset/Train/data_train/0327.png,grad_cam,shuffled 0,0.0055
+Autooral_dataset/Train/data_train/0328.png,grad_cam,shuffled 0,-0.1429
+Autooral_dataset/Train/data_train/0329.png,grad_cam,shuffled 0,0.2165
+Autooral_dataset/Train/data_train/0331.png,grad_cam,shuffled 0,-0.4498
+Autooral_dataset/Train/data_train/0332.png,grad_cam,shuffled 0,-0.1394
+Autooral_dataset/Train/data_train/0333.png,grad_cam,shuffled 0,0.1979
+Autooral_dataset/Train/data_train/0334.png,grad_cam,shuffled 0,0.0167
+Autooral_dataset/Train/data_train/0338.png,grad_cam,shuffled 0,-0.0547
+Autooral_dataset/Train/data_train/0342.png,grad_cam,shuffled 0,0.1501
+Autooral_dataset/Train/data_train/0346.png,grad_cam,shuffled 0,-0.0911
+Autooral_dataset/Train/data_train/0351.png,grad_cam,shuffled 0,0.1094
+Autooral_dataset/Train/data_train/0356.png,grad_cam,shuffled 0,-0.1930
+Autooral_dataset/Train/data_train/0358.png,grad_cam,shuffled 0,0.3495
+Autooral_dataset/Train/data_train/0362.png,grad_cam,shuffled 0,-0.1214
+Autooral_dataset/Train/data_train/0365.png,grad_cam,shuffled 0,-0.4311
+Autooral_dataset/Train/data_train/0366.png,grad_cam,shuffled 0,-0.0853
+Autooral_dataset/Train/data_train/0368.png,grad_cam,shuffled 0,0.0824
+Autooral_dataset/Train/data_train/0369.png,grad_cam,shuffled 0,0.7461
+Autooral_dataset/Train/data_train/0370.png,grad_cam,shuffled 0,-0.1731
+Autooral_dataset/Train/data_train/0371.png,grad_cam,shuffled 0,0.3509
+Autooral_dataset/Train/data_train/0372.png,grad_cam,shuffled 0,0.1268
+Autooral_dataset/Train/data_train/0373.png,grad_cam,shuffled 0,-0.1884
+Autooral_dataset/Train/data_train/0374.png,grad_cam,shuffled 0,0.1351
+Autooral_dataset/Train/data_train/0375.png,grad_cam,shuffled 0,0.1682
+Autooral_dataset/Train/data_train/0376.png,grad_cam,shuffled 0,0.2841
+Autooral_dataset/Val/data_val/0000.png,grad_cam,shuffled 0,0.2216
+Autooral_dataset/Val/data_val/0001.png,grad_cam,shuffled 0,0.0284
+Autooral_dataset/Val/data_val/0003.png,grad_cam,shuffled 0,-0.0430
+Autooral_dataset/Val/data_val/0005.png,grad_cam,shuffled 0,0.5117
+Autooral_dataset/Val/data_val/0011.png,grad_cam,shuffled 0,0.0649
+Autooral_dataset/Val/data_val/0012.png,grad_cam,shuffled 0,-0.4778
+Autooral_dataset/Val/data_val/0013.png,grad_cam,shuffled 0,0.0219
+Autooral_dataset/Val/data_val/0014.png,grad_cam,shuffled 0,0.2537
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,grad_cam,shuffled 0,0.2058
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,grad_cam,shuffled 0,0.1718
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,grad_cam,shuffled 0,-0.0899
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,grad_cam,shuffled 0,-0.0617
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,grad_cam,shuffled 0,0.3987
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,grad_cam,shuffled 0,0.1873
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,grad_cam,shuffled 0,0.2673
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,grad_cam,shuffled 0,-0.1325
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,grad_cam,shuffled 0,0.5633
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,grad_cam,shuffled 0,0.4636
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,grad_cam,shuffled 0,0.0404
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,grad_cam,shuffled 0,0.1556
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,grad_cam,shuffled 0,-0.0296
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,grad_cam,shuffled 0,0.1183
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,grad_cam,shuffled 0,-0.0758
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,grad_cam,shuffled 0,-0.2347
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,grad_cam,shuffled 0,0.0456
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,grad_cam,shuffled 0,-0.1937
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,grad_cam,shuffled 0,0.5792
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,grad_cam,shuffled 0,-0.0622
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,grad_cam,shuffled 0,-0.1290
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,grad_cam,shuffled 0,-0.0587
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,grad_cam,shuffled 0,0.4673
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,grad_cam,shuffled 0,0.3116
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,grad_cam,shuffled 0,-0.1413
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,grad_cam,shuffled 0,0.0529
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,grad_cam,shuffled 0,-0.2130
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,grad_cam,shuffled 0,0.0050
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,grad_cam,shuffled 0,-0.0053
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,grad_cam,shuffled 0,0.0260
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,grad_cam,shuffled 0,-0.1753
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,grad_cam,shuffled 0,0.0480
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,grad_cam,shuffled 0,-0.0913
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,grad_cam,shuffled 0,-0.1851
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,grad_cam,shuffled 0,0.1195
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,grad_cam,shuffled 0,0.3930
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,grad_cam,shuffled 0,-0.0336
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,grad_cam,shuffled 0,0.3139
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,grad_cam,shuffled 0,0.1131
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,grad_cam,shuffled 0,-0.0626
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,grad_cam,shuffled 0,-0.0775
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,grad_cam,shuffled 0,0.0431
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,grad_cam,shuffled 0,-0.0275
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,grad_cam,shuffled 0,-0.0585
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,grad_cam,shuffled 0,-0.4208
+Autooral_dataset/Test/data_test/0000.png,grad_cam,shuffled 1,0.0410
+Autooral_dataset/Test/data_test/0001.png,grad_cam,shuffled 1,-0.0716
+Autooral_dataset/Test/data_test/0002.png,grad_cam,shuffled 1,0.2992
+Autooral_dataset/Test/data_test/0003.png,grad_cam,shuffled 1,0.0652
+Autooral_dataset/Test/data_test/0005.png,grad_cam,shuffled 1,0.0186
+Autooral_dataset/Test/data_test/0009.png,grad_cam,shuffled 1,0.0429
+Autooral_dataset/Test/data_test/0017.png,grad_cam,shuffled 1,0.2197
+Autooral_dataset/Test/data_test/0018.png,grad_cam,shuffled 1,0.1707
+Autooral_dataset/Test/data_test/0019.png,grad_cam,shuffled 1,0.1449
+Autooral_dataset/Test/data_test/0020.png,grad_cam,shuffled 1,0.0825
+Autooral_dataset/Test/data_test/0021.png,grad_cam,shuffled 1,0.1549
+Autooral_dataset/Test/data_test/0023.png,grad_cam,shuffled 1,0.1129
+Autooral_dataset/Test/data_test/0024.png,grad_cam,shuffled 1,-0.3457
+Autooral_dataset/Test/data_test/0025.png,grad_cam,shuffled 1,0.2975
+Autooral_dataset/Test/data_test/0026.png,grad_cam,shuffled 1,0.0579
+Autooral_dataset/Test/data_test/0027.png,grad_cam,shuffled 1,0.3326
+Autooral_dataset/Train/data_train/0002.png,grad_cam,shuffled 1,-0.1129
+Autooral_dataset/Train/data_train/0185.png,grad_cam,shuffled 1,0.7625
+Autooral_dataset/Train/data_train/0013.png,grad_cam,shuffled 1,-0.5431
+Autooral_dataset/Train/data_train/0188.png,grad_cam,shuffled 1,0.2489
+Autooral_dataset/Train/data_train/0016.png,grad_cam,shuffled 1,0.0656
+Autooral_dataset/Train/data_train/0028.png,grad_cam,shuffled 1,-0.4349
+Autooral_dataset/Train/data_train/0213.png,grad_cam,shuffled 1,0.1221
+Autooral_dataset/Train/data_train/0218.png,grad_cam,shuffled 1,0.0605
+Autooral_dataset/Train/data_train/0049.png,grad_cam,shuffled 1,-0.2973
+Autooral_dataset/Train/data_train/0056.png,grad_cam,shuffled 1,-0.2844
+Autooral_dataset/Train/data_train/0057.png,grad_cam,shuffled 1,-0.0362
+Autooral_dataset/Train/data_train/0240.png,grad_cam,shuffled 1,-0.4575
+Autooral_dataset/Train/data_train/0243.png,grad_cam,shuffled 1,0.1355
+Autooral_dataset/Train/data_train/0072.png,grad_cam,shuffled 1,-0.3112
+Autooral_dataset/Train/data_train/0249.png,grad_cam,shuffled 1,0.3051
+Autooral_dataset/Train/data_train/0076.png,grad_cam,shuffled 1,0.0792
+Autooral_dataset/Train/data_train/0085.png,grad_cam,shuffled 1,-0.5979
+Autooral_dataset/Train/data_train/0264.png,grad_cam,shuffled 1,-0.3016
+Autooral_dataset/Train/data_train/0270.png,grad_cam,shuffled 1,0.3689
+Autooral_dataset/Train/data_train/0272.png,grad_cam,shuffled 1,0.1181
+Autooral_dataset/Train/data_train/0109.png,grad_cam,shuffled 1,-0.3148
+Autooral_dataset/Train/data_train/0112.png,grad_cam,shuffled 1,-0.1403
+Autooral_dataset/Train/data_train/0130.png,grad_cam,shuffled 1,-0.4819
+Autooral_dataset/Train/data_train/0308.png,grad_cam,shuffled 1,0.1429
+Autooral_dataset/Train/data_train/0169.png,grad_cam,shuffled 1,0.3030
+Autooral_dataset/Train/data_train/0314.png,grad_cam,shuffled 1,0.0675
+Autooral_dataset/Train/data_train/0319.png,grad_cam,shuffled 1,0.3009
+Autooral_dataset/Train/data_train/0320.png,grad_cam,shuffled 1,-0.1411
+Autooral_dataset/Train/data_train/0321.png,grad_cam,shuffled 1,0.4700
+Autooral_dataset/Train/data_train/0324.png,grad_cam,shuffled 1,-0.2770
+Autooral_dataset/Train/data_train/0326.png,grad_cam,shuffled 1,-0.3865
+Autooral_dataset/Train/data_train/0327.png,grad_cam,shuffled 1,0.0935
+Autooral_dataset/Train/data_train/0328.png,grad_cam,shuffled 1,0.1054
+Autooral_dataset/Train/data_train/0329.png,grad_cam,shuffled 1,-0.1483
+Autooral_dataset/Train/data_train/0331.png,grad_cam,shuffled 1,-0.2268
+Autooral_dataset/Train/data_train/0332.png,grad_cam,shuffled 1,-0.0084
+Autooral_dataset/Train/data_train/0333.png,grad_cam,shuffled 1,0.0981
+Autooral_dataset/Train/data_train/0334.png,grad_cam,shuffled 1,-0.1077
+Autooral_dataset/Train/data_train/0338.png,grad_cam,shuffled 1,0.6525
+Autooral_dataset/Train/data_train/0342.png,grad_cam,shuffled 1,0.0236
+Autooral_dataset/Train/data_train/0346.png,grad_cam,shuffled 1,-0.1174
+Autooral_dataset/Train/data_train/0351.png,grad_cam,shuffled 1,-0.0119
+Autooral_dataset/Train/data_train/0356.png,grad_cam,shuffled 1,0.1313
+Autooral_dataset/Train/data_train/0358.png,grad_cam,shuffled 1,-0.4082
+Autooral_dataset/Train/data_train/0362.png,grad_cam,shuffled 1,0.0884
+Autooral_dataset/Train/data_train/0365.png,grad_cam,shuffled 1,-0.1966
+Autooral_dataset/Train/data_train/0366.png,grad_cam,shuffled 1,0.0073
+Autooral_dataset/Train/data_train/0368.png,grad_cam,shuffled 1,0.0473
+Autooral_dataset/Train/data_train/0369.png,grad_cam,shuffled 1,0.2636
+Autooral_dataset/Train/data_train/0370.png,grad_cam,shuffled 1,-0.1934
+Autooral_dataset/Train/data_train/0371.png,grad_cam,shuffled 1,0.1634
+Autooral_dataset/Train/data_train/0372.png,grad_cam,shuffled 1,-0.3219
+Autooral_dataset/Train/data_train/0373.png,grad_cam,shuffled 1,-0.4557
+Autooral_dataset/Train/data_train/0374.png,grad_cam,shuffled 1,0.1227
+Autooral_dataset/Train/data_train/0375.png,grad_cam,shuffled 1,-0.1657
+Autooral_dataset/Train/data_train/0376.png,grad_cam,shuffled 1,-0.4934
+Autooral_dataset/Val/data_val/0000.png,grad_cam,shuffled 1,-0.3556
+Autooral_dataset/Val/data_val/0001.png,grad_cam,shuffled 1,0.0414
+Autooral_dataset/Val/data_val/0003.png,grad_cam,shuffled 1,0.1811
+Autooral_dataset/Val/data_val/0005.png,grad_cam,shuffled 1,-0.2330
+Autooral_dataset/Val/data_val/0011.png,grad_cam,shuffled 1,0.4979
+Autooral_dataset/Val/data_val/0012.png,grad_cam,shuffled 1,-0.1558
+Autooral_dataset/Val/data_val/0013.png,grad_cam,shuffled 1,0.0262
+Autooral_dataset/Val/data_val/0014.png,grad_cam,shuffled 1,-0.0986
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,grad_cam,shuffled 1,-0.0403
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,grad_cam,shuffled 1,0.0889
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,grad_cam,shuffled 1,-0.0978
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,grad_cam,shuffled 1,-0.1302
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,grad_cam,shuffled 1,-0.2052
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,grad_cam,shuffled 1,-0.3967
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,grad_cam,shuffled 1,-0.3196
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,grad_cam,shuffled 1,-0.1503
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,grad_cam,shuffled 1,0.2962
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,grad_cam,shuffled 1,0.2237
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,grad_cam,shuffled 1,-0.1478
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,grad_cam,shuffled 1,-0.0611
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,grad_cam,shuffled 1,-0.3679
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,grad_cam,shuffled 1,0.0535
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,grad_cam,shuffled 1,-0.1272
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,grad_cam,shuffled 1,-0.3202
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,grad_cam,shuffled 1,-0.2168
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,grad_cam,shuffled 1,-0.2195
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,grad_cam,shuffled 1,-0.2453
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,grad_cam,shuffled 1,0.0110
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,grad_cam,shuffled 1,-0.2753
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,grad_cam,shuffled 1,-0.2225
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,grad_cam,shuffled 1,0.5185
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,grad_cam,shuffled 1,0.1819
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,grad_cam,shuffled 1,-0.1013
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,grad_cam,shuffled 1,0.2791
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,grad_cam,shuffled 1,-0.2603
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,grad_cam,shuffled 1,0.0203
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,grad_cam,shuffled 1,0.0723
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,grad_cam,shuffled 1,-0.1875
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,grad_cam,shuffled 1,-0.2016
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,grad_cam,shuffled 1,0.0463
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,grad_cam,shuffled 1,-0.1487
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,grad_cam,shuffled 1,-0.2699
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,grad_cam,shuffled 1,-0.0655
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,grad_cam,shuffled 1,0.1774
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,grad_cam,shuffled 1,0.2953
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,grad_cam,shuffled 1,0.2386
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,grad_cam,shuffled 1,0.1141
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,grad_cam,shuffled 1,-0.1395
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,grad_cam,shuffled 1,-0.0691
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,grad_cam,shuffled 1,-0.1275
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,grad_cam,shuffled 1,-0.1168
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,grad_cam,shuffled 1,-0.0806
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,grad_cam,shuffled 1,-0.2614
+Autooral_dataset/Test/data_test/0000.png,grad_cam,shuffled 2,0.3834
+Autooral_dataset/Test/data_test/0001.png,grad_cam,shuffled 2,-0.2391
+Autooral_dataset/Test/data_test/0002.png,grad_cam,shuffled 2,0.0951
+Autooral_dataset/Test/data_test/0003.png,grad_cam,shuffled 2,-0.3649
+Autooral_dataset/Test/data_test/0005.png,grad_cam,shuffled 2,-0.1731
+Autooral_dataset/Test/data_test/0009.png,grad_cam,shuffled 2,-0.0604
+Autooral_dataset/Test/data_test/0017.png,grad_cam,shuffled 2,0.4484
+Autooral_dataset/Test/data_test/0018.png,grad_cam,shuffled 2,-0.0533
+Autooral_dataset/Test/data_test/0019.png,grad_cam,shuffled 2,-0.1795
+Autooral_dataset/Test/data_test/0020.png,grad_cam,shuffled 2,-0.1762
+Autooral_dataset/Test/data_test/0021.png,grad_cam,shuffled 2,-0.1320
+Autooral_dataset/Test/data_test/0023.png,grad_cam,shuffled 2,-0.1297
+Autooral_dataset/Test/data_test/0024.png,grad_cam,shuffled 2,0.3030
+Autooral_dataset/Test/data_test/0025.png,grad_cam,shuffled 2,-0.3940
+Autooral_dataset/Test/data_test/0026.png,grad_cam,shuffled 2,-0.0193
+Autooral_dataset/Test/data_test/0027.png,grad_cam,shuffled 2,0.1234
+Autooral_dataset/Train/data_train/0002.png,grad_cam,shuffled 2,-0.0022
+Autooral_dataset/Train/data_train/0185.png,grad_cam,shuffled 2,-0.2602
+Autooral_dataset/Train/data_train/0013.png,grad_cam,shuffled 2,0.3969
+Autooral_dataset/Train/data_train/0188.png,grad_cam,shuffled 2,-0.5188
+Autooral_dataset/Train/data_train/0016.png,grad_cam,shuffled 2,0.0734
+Autooral_dataset/Train/data_train/0028.png,grad_cam,shuffled 2,0.4069
+Autooral_dataset/Train/data_train/0213.png,grad_cam,shuffled 2,-0.3903
+Autooral_dataset/Train/data_train/0218.png,grad_cam,shuffled 2,-0.1008
+Autooral_dataset/Train/data_train/0049.png,grad_cam,shuffled 2,0.0925
+Autooral_dataset/Train/data_train/0056.png,grad_cam,shuffled 2,-0.0412
+Autooral_dataset/Train/data_train/0057.png,grad_cam,shuffled 2,0.0029
+Autooral_dataset/Train/data_train/0240.png,grad_cam,shuffled 2,0.3196
+Autooral_dataset/Train/data_train/0243.png,grad_cam,shuffled 2,-0.1528
+Autooral_dataset/Train/data_train/0072.png,grad_cam,shuffled 2,0.2419
+Autooral_dataset/Train/data_train/0249.png,grad_cam,shuffled 2,-0.3158
+Autooral_dataset/Train/data_train/0076.png,grad_cam,shuffled 2,-0.3129
+Autooral_dataset/Train/data_train/0085.png,grad_cam,shuffled 2,0.3770
+Autooral_dataset/Train/data_train/0264.png,grad_cam,shuffled 2,0.1986
+Autooral_dataset/Train/data_train/0270.png,grad_cam,shuffled 2,-0.0500
+Autooral_dataset/Train/data_train/0272.png,grad_cam,shuffled 2,-0.4012
+Autooral_dataset/Train/data_train/0109.png,grad_cam,shuffled 2,0.1940
+Autooral_dataset/Train/data_train/0112.png,grad_cam,shuffled 2,0.0172
+Autooral_dataset/Train/data_train/0130.png,grad_cam,shuffled 2,0.5535
+Autooral_dataset/Train/data_train/0308.png,grad_cam,shuffled 2,0.1337
+Autooral_dataset/Train/data_train/0169.png,grad_cam,shuffled 2,-0.2252
+Autooral_dataset/Train/data_train/0314.png,grad_cam,shuffled 2,0.0445
+Autooral_dataset/Train/data_train/0319.png,grad_cam,shuffled 2,-0.3296
+Autooral_dataset/Train/data_train/0320.png,grad_cam,shuffled 2,0.0089
+Autooral_dataset/Train/data_train/0321.png,grad_cam,shuffled 2,-0.2422
+Autooral_dataset/Train/data_train/0324.png,grad_cam,shuffled 2,-0.3541
+Autooral_dataset/Train/data_train/0326.png,grad_cam,shuffled 2,-0.5541
+Autooral_dataset/Train/data_train/0327.png,grad_cam,shuffled 2,-0.0636
+Autooral_dataset/Train/data_train/0328.png,grad_cam,shuffled 2,0.1401
+Autooral_dataset/Train/data_train/0329.png,grad_cam,shuffled 2,-0.4261
+Autooral_dataset/Train/data_train/0331.png,grad_cam,shuffled 2,0.3490
+Autooral_dataset/Train/data_train/0332.png,grad_cam,shuffled 2,-0.0285
+Autooral_dataset/Train/data_train/0333.png,grad_cam,shuffled 2,-0.0982
+Autooral_dataset/Train/data_train/0334.png,grad_cam,shuffled 2,-0.1471
+Autooral_dataset/Train/data_train/0338.png,grad_cam,shuffled 2,-0.4576
+Autooral_dataset/Train/data_train/0342.png,grad_cam,shuffled 2,-0.2060
+Autooral_dataset/Train/data_train/0346.png,grad_cam,shuffled 2,0.0734
+Autooral_dataset/Train/data_train/0351.png,grad_cam,shuffled 2,0.0321
+Autooral_dataset/Train/data_train/0356.png,grad_cam,shuffled 2,-0.1615
+Autooral_dataset/Train/data_train/0358.png,grad_cam,shuffled 2,0.3022
+Autooral_dataset/Train/data_train/0362.png,grad_cam,shuffled 2,-0.1560
+Autooral_dataset/Train/data_train/0365.png,grad_cam,shuffled 2,0.4435
+Autooral_dataset/Train/data_train/0366.png,grad_cam,shuffled 2,0.0502
+Autooral_dataset/Train/data_train/0368.png,grad_cam,shuffled 2,0.0018
+Autooral_dataset/Train/data_train/0369.png,grad_cam,shuffled 2,-0.7581
+Autooral_dataset/Train/data_train/0370.png,grad_cam,shuffled 2,0.3393
+Autooral_dataset/Train/data_train/0371.png,grad_cam,shuffled 2,-0.2767
+Autooral_dataset/Train/data_train/0372.png,grad_cam,shuffled 2,-0.2597
+Autooral_dataset/Train/data_train/0373.png,grad_cam,shuffled 2,0.3894
+Autooral_dataset/Train/data_train/0374.png,grad_cam,shuffled 2,-0.1378
+Autooral_dataset/Train/data_train/0375.png,grad_cam,shuffled 2,0.0539
+Autooral_dataset/Train/data_train/0376.png,grad_cam,shuffled 2,-0.2905
+Autooral_dataset/Val/data_val/0000.png,grad_cam,shuffled 2,-0.3236
+Autooral_dataset/Val/data_val/0001.png,grad_cam,shuffled 2,-0.0263
+Autooral_dataset/Val/data_val/0003.png,grad_cam,shuffled 2,0.0354
+Autooral_dataset/Val/data_val/0005.png,grad_cam,shuffled 2,-0.6033
+Autooral_dataset/Val/data_val/0011.png,grad_cam,shuffled 2,-0.3137
+Autooral_dataset/Val/data_val/0012.png,grad_cam,shuffled 2,0.4203
+Autooral_dataset/Val/data_val/0013.png,grad_cam,shuffled 2,0.0321
+Autooral_dataset/Val/data_val/0014.png,grad_cam,shuffled 2,0.1233
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,grad_cam,shuffled 2,-0.2408
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,grad_cam,shuffled 2,0.0408
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,grad_cam,shuffled 2,0.0227
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,grad_cam,shuffled 2,0.1324
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,grad_cam,shuffled 2,-0.3274
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,grad_cam,shuffled 2,-0.5035
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,grad_cam,shuffled 2,-0.5771
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,grad_cam,shuffled 2,0.1570
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,grad_cam,shuffled 2,-0.5024
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,grad_cam,shuffled 2,-0.5368
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,grad_cam,shuffled 2,0.0277
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,grad_cam,shuffled 2,-0.2686
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,grad_cam,shuffled 2,-0.2716
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,grad_cam,shuffled 2,-0.1487
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,grad_cam,shuffled 2,0.0447
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,grad_cam,shuffled 2,0.2701
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,grad_cam,shuffled 2,-0.2077
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,grad_cam,shuffled 2,0.1242
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,grad_cam,shuffled 2,-0.5429
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,grad_cam,shuffled 2,0.0150
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,grad_cam,shuffled 2,-0.0023
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,grad_cam,shuffled 2,-0.0283
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,grad_cam,shuffled 2,-0.4638
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,grad_cam,shuffled 2,-0.3266
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,grad_cam,shuffled 2,0.1185
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,grad_cam,shuffled 2,-0.2687
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,grad_cam,shuffled 2,0.1788
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,grad_cam,shuffled 2,0.0597
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,grad_cam,shuffled 2,0.1510
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,grad_cam,shuffled 2,0.1375
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,grad_cam,shuffled 2,0.1957
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,grad_cam,shuffled 2,-0.1152
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,grad_cam,shuffled 2,0.0264
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,grad_cam,shuffled 2,-0.2507
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,grad_cam,shuffled 2,-0.1888
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,grad_cam,shuffled 2,-0.4462
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,grad_cam,shuffled 2,-0.3623
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,grad_cam,shuffled 2,-0.2726
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,grad_cam,shuffled 2,-0.3398
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,grad_cam,shuffled 2,0.0507
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,grad_cam,shuffled 2,-0.0539
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,grad_cam,shuffled 2,-0.1800
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,grad_cam,shuffled 2,-0.1244
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,grad_cam,shuffled 2,0.0505
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,grad_cam,shuffled 2,0.1910
+Autooral_dataset/Test/data_test/0000.png,grad_cam,shuffled 3,-0.4112
+Autooral_dataset/Test/data_test/0001.png,grad_cam,shuffled 3,0.1806
+Autooral_dataset/Test/data_test/0002.png,grad_cam,shuffled 3,-0.1136
+Autooral_dataset/Test/data_test/0003.png,grad_cam,shuffled 3,0.4005
+Autooral_dataset/Test/data_test/0005.png,grad_cam,shuffled 3,0.1653
+Autooral_dataset/Test/data_test/0009.png,grad_cam,shuffled 3,0.1389
+Autooral_dataset/Test/data_test/0017.png,grad_cam,shuffled 3,-0.3829
+Autooral_dataset/Test/data_test/0018.png,grad_cam,shuffled 3,0.1903
+Autooral_dataset/Test/data_test/0019.png,grad_cam,shuffled 3,0.1100
+Autooral_dataset/Test/data_test/0020.png,grad_cam,shuffled 3,-0.3862
+Autooral_dataset/Test/data_test/0021.png,grad_cam,shuffled 3,-0.1577
+Autooral_dataset/Test/data_test/0023.png,grad_cam,shuffled 3,0.0713
+Autooral_dataset/Test/data_test/0024.png,grad_cam,shuffled 3,-0.1130
+Autooral_dataset/Test/data_test/0025.png,grad_cam,shuffled 3,0.3801
+Autooral_dataset/Test/data_test/0026.png,grad_cam,shuffled 3,0.0097
+Autooral_dataset/Test/data_test/0027.png,grad_cam,shuffled 3,-0.0436
+Autooral_dataset/Train/data_train/0002.png,grad_cam,shuffled 3,0.0218
+Autooral_dataset/Train/data_train/0185.png,grad_cam,shuffled 3,-0.2745
+Autooral_dataset/Train/data_train/0013.png,grad_cam,shuffled 3,-0.4427
+Autooral_dataset/Train/data_train/0188.png,grad_cam,shuffled 3,0.7320
+Autooral_dataset/Train/data_train/0016.png,grad_cam,shuffled 3,0.2562
+Autooral_dataset/Train/data_train/0028.png,grad_cam,shuffled 3,-0.0136
+Autooral_dataset/Train/data_train/0213.png,grad_cam,shuffled 3,0.3755
+Autooral_dataset/Train/data_train/0218.png,grad_cam,shuffled 3,0.1513
+Autooral_dataset/Train/data_train/0049.png,grad_cam,shuffled 3,-0.0607
+Autooral_dataset/Train/data_train/0056.png,grad_cam,shuffled 3,0.0862
+Autooral_dataset/Train/data_train/0057.png,grad_cam,shuffled 3,-0.1607
+Autooral_dataset/Train/data_train/0240.png,grad_cam,shuffled 3,-0.1568
+Autooral_dataset/Train/data_train/0243.png,grad_cam,shuffled 3,0.1777
+Autooral_dataset/Train/data_train/0072.png,grad_cam,shuffled 3,-0.1033
+Autooral_dataset/Train/data_train/0249.png,grad_cam,shuffled 3,-0.1179
+Autooral_dataset/Train/data_train/0076.png,grad_cam,shuffled 3,0.3014
+Autooral_dataset/Train/data_train/0085.png,grad_cam,shuffled 3,-0.6298
+Autooral_dataset/Train/data_train/0264.png,grad_cam,shuffled 3,-0.3976
+Autooral_dataset/Train/data_train/0270.png,grad_cam,shuffled 3,0.0902
+Autooral_dataset/Train/data_train/0272.png,grad_cam,shuffled 3,-0.4040
+Autooral_dataset/Train/data_train/0109.png,grad_cam,shuffled 3,-0.4760
+Autooral_dataset/Train/data_train/0112.png,grad_cam,shuffled 3,-0.0334
+Autooral_dataset/Train/data_train/0130.png,grad_cam,shuffled 3,0.5263
+Autooral_dataset/Train/data_train/0308.png,grad_cam,shuffled 3,0.3917
+Autooral_dataset/Train/data_train/0169.png,grad_cam,shuffled 3,0.3940
+Autooral_dataset/Train/data_train/0314.png,grad_cam,shuffled 3,-0.0652
+Autooral_dataset/Train/data_train/0319.png,grad_cam,shuffled 3,0.3450
+Autooral_dataset/Train/data_train/0320.png,grad_cam,shuffled 3,-0.1853
+Autooral_dataset/Train/data_train/0321.png,grad_cam,shuffled 3,0.2863
+Autooral_dataset/Train/data_train/0324.png,grad_cam,shuffled 3,0.1918
+Autooral_dataset/Train/data_train/0326.png,grad_cam,shuffled 3,0.4938
+Autooral_dataset/Train/data_train/0327.png,grad_cam,shuffled 3,0.0348
+Autooral_dataset/Train/data_train/0328.png,grad_cam,shuffled 3,-0.2328
+Autooral_dataset/Train/data_train/0329.png,grad_cam,shuffled 3,0.3776
+Autooral_dataset/Train/data_train/0331.png,grad_cam,shuffled 3,-0.2481
+Autooral_dataset/Train/data_train/0332.png,grad_cam,shuffled 3,-0.1888
+Autooral_dataset/Train/data_train/0333.png,grad_cam,shuffled 3,0.1797
+Autooral_dataset/Train/data_train/0334.png,grad_cam,shuffled 3,0.2230
+Autooral_dataset/Train/data_train/0338.png,grad_cam,shuffled 3,0.6036
+Autooral_dataset/Train/data_train/0342.png,grad_cam,shuffled 3,0.2037
+Autooral_dataset/Train/data_train/0346.png,grad_cam,shuffled 3,-0.0443
+Autooral_dataset/Train/data_train/0351.png,grad_cam,shuffled 3,0.1091
+Autooral_dataset/Train/data_train/0356.png,grad_cam,shuffled 3,-0.2303
+Autooral_dataset/Train/data_train/0358.png,grad_cam,shuffled 3,0.0646
+Autooral_dataset/Train/data_train/0362.png,grad_cam,shuffled 3,0.1593
+Autooral_dataset/Train/data_train/0365.png,grad_cam,shuffled 3,-0.4626
+Autooral_dataset/Train/data_train/0366.png,grad_cam,shuffled 3,-0.0531
+Autooral_dataset/Train/data_train/0368.png,grad_cam,shuffled 3,0.2012
+Autooral_dataset/Train/data_train/0369.png,grad_cam,shuffled 3,0.8107
+Autooral_dataset/Train/data_train/0370.png,grad_cam,shuffled 3,-0.4678
+Autooral_dataset/Train/data_train/0371.png,grad_cam,shuffled 3,0.3313
+Autooral_dataset/Train/data_train/0372.png,grad_cam,shuffled 3,0.4508
+Autooral_dataset/Train/data_train/0373.png,grad_cam,shuffled 3,0.5189
+Autooral_dataset/Train/data_train/0374.png,grad_cam,shuffled 3,0.2194
+Autooral_dataset/Train/data_train/0375.png,grad_cam,shuffled 3,-0.0360
+Autooral_dataset/Train/data_train/0376.png,grad_cam,shuffled 3,0.3760
+Autooral_dataset/Val/data_val/0000.png,grad_cam,shuffled 3,0.2872
+Autooral_dataset/Val/data_val/0001.png,grad_cam,shuffled 3,0.0601
+Autooral_dataset/Val/data_val/0003.png,grad_cam,shuffled 3,-0.0152
+Autooral_dataset/Val/data_val/0005.png,grad_cam,shuffled 3,0.6234
+Autooral_dataset/Val/data_val/0011.png,grad_cam,shuffled 3,0.3551
+Autooral_dataset/Val/data_val/0012.png,grad_cam,shuffled 3,-0.2717
+Autooral_dataset/Val/data_val/0013.png,grad_cam,shuffled 3,0.1491
+Autooral_dataset/Val/data_val/0014.png,grad_cam,shuffled 3,0.0882
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,grad_cam,shuffled 3,0.1758
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,grad_cam,shuffled 3,-0.0896
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,grad_cam,shuffled 3,-0.4314
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,grad_cam,shuffled 3,-0.0789
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,grad_cam,shuffled 3,0.4050
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,grad_cam,shuffled 3,0.4300
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,grad_cam,shuffled 3,0.5478
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,grad_cam,shuffled 3,-0.0763
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,grad_cam,shuffled 3,0.3601
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,grad_cam,shuffled 3,0.6154
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,grad_cam,shuffled 3,0.0116
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,grad_cam,shuffled 3,0.4012
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,grad_cam,shuffled 3,-0.0866
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,grad_cam,shuffled 3,0.1392
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,grad_cam,shuffled 3,0.0418
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,grad_cam,shuffled 3,0.4001
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,grad_cam,shuffled 3,-0.1692
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,grad_cam,shuffled 3,0.2418
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,grad_cam,shuffled 3,0.6754
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,grad_cam,shuffled 3,-0.0318
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,grad_cam,shuffled 3,0.0360
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,grad_cam,shuffled 3,0.1207
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,grad_cam,shuffled 3,0.4664
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,grad_cam,shuffled 3,0.3267
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,grad_cam,shuffled 3,-0.1673
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,grad_cam,shuffled 3,-0.2726
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,grad_cam,shuffled 3,-0.1650
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,grad_cam,shuffled 3,-0.0286
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,grad_cam,shuffled 3,-0.1194
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,grad_cam,shuffled 3,0.1736
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,grad_cam,shuffled 3,-0.2302
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,grad_cam,shuffled 3,0.1383
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,grad_cam,shuffled 3,-0.0386
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,grad_cam,shuffled 3,0.1798
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,grad_cam,shuffled 3,0.2099
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,grad_cam,shuffled 3,0.4335
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,grad_cam,shuffled 3,-0.3236
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,grad_cam,shuffled 3,0.2667
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,grad_cam,shuffled 3,-0.2889
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,grad_cam,shuffled 3,-0.3382
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,grad_cam,shuffled 3,-0.3493
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,grad_cam,shuffled 3,0.1798
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,grad_cam,shuffled 3,0.1164
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,grad_cam,shuffled 3,-0.0837
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,grad_cam,shuffled 3,0.3267
+Autooral_dataset/Test/data_test/0000.png,grad_cam,shuffled 4,-0.4282
+Autooral_dataset/Test/data_test/0001.png,grad_cam,shuffled 4,0.2581
+Autooral_dataset/Test/data_test/0002.png,grad_cam,shuffled 4,-0.1425
+Autooral_dataset/Test/data_test/0003.png,grad_cam,shuffled 4,0.3943
+Autooral_dataset/Test/data_test/0005.png,grad_cam,shuffled 4,0.1268
+Autooral_dataset/Test/data_test/0009.png,grad_cam,shuffled 4,0.1190
+Autooral_dataset/Test/data_test/0017.png,grad_cam,shuffled 4,0.4906
+Autooral_dataset/Test/data_test/0018.png,grad_cam,shuffled 4,-0.2797
+Autooral_dataset/Test/data_test/0019.png,grad_cam,shuffled 4,0.1058
+Autooral_dataset/Test/data_test/0020.png,grad_cam,shuffled 4,0.1206
+Autooral_dataset/Test/data_test/0021.png,grad_cam,shuffled 4,0.3708
+Autooral_dataset/Test/data_test/0023.png,grad_cam,shuffled 4,0.1139
+Autooral_dataset/Test/data_test/0024.png,grad_cam,shuffled 4,-0.1035
+Autooral_dataset/Test/data_test/0025.png,grad_cam,shuffled 4,0.3501
+Autooral_dataset/Test/data_test/0026.png,grad_cam,shuffled 4,-0.1495
+Autooral_dataset/Test/data_test/0027.png,grad_cam,shuffled 4,0.1546
+Autooral_dataset/Train/data_train/0002.png,grad_cam,shuffled 4,0.0586
+Autooral_dataset/Train/data_train/0185.png,grad_cam,shuffled 4,-0.3816
+Autooral_dataset/Train/data_train/0013.png,grad_cam,shuffled 4,0.1103
+Autooral_dataset/Train/data_train/0188.png,grad_cam,shuffled 4,0.6399
+Autooral_dataset/Train/data_train/0016.png,grad_cam,shuffled 4,-0.2746
+Autooral_dataset/Train/data_train/0028.png,grad_cam,shuffled 4,-0.1566
+Autooral_dataset/Train/data_train/0213.png,grad_cam,shuffled 4,0.3013
+Autooral_dataset/Train/data_train/0218.png,grad_cam,shuffled 4,0.1120
+Autooral_dataset/Train/data_train/0049.png,grad_cam,shuffled 4,0.0137
+Autooral_dataset/Train/data_train/0056.png,grad_cam,shuffled 4,0.0518
+Autooral_dataset/Train/data_train/0057.png,grad_cam,shuffled 4,0.1789
+Autooral_dataset/Train/data_train/0240.png,grad_cam,shuffled 4,-0.1682
+Autooral_dataset/Train/data_train/0243.png,grad_cam,shuffled 4,0.2168
+Autooral_dataset/Train/data_train/0072.png,grad_cam,shuffled 4,-0.1434
+Autooral_dataset/Train/data_train/0249.png,grad_cam,shuffled 4,0.2392
+Autooral_dataset/Train/data_train/0076.png,grad_cam,shuffled 4,0.3478
+Autooral_dataset/Train/data_train/0085.png,grad_cam,shuffled 4,0.3334
+Autooral_dataset/Train/data_train/0264.png,grad_cam,shuffled 4,0.1466
+Autooral_dataset/Train/data_train/0270.png,grad_cam,shuffled 4,0.1190
+Autooral_dataset/Train/data_train/0272.png,grad_cam,shuffled 4,-0.2921
+Autooral_dataset/Train/data_train/0109.png,grad_cam,shuffled 4,0.3995
+Autooral_dataset/Train/data_train/0112.png,grad_cam,shuffled 4,-0.0467
+Autooral_dataset/Train/data_train/0130.png,grad_cam,shuffled 4,-0.5291
+Autooral_dataset/Train/data_train/0308.png,grad_cam,shuffled 4,-0.3223
+Autooral_dataset/Train/data_train/0169.png,grad_cam,shuffled 4,0.3048
+Autooral_dataset/Train/data_train/0314.png,grad_cam,shuffled 4,-0.1277
+Autooral_dataset/Train/data_train/0319.png,grad_cam,shuffled 4,0.3337
+Autooral_dataset/Train/data_train/0320.png,grad_cam,shuffled 4,-0.2386
+Autooral_dataset/Train/data_train/0321.png,grad_cam,shuffled 4,0.2545
+Autooral_dataset/Train/data_train/0324.png,grad_cam,shuffled 4,0.1011
+Autooral_dataset/Train/data_train/0326.png,grad_cam,shuffled 4,0.5046
+Autooral_dataset/Train/data_train/0327.png,grad_cam,shuffled 4,0.0388
+Autooral_dataset/Train/data_train/0328.png,grad_cam,shuffled 4,-0.3250
+Autooral_dataset/Train/data_train/0329.png,grad_cam,shuffled 4,0.3618
+Autooral_dataset/Train/data_train/0331.png,grad_cam,shuffled 4,-0.2891
+Autooral_dataset/Train/data_train/0332.png,grad_cam,shuffled 4,0.0919
+Autooral_dataset/Train/data_train/0333.png,grad_cam,shuffled 4,0.1857
+Autooral_dataset/Train/data_train/0334.png,grad_cam,shuffled 4,0.1735
+Autooral_dataset/Train/data_train/0338.png,grad_cam,shuffled 4,-0.5595
+Autooral_dataset/Train/data_train/0342.png,grad_cam,shuffled 4,0.2052
+Autooral_dataset/Train/data_train/0346.png,grad_cam,shuffled 4,-0.0499
+Autooral_dataset/Train/data_train/0351.png,grad_cam,shuffled 4,-0.0818
+Autooral_dataset/Train/data_train/0356.png,grad_cam,shuffled 4,0.1933
+Autooral_dataset/Train/data_train/0358.png,grad_cam,shuffled 4,-0.2810
+Autooral_dataset/Train/data_train/0362.png,grad_cam,shuffled 4,0.1887
+Autooral_dataset/Train/data_train/0365.png,grad_cam,shuffled 4,-0.4227
+Autooral_dataset/Train/data_train/0366.png,grad_cam,shuffled 4,-0.0531
+Autooral_dataset/Train/data_train/0368.png,grad_cam,shuffled 4,-0.0721
+Autooral_dataset/Train/data_train/0369.png,grad_cam,shuffled 4,0.7627
+Autooral_dataset/Train/data_train/0370.png,grad_cam,shuffled 4,-0.5273
+Autooral_dataset/Train/data_train/0371.png,grad_cam,shuffled 4,0.3132
+Autooral_dataset/Train/data_train/0372.png,grad_cam,shuffled 4,0.4823
+Autooral_dataset/Train/data_train/0373.png,grad_cam,shuffled 4,-0.4036
+Autooral_dataset/Train/data_train/0374.png,grad_cam,shuffled 4,0.3101
+Autooral_dataset/Train/data_train/0375.png,grad_cam,shuffled 4,-0.2297
+Autooral_dataset/Train/data_train/0376.png,grad_cam,shuffled 4,0.4439
+Autooral_dataset/Val/data_val/0000.png,grad_cam,shuffled 4,0.1516
+Autooral_dataset/Val/data_val/0001.png,grad_cam,shuffled 4,0.0388
+Autooral_dataset/Val/data_val/0003.png,grad_cam,shuffled 4,-0.0380
+Autooral_dataset/Val/data_val/0005.png,grad_cam,shuffled 4,0.6297
+Autooral_dataset/Val/data_val/0011.png,grad_cam,shuffled 4,-0.3106
+Autooral_dataset/Val/data_val/0012.png,grad_cam,shuffled 4,-0.2682
+Autooral_dataset/Val/data_val/0013.png,grad_cam,shuffled 4,-0.0136
+Autooral_dataset/Val/data_val/0014.png,grad_cam,shuffled 4,-0.2163
+Dataset/Shuvro Dental/Cancer/cancer_251.jpg,grad_cam,shuffled 4,0.1898
+Dataset/Shuvro Dental/Cancer/cancer_260.jpg,grad_cam,shuffled 4,-0.1866
+Dataset/Uposhomo Dental/Cancer/cancer_86.jpg,grad_cam,shuffled 4,0.1482
+Dataset/Mitford Hospital/Cancer/cancer_12.jpg,grad_cam,shuffled 4,-0.1207
+Dataset/Shuvro Dental/Cancer/cancer_238.jpg,grad_cam,shuffled 4,0.3588
+Dataset/Shuvro Dental/Cancer/cancer_139.jpg,grad_cam,shuffled 4,-0.0104
+Dataset/Uposhomo Dental/Cancer/cancer_115.jpg,grad_cam,shuffled 4,0.5401
+Dataset/Shuvro Dental/Cancer/cancer_142.jpg,grad_cam,shuffled 4,-0.0384
+Dataset/Uposhomo Dental/Cancer/cancer_118.jpg,grad_cam,shuffled 4,0.2832
+Dataset/Mitford Hospital/Cancer/cancer_44.jpg,grad_cam,shuffled 4,0.5206
+Dataset/Shuvro Dental/Cancer/cancer_277.jpg,grad_cam,shuffled 4,0.0647
+Dataset/Mitford Hospital/Cancer/cancer_45.jpg,grad_cam,shuffled 4,0.3524
+Dataset/Uposhomo Dental/Cancer/cancer_96.jpg,grad_cam,shuffled 4,-0.3277
+Dataset/Uposhomo Dental/Cancer/cancer_97.jpg,grad_cam,shuffled 4,0.1575
+Dataset/Reshmi Dental/Cancer/cancer_298.jpg,grad_cam,shuffled 4,0.1719
+Dataset/Shuvro Dental/Cancer/cancer_274.jpg,grad_cam,shuffled 4,-0.3790
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_234.jpg,grad_cam,shuffled 4,0.0920
+Dataset/Shuvro Dental/Cancer/cancer_153.jpg,grad_cam,shuffled 4,-0.2353
+Dataset/Uposhomo Dental/Cancer/cancer_105.jpg,grad_cam,shuffled 4,0.5722
+Dataset/Shuvro Dental/Cancer/cancer_231.jpg,grad_cam,shuffled 4,-0.0671
+Dataset/Shuvro Dental/Cancer/cancer_157.jpg,grad_cam,shuffled 4,0.0315
+Dataset/Shuvro Dental/Cancer/cancer_208.jpg,grad_cam,shuffled 4,0.0355
+Dataset/Mitford Hospital/Cancer/cancer_59.jpg,grad_cam,shuffled 4,0.4647
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_106.jpg,grad_cam,shuffled 4,0.3516
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_210.jpg,grad_cam,shuffled 4,-0.1577
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_425.jpg,grad_cam,shuffled 4,0.2747
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_111.jpg,grad_cam,shuffled 4,-0.1512
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_462.jpg,grad_cam,shuffled 4,0.1715
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_413.jpg,grad_cam,shuffled 4,0.0489
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_464.jpg,grad_cam,shuffled 4,-0.1673
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_441.jpg,grad_cam,shuffled 4,-0.1786
+Dataset/Reshmi Dental/Non_Cancer/non_cancer_442.jpg,grad_cam,shuffled 4,0.1023
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_118.jpg,grad_cam,shuffled 4,-0.0853
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_169.jpg,grad_cam,shuffled 4,-0.2056
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_302.jpg,grad_cam,shuffled 4,0.1675
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_370.jpg,grad_cam,shuffled 4,0.4693
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_346.jpg,grad_cam,shuffled 4,0.2826
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_347.jpg,grad_cam,shuffled 4,0.2609
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_323.jpg,grad_cam,shuffled 4,0.2024
+Dataset/Shuvro Dental/Non_Cancer/non_cancer_399.jpg,grad_cam,shuffled 4,0.1509
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_103.jpg,grad_cam,shuffled 4,0.1171
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_154.jpg,grad_cam,shuffled 4,0.2327
+Dataset/Uposhomo Dental/Non_Cancer/non_cancer_130.jpg,grad_cam,shuffled 4,0.0327
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_7.jpg,grad_cam,shuffled 4,-0.0590
+Dataset/Mitford Hospital/Non_Cancer/non_cancer_83.jpg,grad_cam,shuffled 4,-0.3191

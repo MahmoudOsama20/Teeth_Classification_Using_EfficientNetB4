@@ -20,6 +20,11 @@ class ClassInfo:
     name: str
     malignant: bool  # drives the "see a specialist promptly" referral flag in the app
 
+    @property
+    def in_a_sentence(self) -> str:
+        """The name without the part in brackets, such as "canker sores"."""
+        return self.name.split(" (")[0].lower()
+
 
 CLASS_INFO: tuple[ClassInfo, ...] = (
     ClassInfo("CaS", "Canker sores (aphthous ulcers)", malignant=False),

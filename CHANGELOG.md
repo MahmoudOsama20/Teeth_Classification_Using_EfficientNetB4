@@ -2,6 +2,22 @@
 
 ## [Unreleased] - v2
 
+### Phase 6: Heatmaps (2026-12-25)
+- `reports/heatmaps.md`: the app shows a Grad-CAM heatmap, and the model of Phase 5 stays. Without the hottest
+  fifth of its heatmap the model is 34% sure of its answer instead of 60%. The sore counts: without it a third of
+  the answer moves to other diseases. But the heatmap doesn't point at the sore, and a photo without its sore is
+  mostly called lichen planus.
+- `oralcls.heatmap`: draws what the model used in any photo. The rest of the photo gets gray and dark, so that no
+  colour covers the sore.
+- `oralcls.heatmap_answers`: asks the models about photos without some of their parts. The parts are really left out,
+  not painted over.
+- `oralcls.heatmap_rules`: three rules, fixed before the tests, decide which heatmap and which model the app uses.
+- `oralcls.outlines`: reads where the sores are. For OralTriD it takes 15 MB off the web in small parts instead of
+  the whole 2.9 GB.
+- `scripts/cheek_retractor.py`: a side look at a yellow plastic tool that is one of the clues for "lichen planus".
+- The roadmap is shorter: four phases were left instead of eight. A faster model format, Docker, automatic publishing
+  and monitoring are left out for now.
+
 ### Phase 5: Fewer false cancer alarms (2026-12-24)
 - `reports/ulcers.md`: all four rules hold, so the app uses a new model. In photos from China that no model learned
   from, 8% of the harmless ulcers set off the cancer alarm instead of 20%. The price: in the photos from

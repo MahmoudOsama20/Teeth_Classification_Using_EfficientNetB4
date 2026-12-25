@@ -1,3 +1,3 @@
 # docker/
 
-Multi-stage, CPU-only, non-root (uid 1000) Dockerfile for Hugging Face Spaces and Docker Hub (Phase 10).
+Empty for now. Docker is left out of the plan at the moment. A Dockerfile can come later.

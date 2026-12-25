@@ -66,6 +66,11 @@ Matching alone misses most of them: it finds 80 of the 888 pairs of photos from 
 same day, or with close numbers in their original names, stay in one fold too (`splits/oraltrid.csv`). For 40 of
 the 227 ulcers neither is known.
 
+**Where the sores are.** Autooral has a black and white picture of the sore for every photo, and OralTriD has outlines
+drawn by hand. They are used to test what the model looks at ([Phase 6](reports/heatmaps.md)), never for training.
+Three lichen planus photos of OralTriD (`OLP-n60`, `OLP-n147`, `OLP-n169`) also carry an outline that lies outside of
+the photo, so it was drawn on another one. It is left out.
+
 **Count the mouths in BMIOCD, not the files.** It is described as 800 original photos from four institutions.
 The matching shows about 50 photos of 45 mouths, each there 13 to 19 times: turned, mirrored or stretched.
 Copies of every mouth are in the folders of all four institutions, so these can't be compared with each

@@ -106,7 +106,7 @@ def save_classifier(model: PretrainedClassifier, folder: str | Path, about: dict
 
 
 def load_classifier(folder: str | Path) -> tuple[PretrainedClassifier, dict]:
-    """The model that `save_classifier` wrote, ready to use, and what was written about it."""
+    """The model that `save_classifier` wrote, ready to answer, and what was written about it."""
     from safetensors.torch import load_file
 
     about = json.loads((Path(folder) / "model.json").read_text(encoding="utf-8"))
@@ -114,4 +114,4 @@ def load_classifier(folder: str | Path) -> tuple[PretrainedClassifier, dict]:
         raise ValueError(f"The model in {folder} was trained for other classes")
     model = PretrainedClassifier(about["network"], about["image_size"], pretrained=False)
     model.load_state_dict(load_file(Path(folder) / "model.safetensors"))
-    return model.eval(), about
+    return model.eval().requires_grad_(False), about

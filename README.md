@@ -1,8 +1,8 @@
 # 🦷 Oral Disease Classifier (v2, in progress)
 
 An end-to-end product that screens **intraoral photos** for 7 oral conditions, with leakage-free
-training, calibrated confidence, Grad-CAM explanations, an "uncertain / not a mouth photo" safety
-layer, and a public demo (Hugging Face Spaces + Docker Hub).
+training, checked confidence and heatmaps of what the model used. A safety layer ("unsure", "not a
+mouth photo") and a public demo on Hugging Face Spaces are the next steps.
 
 > ⚠️ **Not a medical device.** This project is for screening, education and research only. It does
 > not diagnose. Anyone with a mouth sore or patch that does not heal within a few weeks should see
@@ -67,6 +67,22 @@ before the training decided that it replaces the first one ([Phase 5](reports/ul
   now, a disease that a dentist has to see too. So the app will send people to a dentist for that answer as well.
 - **Blurry, sideways and heavily compressed photos hurt,** dark ones hardly (tested with the first model).
 
+## What the model looks at
+
+The app will show a heatmap with every answer. [Phase 6](reports/heatmaps.md) tested whether it can be trusted, and
+whether the model looks at the sore at all. Parts of the photos were left out, to see what happens to the answer:
+
+![How sure the model is without the hottest fifth of a photo, for three heatmaps](reports/figures/heatmaps.png)
+
+- **The heatmap shows what the answer depends on.** Without its hottest fifth the model is 34% sure instead of 60%.
+  Without the hottest fifth of somebody else's heatmap, it is still 57% sure. The app uses Grad-CAM.
+- **The sore counts.** Without it a third of the answer moves to other diseases. Without the same place in a photo that
+  has no sore there, 3% does.
+- **The heatmap is no arrow to the sore.** Its hottest piece is on the sore in 15% of the photos, by chance it would be
+  11%. The app will say so.
+- **Without a sore, the model mostly says "lichen planus".** The app has to notice such photos before it names a
+  disease. That is a task of the next phase.
+
 ## Roadmap
 
 | Phase | Status |
@@ -77,27 +93,25 @@ before the training decided that it replaces the first one ([Phase 5](reports/ul
 | 3. Model development (pretrained networks, one picked for the app) | ✅ done |
 | 4. Evaluation and calibration | ✅ done |
 | 5. Fewer false cancer alarms | ✅ done |
-| 6. Explainability (Grad-CAM) | ⬜ |
-| 7. Safety layer (quality, input gate, OOD, selective prediction) | ⬜ |
-| 8. Optimization and ONNX export | ⬜ |
-| 9. FastAPI + Gradio app | ⬜ |
-| 10. Docker, tests, CI/CD | ⬜ |
-| 11. Deployment (HF Spaces + Docker Hub) | ⬜ |
-| 12. Monitoring and improvement loop | ⬜ |
-| 13. Documentation and launch | ⬜ |
+| 6. Heatmaps: what the model used in a photo | ✅ done |
+| 7. Safety layer (photo quality, "not a mouth", unsure answers) | ⬜ |
+| 8. The app | ⬜ |
+| 9. Publishing and documentation | ⬜ |
+
+Left out for now: a faster model format, Docker, automatic publishing and monitoring.
 
 ## Repository layout
 
 ```
-configs/            data.yaml, app.yaml, outside.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
-src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, decision, ...)
-app/                FastAPI + Gradio app (Phase 9)
+configs/            data.yaml, app.yaml, outside.yaml, heatmap.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
+src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, decision, heatmap, ...)
+app/                the app (Phase 8)
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline, models, evaluation, ulcers, predictions of every model and figures
-docker/             Dockerfile (Phase 10)
+reports/            data audit, baseline, models, evaluation, ulcers, heatmaps, predictions of every model and figures
+docker/             empty for now, Docker is left out of the plan at the moment
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
 
@@ -158,6 +172,19 @@ python -m oralcls.outside bmiocd --zip "Dataset 1.zip" --model outputs/ulcers/ap
 python -m oralcls.decision
 # its confidence and the limit of its cancer alarm
 python -m oralcls.confidence
+```
+
+**Heatmaps (Phase 6), all on a CPU:**
+```bash
+# what the app's model used in a photo: writes the photo and its heatmap to outputs/heatmaps/
+python -m oralcls.heatmap my_photo.jpg
+# where the sores are in the photos of OralTriD, 15 MB read off the web in small parts
+python -m oralcls.outlines
+# what the models say without parts of a photo. Seven tests, an hour and a half together. fifths is the first,
+# the others are shuffled, places, points, autooral, oraltrid and bmiocd
+python -m oralcls.heatmap_answers fifths --bmiocd "Dataset 1.zip"
+# the three rules that were fixed before the tests, and all tables
+python -m oralcls.heatmap_rules
 ```
 Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
 `--trial` to `oralcls.train` for a quick check and a time estimate.

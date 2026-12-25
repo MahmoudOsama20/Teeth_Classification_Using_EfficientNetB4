@@ -8,6 +8,7 @@ app:
   predictions: reports/predictions/ulcers  # what the models of its cross-validation answered
   temperature: 1.00                        # corrects the confidence shown, 1 changes nothing
   cancer_limit: 0.3761                     # alarm if mouth and oral cancer together are above this
+  heatmap: grad_cam                        # the way to make it, picked by oralcls.heatmap_rules
 
 earlier:                                   # the app's model until Phase 5, see reports/evaluation.md
   picked: dinov2_small_tuned               # in configs/train/models.yaml

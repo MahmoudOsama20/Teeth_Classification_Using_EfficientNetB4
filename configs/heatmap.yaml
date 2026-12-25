@@ -1,0 +1,14 @@
+# The tests of the heatmaps. Everything here was set before the first answer.
+#   python -m oralcls.heatmap_answers
+_base_: outside.yaml
+
+heatmap:
+  hottest: 0.2          # the share of the pieces that is left out: the hottest fifth of a photo
+  others: 5             # heatmaps of other people, and random fifths, to compare with
+  shuffled: 5           # networks whose numbers were shuffled
+  partners: 5           # photos of other people in which the place of a sore is left out too
+  oraltrid:
+    new_to_both: [Leukoplakia]                     # the app's model learned from the other photos
+    list: splits/oraltrid.csv
+    photos: local_assets/oraltrid/training         # small copies, written by oralcls.data.extra
+    outlines: local_assets/oraltrid/outlines.json  # written by oralcls.outlines
