@@ -1,3 +1,6 @@
+> **This is the first version, kept for comparison.** Its scores mean nothing, because its test photos were also in the
+> training, and four of the seven names in its tables are wrong. The [first page](../README.md) says what is true.
+
 # 🦷 Teeth Classification — AI-Driven Dental Diagnostics
 
 A computer vision project developed for **Cellula Technologies** that classifies dental images into 7 distinct categories using deep learning. The project includes two model approaches, a full preprocessing pipeline, and a deployed Streamlit web app.

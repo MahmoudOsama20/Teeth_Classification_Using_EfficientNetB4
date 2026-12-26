@@ -32,7 +32,7 @@ these numbers are in [`reports/data_audit.md`](reports/data_audit.md).
   paper, the photos come from dental clinics and from websites.
 - The rights are unclear: the paper offers the data on request, and at least one photo carries an "all
   rights reserved" caption. Some photos show recognisable faces. This repository therefore shows no
-  dataset photos: not in the README, the reports or the app examples.
+  dataset photos: not in the README, the reports, the old notebooks or the app examples.
 
 ## Labels
 

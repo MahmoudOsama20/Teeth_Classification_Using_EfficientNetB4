@@ -11,6 +11,9 @@
   whether the sore counts. Three rules that were fixed before the tests decide what the app uses.
 - `safety.md` (Phase 7): the checks in front of an answer, such as "I can't see a sore in this photo". Five rules
   that were fixed before the test decide which of them the app uses. Two of the four failed.
+- `app.md` (Phase 8): whether the page does what the tested code does, by six rules that were fixed before it was built.
+- `online.md` (Phase 9): whether the page on the internet does it too, and what happens to the photos there. Six rules
+  that were fixed before it was there.
 - `predictions/`: what every model said about every photo, as class probabilities. The tables come
   from these files: `python -m oralcls.report` for the baseline, `python -m oralcls.compare` for the
   models of Phase 3. `predictions/changed/` holds the answers for photos that were made worse, with those of the
@@ -20,6 +23,7 @@
   models said about photos without some of their parts, for `python -m oralcls.heatmap_rules`.
   `predictions/safety/` holds the scores of the checks, for `python -m oralcls.safety_rules`: `learned.csv` those of
   the photos that they could learn from, the other files those of the test.
-- `figures/`: charts without dataset photos. Figures that show photos stay local, in `local_assets/`.
+- `figures/`: charts, and pictures with the [four free example photos](../app/README.md). Figures that show photos of the
+  dataset stay local, in `local_assets/`.
 
 Other CSV files here are git-ignored.

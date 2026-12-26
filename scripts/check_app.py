@@ -95,6 +95,16 @@ def found(parts: list, start: str) -> str:
     return ""
 
 
+def as_from_a_phone(file: Path, number: int) -> bytes:
+    """The same photo with 12 megapixels, saved lying on its side with a note how to turn it."""
+    large = Image.open(file).convert("RGB").resize((3000, 4000), Image.Resampling.BICUBIC)
+    way, value = [(Image.Transpose.ROTATE_90, 6), (Image.Transpose.ROTATE_270, 8)][number % 2]
+    exif, out = Image.Exif(), io.BytesIO()
+    exif[274] = value
+    large.transpose(way).save(out, "JPEG", quality=90, exif=exif)
+    return out.getvalue()
+
+
 def photos_to_ask(root: Path, things: Path, seed: int = 0) -> list[tuple[str, bytes]]:
     """100 photos: 60 as they are, 20 like those of a phone on its side, 10 blurry, 10 things."""
     rng = np.random.default_rng(seed)
@@ -102,12 +112,7 @@ def photos_to_ask(root: Path, things: Path, seed: int = 0) -> list[tuple[str, by
     chosen = [files[i] for i in rng.choice(len(files), 90, replace=False)]
     photos = [(file.name, file.read_bytes()) for file in chosen[:60]]
     for i, file in enumerate(chosen[60:80]):
-        large = Image.open(file).convert("RGB").resize((3000, 4000), Image.Resampling.BICUBIC)
-        way, value = [(Image.Transpose.ROTATE_90, 6), (Image.Transpose.ROTATE_270, 8)][i % 2]
-        exif, out = Image.Exif(), io.BytesIO()
-        exif[274] = value
-        large.transpose(way).save(out, "JPEG", quality=90, exif=exif)
-        photos.append((f"phone_{file.name}", out.getvalue()))
+        photos.append((f"phone_{file.name}", as_from_a_phone(file, i)))
     for file in chosen[80:]:
         blurry = cv2.GaussianBlur(cv2.cvtColor(read_rgb(file), cv2.COLOR_RGB2BGR), (0, 0), 6)
         photos.append((f"blurry_{file.name}", cv2.imencode(".png", blurry)[1].tobytes()))

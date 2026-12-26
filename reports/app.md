@@ -1,8 +1,8 @@
 # The app (Phase 8)
 
 A page where people add a photo, tap on the sore and get an answer, in English and Arabic, on a computer and on a phone.
-It runs with one command, `python -m oralcls.app`. It is not on the internet yet. Six rules were fixed before the app was
-built. All six hold.
+It runs with one command, `python -m oralcls.app`. How it does on the internet is in the [next report](online.md). Six rules
+were fixed before the app was built. All six hold.
 
 ![Three steps in the app: add a photo, tap on the sore, read the answer](figures/app.png)
 

@@ -2,8 +2,9 @@
 
     python -m oralcls.data.figures --data-root local_assets/Teeth_Dataset
 
-The class distribution goes to `reports/figures/`. Anything that shows dataset photos is for local
-use only, because some photos are copyrighted: it goes to `local_assets/`, which is not in git.
+The class distribution goes to `reports/figures/`, and so does a figure of what the training does to
+the four free example photos of the app. Anything that shows dataset photos is for local use only,
+because some photos are copyrighted: it goes to `local_assets/`, which is not in git.
 Needs matplotlib (the `data` extra), and albumentations (the `train` extra) for the augmentations.
 """
 
@@ -15,6 +16,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import yaml
 from PIL import Image, ImageDraw
 
 from oralcls.config import load_config
@@ -95,13 +97,13 @@ def class_distribution(splits: pd.DataFrame, out: str | Path) -> Path:
 
 
 def augmentation_figure(
-    splits: pd.DataFrame, root: Path, out: str | Path, size: int = 256, seed: int = 0
+    photos: Sequence[tuple[str, Path]], out: str | Path, size: int = 256, seed: int = 0
 ) -> Path:
-    """One photo per class: as stored, normalized, and four random training versions of it."""
+    """One row per photo: before, normalized, and four random versions as the training sees them."""
     from matplotlib.figure import Figure
 
     from oralcls.data.dedup import read_rgb
-    from oralcls.data.transforms import eval_transform, train_transform
+    from oralcls.data.transforms import eval_transform, squash, train_transform
 
     train, evaluate = train_transform(size), eval_transform(size)
     train.set_random_seed(seed)
@@ -110,12 +112,11 @@ def augmentation_figure(
         """Stretch normalized values to 0-1, because an image can't show negative numbers."""
         return (normalized - normalized.min()) / (normalized.max() - normalized.min())
 
-    titles = ["Original", "Normalized"] + [f"Augmented {i}" for i in range(1, 5)]
-    figure = Figure(figsize=(2 * len(titles), 2.1 * len(CLASS_NAMES)), dpi=110, facecolor="white")
-    axes = figure.subplots(len(CLASS_NAMES), len(titles))
-    scored = splits[splits["use_for_scoring"]].drop_duplicates("label").set_index("label")
-    for row, name in zip(axes, CLASS_NAMES, strict=True):
-        image = read_rgb(root / scored.loc[name, "path"])
+    titles = ["Before", "Normalized"] + [f"Augmented {i}" for i in range(1, 5)]
+    figure = Figure(figsize=(2 * len(titles), 2.1 * len(photos)), dpi=110, facecolor="white")
+    axes = figure.subplots(len(photos), len(titles), squeeze=False)
+    for row, (name, path) in zip(axes, photos, strict=True):
+        image = squash(read_rgb(path))
         shown = [image, to_view(evaluate(image=image)["image"])]
         shown += [to_view(train(image=image)["image"]) for _ in range(4)]
         for axis, picture in zip(row, shown, strict=True):
@@ -129,6 +130,14 @@ def augmentation_figure(
     out.parent.mkdir(parents=True, exist_ok=True)
     figure.savefig(out)
     return out
+
+
+def free_photos(folder: str | Path = "app/examples") -> list[tuple[str, Path]]:
+    """The example photos of the app with the name of the disease. Everybody may see these."""
+    names = {info.code: info.name.split(" (")[0] for info in CLASS_INFO}
+    text = (Path(folder) / "examples.yaml").read_text(encoding="utf-8")
+    examples = yaml.safe_load(text)["examples"]
+    return [(names[example["shows"]], Path(folder) / example["file"]) for example in examples]
 
 
 def open_pair_sheets(
@@ -154,13 +163,17 @@ def main(argv: list[str] | None = None) -> int:
     config = load_config(args.config)
     data = config["data"]
     splits = pd.read_csv(data["splits_csv"], keep_default_na=False)
-    written = [class_distribution(splits, Path(data["figures_dir"]) / "class_distribution.png")]
+    public, seed = Path(data["figures_dir"]), config["seed"]
+    written = [
+        class_distribution(splits, public / "class_distribution.png"),
+        augmentation_figure(free_photos(), public / "augmentation.jpg", seed=seed),
+    ]
     root, local = Path(args.data_root or data["root"]), Path(data["local_figures_dir"])
     if root.exists():
         pair_review = pd.read_csv(data["pair_review_csv"], keep_default_na=False)
-        written.append(
-            augmentation_figure(splits, root, local / "augmentation.png", seed=config["seed"])
-        )
+        scored = splits[splits["use_for_scoring"]].drop_duplicates("label").set_index("label")
+        photos = [(name, root / scored.loc[name, "path"]) for name in CLASS_NAMES]
+        written.append(augmentation_figure(photos, local / "augmentation.png", seed=seed))
         written += open_pair_sheets(pair_review, splits, root, local / "open_pairs")
     else:
         print(f"{root} not found: skipped the figures that show photos")

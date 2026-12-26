@@ -255,8 +255,26 @@ def test_photos_are_deleted_again_and_again(tmp_path, monkeypatch):
         assert not (tmp_path / name).exists()
 
 
-@pytest.mark.parametrize("wifi, early", [(False, False), (True, False), (False, True)])
-def test_stopping_the_app_deletes_all_photos(tmp_path, monkeypatch, capsys, wifi, early):
+def test_many_people_can_wait_on_a_free_page(folder, monkeypatch):
+    monkeypatch.setenv("SPACES_ZERO_GPU", "true")  # there Gradio lets only one wait by itself
+    page = app.build(app.Helper(FakeScreener(), LIMITS), app.load_examples(folder), online=True)
+    assert page._queue.max_size == app.WAITING
+
+
+def test_says_where_photos_go(folder):
+    helper, examples = app.Helper(FakeScreener(), LIMITS), app.load_examples(folder)
+    for online in True, False:
+        page = app.build(helper, examples, online)
+        begin = next(fn.fn for fn in page.fns.values() if fn.name == "begin")
+        request = type("Request", (), {"headers": {"accept-language": "ar"}})
+        texts = [text for text in begin(request).values() if isinstance(text, str)]
+        assert words.bottom_html("ar", online) in texts
+
+
+@pytest.mark.parametrize(
+    "option, early", [("", False), ("--wifi", False), ("--online", False), ("", True)]
+)
+def test_stopping_the_app_deletes_all_photos(tmp_path, monkeypatch, capsys, option, early):
     folder, heard = tmp_path / "oralcls_app_7861", {}
 
     class FakePage:
@@ -273,12 +291,12 @@ def test_stopping_the_app_deletes_all_photos(tmp_path, monkeypatch, capsys, wifi
     monkeypatch.setenv("GRADIO_TEMP_DIR", "")  # so that it is put back after the test
     monkeypatch.setattr(app.tempfile, "gettempdir", lambda: str(tmp_path))
     monkeypatch.setattr("oralcls.safety.Screener.load", lambda *args: FakeScreener())
-    monkeypatch.setattr(app, "build", lambda helper, examples: FakePage())
+    monkeypatch.setattr(app, "build", lambda helper, examples, online: FakePage())
     monkeypatch.setattr(app, "keep_clean", lambda folder: None)
     monkeypatch.setattr(app, "in_use", lambda port: False)
-    assert app.main(["--port", "7861", *(["--wifi"] if wifi else [])]) == 0
+    assert app.main(["--port", "7861", *([option] if option else [])]) == 0
     assert not folder.exists() and "All photos are deleted" in capsys.readouterr().out
-    assert heard["server_name"] == ("0.0.0.0" if wifi else "127.0.0.1")
+    assert heard["server_name"] == ("0.0.0.0" if option else "127.0.0.1")
 
 
 def test_a_second_start_leaves_the_first_alone(tmp_path, monkeypatch, capsys):

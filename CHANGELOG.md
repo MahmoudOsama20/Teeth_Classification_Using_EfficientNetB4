@@ -1,6 +1,17 @@
 # Changelog
 
-## [Unreleased] - v2
+## [2.0.0] - 2026-12-26
+
+### Phase 9: On the internet
+- `scripts/publish_space.py`: puts the app at Hugging Face. The model is in a private folder there that only the page can
+  open, and the processor does all the work, so nobody waits for a graphics card.
+- `scripts/check_space.py` and `reports/online.md`: six rules that were fixed before the page was there.
+- `python -m oralcls.app --online`: says that photos go to a computer at Hugging Face, and that this is a research demo.
+- A new first page for people who don't know the project. All commands are in `docs/REPRODUCE.md` now.
+- `reports/figures/augmentation.jpg`: what the training does to the four free example photos.
+- The project is called `mouth-photo-check`. Its history has no photos of the dataset any more, and no video, PDF or zip.
+- The old notebooks don't show photos of the dataset any more. Their charts and code are unchanged.
+- The MIT licence as a file. Gone: the script of Phase 0, which was used once, and the empty folder for Docker.
 
 ### Phase 8: The app (2026-12-26)
 - `python -m oralcls.app`: a page where people add a photo, tap on the sore and get an answer, in English and Arabic, on a

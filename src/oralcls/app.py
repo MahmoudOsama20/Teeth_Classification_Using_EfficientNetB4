@@ -2,6 +2,7 @@
 
     python -m oralcls.app            # then open http://127.0.0.1:7860
     python -m oralcls.app --wifi     # also for a phone in the same Wi-Fi
+    python -m oralcls.app --online   # as at Hugging Face, see app/space
 
 What happens to a photo:
 
@@ -50,6 +51,7 @@ MAX_BYTES = 25 * 1024**2
 MAX_PIXELS = 100_000_000
 SHOWN = 1024  # longest side of the photo on the page. The model gets the original
 CHECK_EVERY, KEEP_FOR = 60, 600  # seconds, so a photo is gone after 11 minutes
+WAITING = 100  # how many clicks of all visitors may wait for an answer at the same time
 
 
 # --- a photo ----------------------------------------------------------------------------------
@@ -263,7 +265,8 @@ TURN = """() => {
 TO_THE_TOP = "() => window.scrollTo(0, 0)"
 
 
-def build(helper: Helper, examples: list[dict]) -> gr.Blocks:
+def build(helper: Helper, examples: list[dict], online: bool = False) -> gr.Blocks:
+    """`online` is for a page on the internet. It says that photos go to a computer there."""
     gr.set_static_paths([example["path"] for example in examples])
 
     with gr.Blocks(
@@ -330,7 +333,7 @@ def build(helper: Helper, examples: list[dict]) -> gr.Blocks:
             message = words.PROBLEMS[lang][now.problem] if now.problem else ""
             first = f"<h1>{say['title']}</h1>"
             if now.step == "photo":
-                first += f"<p>{say['what for']}</p>"
+                first += f"<p>{say['what for']}</p><p><strong>{say['demo']}</strong></p>"
             return {
                 visit: now,
                 language: gr.Button(say["other language"]),
@@ -359,9 +362,7 @@ def build(helper: Helper, examples: list[dict]) -> gr.Blocks:
                 how_good: gr.Accordion(say["how good"], visible=more),
                 how_good_text: words.how_good_html(lang),
                 again: gr.Button(say["again"], visible=now.step != "photo"),
-                bottom: words.block(
-                    f"<p>{say['not a diagnosis']}</p><p>{say['privacy']}</p>", lang, "small"
-                ),
+                bottom: words.bottom_html(lang, online),
             }
 
         def begin(request: gr.Request) -> dict:
@@ -439,7 +440,8 @@ def build(helper: Helper, examples: list[dict]) -> gr.Blocks:
         )
         nothing.click(see_nothing, visit, everything, **hidden).then(None, **quiet)
         again.click(restart, visit, everything, **hidden).then(None, **quiet)
-    return page
+    # Without a number, Gradio lets only one click wait on a free page at Hugging Face.
+    return page.queue(max_size=WAITING)
 
 
 def in_use(port: int) -> bool:
@@ -462,6 +464,7 @@ def address_in_wifi() -> str:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Open the app on this computer.")
     parser.add_argument("--wifi", action="store_true", help="also for others in the same network")
+    parser.add_argument("--online", action="store_true", help="for everybody, on a server")
     parser.add_argument("--port", type=int, default=7860)
     parser.add_argument("--model", default="outputs/ulcers/app", help="folder with the model")
     parser.add_argument("--checks", default="outputs/safety/checks.npz", help="what they learned")
@@ -486,7 +489,7 @@ def main(argv: list[str] | None = None) -> int:
     print("Loading the model, this takes a few seconds ...", flush=True)
     app = load_config(args.config)["app"]
     helper = Helper(Screener.load(args.model, args.checks, app), app)
-    page = build(helper, load_examples(args.examples))
+    page = build(helper, load_examples(args.examples), args.online)
     print(f"On this computer: http://127.0.0.1:{args.port}")
     if args.wifi:
         print(f"On a phone in the same Wi-Fi: http://{address_in_wifi()}:{args.port}")
@@ -494,7 +497,7 @@ def main(argv: list[str] | None = None) -> int:
     keep_clean(folder)
     try:
         page.launch(
-            server_name="0.0.0.0" if args.wifi else "127.0.0.1",
+            server_name="0.0.0.0" if args.wifi or args.online else "127.0.0.1",
             server_port=args.port,
             theme=gr.themes.Base(),
             css=CSS,

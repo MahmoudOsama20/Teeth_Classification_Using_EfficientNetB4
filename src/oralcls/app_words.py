@@ -14,6 +14,7 @@ import numpy as np
 from oralcls.constants import CLASS_INFO, CODE_TO_INDEX, MALIGNANT_INDICES
 from oralcls.safety import ADVICE, NHS, WORDS, Words
 
+PROJECT = "https://github.com/MahmoudOsama20/mouth-photo-check"
 LANGUAGES = ("en", "ar")
 DIRECTION = {"en": "ltr", "ar": "rtl"}
 
@@ -28,8 +29,13 @@ PAGE: dict[str, dict[str, str]] = {
         "not a diagnosis": "This is not a diagnosis. The app makes mistakes and misses cancer. See "
         "a dentist or a doctor about a sore that lasts longer than 3 weeks, a lump, or a red or "
         "white patch, whatever the app says.",
+        "demo": "This is a research demo, not a medical service. It can't replace a dentist or a "
+        "doctor.",
         "privacy": "Your photo is deleted after 15 minutes at the latest. It is not kept or sent "
         "on.",
+        "privacy online": "Your photo goes to a computer at Hugging Face, where this app runs. It "
+        "is deleted there after 15 minutes at the latest. It is not kept or sent on.",
+        "project": "How this app was built and tested",
         "tips": "Take it from close up. Make sure that it is sharp. Use good light.",
         "take": "Take a photo",
         "choose": "Choose a photo",
@@ -62,7 +68,11 @@ PAGE: dict[str, dict[str, str]] = {
         "not a diagnosis": "هذا ليس تشخيصًا. التطبيق يخطئ، وقد لا ينتبه إلى السرطان. اذهب إلى طبيب "
         "أسنان أو طبيب إذا استمرت قرحة أكثر من 3 أسابيع، أو وجدت كتلة أو بقعة حمراء أو بيضاء، مهما "
         "قال التطبيق.",
+        "demo": "هذا تطبيق تجريبي لأغراض البحث وليس خدمة طبية، ولا يغني عن طبيب الأسنان أو الطبيب.",
         "privacy": "تُحذف صورتك خلال 15 دقيقة على الأكثر، ولا نحتفظ بها ولا نرسلها إلى أحد.",
+        "privacy online": "تذهب صورتك إلى حاسوب لدى Hugging Face يعمل عليه هذا التطبيق، وتُحذف منه "
+        "خلال 15 دقيقة على الأكثر، ولا نحتفظ بها ولا نرسلها إلى أحد.",
+        "project": "كيف صُنع هذا التطبيق وكيف اختُبر (بالإنجليزية)",
         "tips": "صوّر من قريب. تأكد أن الصورة واضحة. استخدم إضاءة جيدة.",
         "take": "التقط صورة",
         "choose": "اختر صورة",
@@ -312,6 +322,14 @@ def shares_html(chances: np.ndarray, language: str) -> str:
 def how_good_html(language: str) -> str:
     items = "".join(f"<li>{escape(line)}</li>" for line in HOW_GOOD[language])
     return block(f"<ul>{items}</ul>", language)
+
+
+def bottom_html(language: str, online: bool = False) -> str:
+    """The small print. A page on the internet has to say where a photo goes."""
+    page = PAGE[language]
+    privacy = page["privacy online" if online else "privacy"]
+    lines = [escape(page["not a diagnosis"]), escape(privacy), link(PROJECT, page["project"])]
+    return block("".join(f"<p>{line}</p>" for line in lines), language, "small")
 
 
 def credits_html(examples: list[Mapping[str, str]], language: str) -> str:

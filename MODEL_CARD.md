@@ -1,8 +1,7 @@
-# Model card: the oral disease classifier
+# Model card: the model of Mouth photo check
 
 What the model of the app is for, how good it is and what it can't do. The photos behind it are described in the
-[data card](DATA_CARD.md). As of December 2026, after Phase 8. The [app](reports/app.md) runs on
-your own computer, there is no public one yet.
+[data card](DATA_CARD.md). As of December 2026.
 
 > ⚠️ **Not a medical device, and not a diagnosis.** It misses cancer. Anyone with a sore that lasts longer than
 > 3 weeks, a lump, or a red or white patch in the mouth should see a dentist or a doctor, whatever this model says.
@@ -74,10 +73,14 @@ That last number is high because the app sends most people to a dentist: also 86
 
 ## Try it
 
+On the internet: https://huggingface.co/spaces/MahmoudOsama20/mouth-photo-check. Visitors can use the model there, but they can't copy it.
+
+On your own computer:
+
 ```bash
 python -m oralcls.app                    # the page
 python -m oralcls.safety my_photo.jpg    # the same answer without it
 ```
 
-It needs the model in `outputs/ulcers/app/` and `outputs/safety/checks.npz`. The [README](README.md) has the commands that make
-both.
+It needs the model in `outputs/ulcers/app/` and `outputs/safety/checks.npz`. [All commands](docs/REPRODUCE.md) has those that
+make both.

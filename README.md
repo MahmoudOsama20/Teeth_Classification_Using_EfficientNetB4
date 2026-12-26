@@ -1,272 +1,171 @@
-# 🦷 Oral Disease Classifier (v2, in progress)
+# 🦷 Mouth photo check
 
-An end-to-end product that screens **intraoral photos** for 7 oral conditions, with leakage-free
-training, checked confidence, heatmaps of what the model used, and an honest "I'm not sure". The app runs
-on your own computer, a public one on Hugging Face Spaces is the next step. The [model card](MODEL_CARD.md) sums up what it can and can't do.
+[![Tests](https://github.com/MahmoudOsama20/mouth-photo-check/actions/workflows/ci.yml/badge.svg)](https://github.com/MahmoudOsama20/mouth-photo-check/actions/workflows/ci.yml)
 
-> ⚠️ **Not a medical device.** This project is for screening, education and research only. It does
-> not diagnose. Anyone with a mouth sore or patch that does not heal within a few weeks should see
-> a dentist or doctor.
+Add a photo of a sore in the mouth or on the lips. The app says which of 7 diseases it could be, what it looked at, and
+when to see a dentist. In English and Arabic, on a phone or a computer.
 
-## The app
+### ▶ [Try it in your browser](https://huggingface.co/spaces/MahmoudOsama20/mouth-photo-check)
 
-![Three steps in the app: add a photo, tap on the sore, read the answer](reports/figures/app.png)
+> [!IMPORTANT]
+> **This is a research demo, not a medical service, and its answer is not a diagnosis.** For people it had never seen, it
+> named the right disease in 7 of 10 photos. It misses about a third of the cancer photos, and it can't tell that a mouth is
+> healthy. See a dentist or a doctor about a sore that lasts longer than 3 weeks, a lump, or a red or white patch,
+> whatever the app says.
 
-```bash
-pip install -e ".[app]"
-python -m oralcls.app            # then open http://127.0.0.1:7860
-python -m oralcls.app --wifi     # also for a phone in the same Wi-Fi
-```
+<p align="center">
+  <img src="reports/figures/app.gif" width="340" alt="The app on a phone: pick a photo, tap on the sore, read the answer in English and in Arabic">
+</p>
 
-In English and Arabic. Photos are deleted after 15 minutes at the latest and never sent on. Six rules that were fixed before it was
-built all hold, for example that the page gives the same answers as the tested code ([Phase 8](reports/app.md)). It needs the
-trained model, which is [not public](MODEL_CARD.md#rights). The commands that make it are [below](#quick-start). The photos in the picture are by
-[Abdullah Alamri, Metju12, Syed Wali Peeran and Klaus D. Peter](app/README.md).
+## The same model: 99% or 48%?
 
-## Classes
+This began as a training project at Cellula Technologies. Its best model scored 96.5% on the test photos, and that number
+meant nothing. The dataset has 5,143 files, but they show only **434 different photos**. The others are changed copies, and
+they were made before the photos were divided into training and test. So every one of the 1,028 test files shows a photo
+that the model had already learned from.
 
-Label meanings follow the paper that introduced the Mouth and Oral Diseases (MOD) dataset
-([Rashid et al., 2024](https://doi.org/10.1007/s11042-023-16776-x)).
+How much does that matter? The same small network, tested in both ways:
 
-| Code | Condition |
-|------|-----------|
-| `CaS` | Canker sores (aphthous ulcers) |
-| `CoS` | Cold sores (herpes labialis) |
-| `Gum` | Gingivostomatitis |
-| `MC`  | Mouth cancer |
-| `OC`  | Oral cancer |
-| `OLP` | Oral lichen planus |
-| `OT`  | Oral thrush (oral candidiasis) |
+| Tested on | Score |
+|---|---:|
+| the old test files | **99%** |
+| people that it had never seen | **48%** (43 to 52) |
 
-The v1 README listed these as calculus, caries, gingivitis and "other". That was wrong and is
-fixed here.
+So everything was built again. All photos of one person now stay on the same side, and every score below is for people that
+the model had never seen. More: [how the copies were found](reports/data_audit.md) and
+[the first honest scores](reports/baseline.md).
 
-## Why v2? The v1 test accuracy was inflated
+## How good is it now?
 
-The v1 Keras models reported **96.5%** test accuracy (EfficientNetB4) and **90.0%** (CNN). The
-dataset, however, holds only 434 distinct photos, **augmented to 5,143 files before being split**.
-Every one of the 1,028 test images shows a photo that is also in Training. On that split, simply
-copying the label of the most similar 16x16 thumbnail scores 69%. On the new folds it scores 25%.
+| Model | Score |
+|---|---:|
+| Guessing | 14% |
+| A small network, built from scratch | 49% (45 to 52) |
+| DINOv2, a network that already knows millions of other pictures, with a simple classifier on top | 62% (58 to 66) |
+| The same network, trained further on these photos | 70% (67 to 74) |
+| **The one in the app,** which also learned from harmless ulcers of another collection | **69%** (66 to 73) |
 
-v2 rebuilds everything on **cross-validation folds grouped by person and photo**. The same CNN on both,
-and the models that came after it:
+The score is macro-F1, a mean over the 7 diseases. In brackets is the range in which the true value probably lies (95%).
+The last step made it no better at naming a disease, but it gives fewer false cancer alarms.
 
-| Model | Scored on | Macro-F1 |
+**Cancer is what matters most, and it is the weak point.** What the cancer alarm did with photos from collections that the
+model never learned from:
+
+| Photos from | Of | The alarm went off for |
 |---|---|---:|
-| Small CNN from scratch, v1 recipe | old split, same photos in training | 99% |
-| Small CNN from scratch, v1 recipe | people it never saw | 48% (43 to 52) |
-| Small CNN from scratch, new recipe | people it never saw | 49% (45 to 52) |
-| DINOv2 features, simple classifier | people it never saw | 62% (58 to 66) |
-| DINOv2 small, fine-tuned (picked in Phase 3) | people it never saw | 70% (67 to 74) |
-| **The same, also with harmless ulcers from elsewhere (in the app)** | people it never saw | **69% (66 to 73)** |
+| Bangladesh | 22 mouths with cancer | 10 |
+| China | 9 people with cancer | 7 |
+| India | 11 people with cancer | 86% (68 to 100) |
+| China | harmless ulcers | 8% (4 to 11) of the photos |
+| India | 256 healthy people | 22% (18 to 28) |
 
-Guessing gives about 14%. None of these is good enough to screen for cancer yet: the last two miss
-about a third of the cancer photos at one false alarm in ten. Details: [models](reports/models.md),
-[baseline](reports/baseline.md), [data card](DATA_CARD.md) and [data audit](reports/data_audit.md).
+Other answers send people to a dentist too. With them, 40 of these 42 people with cancer are told to see one. But so are most
+others, also 86% of the healthy people from India. The [model card](MODEL_CARD.md) says more.
 
-## Tested on photos from elsewhere
+## How it was tested
 
-The first test ([Phase 4](reports/evaluation.md)) showed that harmless ulcers from another collection, OralTriD, set
-off the cancer alarm half of the time. So a new model also learned from these ulcers. Four rules that were fixed
-before the training decided that it replaces the first one ([Phase 5](reports/ulcers.md)):
+- **The rules came first.** What a result had to be, and what happens if it isn't, was written down before each test. Two of
+  four safety checks broke their rules, so they are not in the app.
+- **Photos from other countries,** each answered once by every model.
+- **Bad photos.** Very blurry ones bring the score down from 70% to 53%, so the app asks for another one. Photos that lie on
+  their side (60%) or are heavily compressed (55%) hurt too. Dark or yellow ones hardly do. This was tested with the model
+  before the current one.
+- **Does it look at the sore?** Without the sore, a third of the answer moves to other diseases. Without the same place in a
+  photo that has no sore there, 3% does. But its heatmap doesn't point at the sore, and the app says so.
 
-| Photos | What | First model | New model |
-|---|---|---:|---:|
-| Harmless ulcers from China (Autooral) | False cancer alarms | 20% (13 to 26) | **8% (4 to 11)** |
-| Cancer from China, 9 people (Autooral) | Caught by the alarm | 7 of 9 | 7 of 9 |
-| Cancer from Bangladesh, 22 mouths (BMIOCD) | Caught by the alarm | 15 of 22 | **10 of 22** |
-| Our own, people it never saw | Cancer caught at 10% false alarms | 66% (57 to 76) | 64% (56 to 74) |
-
-- **Neither model had learned from the photos from China and Bangladesh.** Each model answered them once.
-- **The price is more missed cancer in the photos from Bangladesh.** These mouths are mostly called lichen planus
-  now, a disease that a dentist has to see too. So the app sends people to a dentist for that answer as well.
-- **Blurry, sideways and heavily compressed photos hurt,** dark ones hardly (tested with the first model).
-
-## What the model looks at
-
-The app shows a heatmap with its answers. [Phase 6](reports/heatmaps.md) tested whether it can be trusted, and
-whether the model looks at the sore at all. Parts of the photos were left out, to see what happens to the answer:
-
-![How sure the model is without the hottest fifth of a photo, for three heatmaps](reports/figures/heatmaps.png)
-
-- **The heatmap shows what the answer depends on.** Without its hottest fifth the model is 34% sure instead of 60%.
-  Without the hottest fifth of somebody else's heatmap, it is still 57% sure. The app uses Grad-CAM.
-- **The sore counts.** Without it a third of the answer moves to other diseases. Without the same place in a photo that
-  has no sore there, 3% does.
-- **The heatmap is no arrow to the sore.** Its hottest piece is on the sore in 15% of the photos, by chance it would be
-  11%. The app says so.
-- **Without a sore, the model mostly says "lichen planus".** So the next phase tried to notice such photos.
-
-## When it should name no disease
-
-[Phase 7](reports/safety.md) built four checks that come before the name of a disease. Five rules that were fixed before the
-test decided which of them the app uses:
-
-| Check | What the test showed | In the app |
-|---|---|---|
-| Is the photo sharp? | Sends back all very blurry photos, and hardly any others | ✅ |
-| Is the model sure? | 80% of the answers that are left are right on our own photos | ✅ |
-| Does it show a mouth? | Refuses 98 to 100% of all other photos, but also people with cancer: about 4 of 39 | ❌ |
-| Is there a sore to see? | Notices 55% of the healthy people, but misses 18% of the ulcers from China | ❌ |
-
-![What people get for six kinds of photos: before, now, and with all four checks](reports/figures/safety.png)
-
-So the app still can't tell that a mouth is healthy, and its cancer alarm goes off for 22% of the healthy people from India.
-It asks people to tap on their sore first.
-
-## Roadmap
-
-| Phase | Status |
+| Report | What it answers |
 |---|---|
-| 0. Foundations and repo cleanup | ✅ done |
-| 1. Data audit and leakage-free splits | ✅ done |
-| 2. Honest baseline (PyTorch) | ✅ done |
-| 3. Model development (pretrained networks, one picked for the app) | ✅ done |
-| 4. Evaluation and calibration | ✅ done |
-| 5. Fewer false cancer alarms | ✅ done |
-| 6. Heatmaps: what the model used in a photo | ✅ done |
-| 7. Safety layer: when the app names no disease | ✅ done |
-| 8. The app | ✅ done |
-| 9. Publishing and documentation | ⬜ |
+| [Data audit](reports/data_audit.md) | What do the 5,143 files really show? |
+| [Baseline](reports/baseline.md) | How good is a small network, honestly? |
+| [Models](reports/models.md) | Which network is the best one? |
+| [Evaluation](reports/evaluation.md) | Does it work on photos from elsewhere, and on bad ones? |
+| [Ulcers](reports/ulcers.md) | Can it learn to give fewer false cancer alarms? |
+| [Heatmaps](reports/heatmaps.md) | What does it look at? |
+| [Safety](reports/safety.md) | When should it name no disease? |
+| [App](reports/app.md) | Does the page do what the tested code does? |
+| [Online](reports/online.md) | Does the page on the internet do it too, and are photos deleted? |
 
-Left out for now: a faster model format, Docker, automatic publishing and monitoring.
+## What it can't do
 
-## Repository layout
+- **It knows 7 diseases and nothing else.** Any other one gets one of these names, mostly lichen planus.
+- **It has seen few photos,** 433 different ones of these diseases, and no dentist has checked their labels.
+- **Nobody knows for whom it works worse.** The photos don't say how old people are, where they live or what colour their
+  skin has.
+- **Photos that people take at home are not tested.** Nearly all photos of the tests come from clinics.
 
+## How it works
+
+```mermaid
+flowchart TD
+    A["A photo, and a tap on the sore"] --> B{"Is it sharp?"}
+    B -- no --> C["Please take the photo again"]
+    B -- yes --> D["The network divides 100%<br>between 7 diseases"]
+    D --> E{"Do the two kinds of cancer<br>get more than 37.6%?"}
+    E -- yes --> F["Please see a dentist<br>or a doctor soon"]
+    E -- no --> G{"Does the first one<br>get at least 58.4%?"}
+    G -- no --> H["Not sure. What it could be,<br>and please see a dentist"]
+    G -- yes --> I["The name of the disease,<br>with advice"]
 ```
-configs/            data.yaml, app.yaml, outside.yaml, heatmap.yaml, safety.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
-src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, decision, heatmap, safety, ...)
-app/                example photos of the app with their credits, its code is in src/oralcls/app.py
-tests/              pytest suite (runs in CI without torch)
-notebooks/          Kaggle launcher notebooks only; all logic lives in src/
-scripts/            one-off scripts (Phase 0 migration, ...)
-splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline, models, evaluation, ulcers, heatmaps, safety, app, predictions of every model and figures
-docker/             empty for now, Docker is left out of the plan at the moment
-legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
-```
 
-## Quick start
+The network is [DINOv2](https://github.com/facebookresearch/dinov2) small, fine-tuned in PyTorch on Kaggle. The page is made
+with Gradio. Photos are deleted after 15 minutes at the latest.
 
-**Local (CPU, dev tools):**
+| In the data | Disease |
+|---|---|
+| `CaS` | Canker sores |
+| `CoS` | Cold sores |
+| `Gum` | Gingivostomatitis |
+| `MC`, `OC` | Mouth cancer and oral cancer. The app counts them as one, because they differ mostly in the place in the mouth |
+| `OLP` | Oral lichen planus |
+| `OT` | Oral thrush |
+
+## What the training project asked for
+
+| Asked for | Where it is |
+|---|---|
+| Normalization and augmentation | [`transforms.py`](src/oralcls/data/transforms.py) |
+| Photos before and after | the first picture below |
+| How the classes are distributed | the second picture below |
+| A model built from scratch | [`small_cnn.py`](src/oralcls/models/small_cnn.py), with its [scores](reports/baseline.md) |
+
+![Four photos before the training, normalized, and in four changed versions](reports/figures/augmentation.jpg)
+
+![Image files and different photos of each disease](reports/figures/class_distribution.png)
+
+## Run it yourself
+
 ```bash
+git clone https://github.com/MahmoudOsama20/mouth-photo-check.git
+cd mouth-photo-check
 python -m venv .venv && .venv\Scripts\activate      # Windows
 pip install -e ".[dev,data]"
-pre-commit install
-pytest && ruff check .
+pytest
 ```
 
-**Baseline, step by step:**
-```bash
-pip install -e ".[train]"
-python -m oralcls.probe --data-root local_assets/Teeth_Dataset   # DINOv2 features, 2 minutes on a CPU
-python -m oralcls.train --data-root local_assets/Teeth_Dataset   # small CNNs, about 3 hours on 2× T4
-python -m oralcls.report                                         # tables from reports/predictions/
+The trained model is not public, because the rights to the photos that it learned from are unclear. If you have the photos, you
+can train it yourself with the free graphics cards of Kaggle: [all commands](docs/REPRODUCE.md). Then `python -m oralcls.app`
+opens the page on your own computer.
+
+## What is where
+
+```
+src/oralcls/     the Python package: data, models, training, tests, heatmap, checks and the app
+configs/         every setting, one file for each question
+splits/          which photo belongs to which person and fold, and every decision about it
+reports/         what was found, with the answers of every model as CSV files
+app/             the example photos, and the files for the page at Hugging Face
+notebooks/       start the training on Kaggle
+scripts/         put the page on the internet, and check it there
+tests/           run on GitHub after every change
+docs/            all commands, in the order of the work
+legacy/          the first version, with the 96.5% that meant nothing and wrong names for the diseases
 ```
 
-**Stronger models (Phase 3), the same way:**
-```bash
-# DINOv2 base, 10 minutes on a CPU
-python -m oralcls.probe --config configs/train/models.yaml --data-root local_assets/Teeth_Dataset
-# three fine-tuned networks, 40 minutes on 2× T4
-python -m oralcls.train --config configs/train/models.yaml --data-root local_assets/Teeth_Dataset
-# compares them and picks one
-python -m oralcls.compare
-```
+## Photos, credits and licence
 
-**Test of the picked model (Phase 4):**
-```bash
-# how far its confidence can be trusted, and the limit of the cancer alarm
-python -m oralcls.confidence --model earlier
-# the first model for the app, trained on all photos, 2 minutes on a T4
-python -m oralcls.app_model --config configs/train/evaluation.yaml --data-root local_assets/Teeth_Dataset
-# 25 models that are also asked about blurry, dark, tilted ... photos, 20 minutes on 2× T4
-python -m oralcls.train --config configs/train/evaluation.yaml --data-root local_assets/Teeth_Dataset
-# photos from two other sources, 5 minutes each on a CPU, see configs/outside.yaml for the downloads
-python -m oralcls.outside oraltrid --zip OralTriD.zip --model outputs/evaluation/app --data-root local_assets/Teeth_Dataset
-python -m oralcls.outside bmiocd --zip "Dataset 1.zip" --model outputs/evaluation/app --data-root local_assets/Teeth_Dataset
-# all tables
-python -m oralcls.evaluation
-```
-
-**Fewer false cancer alarms (Phase 5):**
-```bash
-# small copies of the photos of OralTriD, see configs/outside.yaml for the download
-python -m oralcls.data.extra --zip OralTriD.zip extra.folder=local_assets/oraltrid
-# the same recipe, also with harmless ulcers and lichen planus from there, 16 minutes on 2× T4
-python -m oralcls.train --config configs/train/ulcers.yaml --data-root local_assets/Teeth_Dataset extra.folder=local_assets/oraltrid
-# the model that the app uses now
-python -m oralcls.app_model --data-root local_assets/Teeth_Dataset extra.folder=local_assets/oraltrid
-# asked about photos from other places, without those that it learned from. The same with autooral
-python -m oralcls.outside bmiocd --zip "Dataset 1.zip" --model outputs/ulcers/app --data-root local_assets/Teeth_Dataset --learned local_assets/oraltrid/training --out reports/predictions/ulcers/outside
-# whether it replaces the first one, by four rules that were fixed before the training
-python -m oralcls.decision
-# its confidence and the limit of its cancer alarm
-python -m oralcls.confidence
-```
-
-**Heatmaps (Phase 6), all on a CPU:**
-```bash
-# what the app's model used in a photo: writes the photo and its heatmap to outputs/heatmaps/
-python -m oralcls.heatmap my_photo.jpg
-# where the sores are in the photos of OralTriD, 15 MB read off the web in small parts
-python -m oralcls.outlines
-# what the models say without parts of a photo. Seven tests, an hour and a half together. fifths is the first,
-# the others are shuffled, places, points, autooral, oraltrid and bmiocd
-python -m oralcls.heatmap_answers fifths --bmiocd "Dataset 1.zip"
-# the three rules that were fixed before the tests, and all tables
-python -m oralcls.heatmap_rules
-```
-
-**Checks in front of an answer (Phase 7), all on a CPU:**
-```bash
-# what the app says about a photo, with advice and a heatmap
-python -m oralcls.safety my_photo.jpg
-# photos of healthy and sick mouths, things, animals and skin: 600 MB off the web, 240 MB stay
-python -m oralcls.safety_photos
-# learns the checks and sets their limits, 6 minutes
-python -m oralcls.safety_training --data-root local_assets/Teeth_Dataset
-# asks about the photos of the test, up to 9 minutes each. The others are autooral, bmiocd, caltech and isic
-python -m oralcls.safety_answers smart_om --data-root local_assets/Teeth_Dataset
-# the five rules that were fixed before the test, and all tables
-python -m oralcls.safety_rules
-```
-
-**The app (Phase 8):**
-```bash
-python -m oralcls.app
-# checks the rules for the app with 100 photos, 5 minutes. With --wait also that photos are deleted
-python scripts/check_app.py --data-root local_assets/Teeth_Dataset
-```
-Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
-`--trial` to `oralcls.train` for a quick check and a time estimate.
-
-**Kaggle (2× T4):** import `notebooks/kaggle_launcher.ipynb` (training),
-`notebooks/kaggle_evaluation.ipynb` (test of the picked model) or `notebooks/kaggle_ulcers.ipynb` (fewer
-false alarms) and follow the steps at the top. They clone this repo and run a short trial first.
-
-## Data
-
-The data is **not stored in git**. It lives as a Kaggle dataset (`teeth-dataset`) and locally in
-`local_assets/` (git-ignored). Source: the MOD dataset (Rashid et al., 2024). Read the
-[data card](DATA_CARD.md) before using it: the photo rights are unclear, so no dataset photo is shown
-in this repo. The data card also credits the outside collections.
-
-## Repo history cleanup (optional, do once)
-
-v1 committed the dataset and model files, so the git history is large. To shrink it:
-```bash
-pip install git-filter-repo
-git clone --mirror https://github.com/MahmoudOsama20/Teeth_Classification_Using_EfficientNetB4.git backup.git   # backup first
-git clone https://github.com/MahmoudOsama20/Teeth_Classification_Using_EfficientNetB4.git clean && cd clean
-git filter-repo --invert-paths --path Teeth_Dataset --path "Teeth DataSet.zip" --path upload.mp4 \
-    --path-glob "*.keras" --path-glob "*.pdf"
-git remote add origin https://github.com/MahmoudOsama20/Teeth_Classification_Using_EfficientNetB4.git
-git push --force --all && git push --force --tags
-```
-⚠️ This rewrites history. Any other clone must be re-cloned afterwards.
-
-## Legacy (v1)
-
-The original Keras/Streamlit project is in `legacy/` (`legacy/README_v1.md`). Its Docker image
-`mahmoudosama20/teeth-classifier:latest` uses the old labels and the leaked split.
+- **The photos of the diseases** come from the Mouth and Oral Diseases dataset by
+  [Rashid et al., 2024](https://doi.org/10.1007/s11042-023-16776-x). None of them is shown here or in the app. The
+  [data card](DATA_CARD.md) describes them, and credits the collections from other countries.
+- **The photos on this page** are by [Abdullah Alamri, Metju12, Syed Wali Peeran and Klaus D. Peter](app/README.md) and come
+  from Wikimedia Commons. They keep their own licences.
+- **The code** has the [MIT licence](LICENSE).

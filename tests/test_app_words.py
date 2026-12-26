@@ -111,6 +111,15 @@ def test_the_direction_of_the_text():
     assert 'dir="rtl"' in words.how_good_html("ar") and 'dir="ltr"' in words.how_good_html("en")
 
 
+@pytest.mark.parametrize("language", words.LANGUAGES)
+def test_a_page_on_the_internet_says_where_photos_go(language):
+    here, online = (words.bottom_html(language, online) for online in (False, True))
+    assert "Hugging Face" in online and "Hugging Face" not in here
+    for text in here, online:
+        assert "15" in text and words.PROJECT in text
+        assert words.escape(words.PAGE[language]["not a diagnosis"]) in text
+
+
 def test_credits_name_everybody_and_escape():
     examples = [
         {"author": "A <b>", "licence": "Public domain", "page": "https://a"},
