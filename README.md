@@ -1,12 +1,27 @@
 # 🦷 Oral Disease Classifier (v2, in progress)
 
 An end-to-end product that screens **intraoral photos** for 7 oral conditions, with leakage-free
-training, checked confidence, heatmaps of what the model used, and an honest "I'm not sure". A public
-demo on Hugging Face Spaces is the next step. The [model card](MODEL_CARD.md) sums up what it can and can't do.
+training, checked confidence, heatmaps of what the model used, and an honest "I'm not sure". The app runs
+on your own computer, a public one on Hugging Face Spaces is the next step. The [model card](MODEL_CARD.md) sums up what it can and can't do.
 
 > ⚠️ **Not a medical device.** This project is for screening, education and research only. It does
 > not diagnose. Anyone with a mouth sore or patch that does not heal within a few weeks should see
 > a dentist or doctor.
+
+## The app
+
+![Three steps in the app: add a photo, tap on the sore, read the answer](reports/figures/app.png)
+
+```bash
+pip install -e ".[app]"
+python -m oralcls.app            # then open http://127.0.0.1:7860
+python -m oralcls.app --wifi     # also for a phone in the same Wi-Fi
+```
+
+In English and Arabic. Photos are deleted after 15 minutes at the latest and never sent on. Six rules that were fixed before it was
+built all hold, for example that the page gives the same answers as the tested code ([Phase 8](reports/app.md)). It needs the
+trained model, which is [not public](MODEL_CARD.md#rights). The commands that make it are [below](#quick-start). The photos in the picture are by
+[Abdullah Alamri, Metju12, Syed Wali Peeran and Klaus D. Peter](app/README.md).
 
 ## Classes
 
@@ -64,12 +79,12 @@ before the training decided that it replaces the first one ([Phase 5](reports/ul
 
 - **Neither model had learned from the photos from China and Bangladesh.** Each model answered them once.
 - **The price is more missed cancer in the photos from Bangladesh.** These mouths are mostly called lichen planus
-  now, a disease that a dentist has to see too. So the app will send people to a dentist for that answer as well.
+  now, a disease that a dentist has to see too. So the app sends people to a dentist for that answer as well.
 - **Blurry, sideways and heavily compressed photos hurt,** dark ones hardly (tested with the first model).
 
 ## What the model looks at
 
-The app will show a heatmap with every answer. [Phase 6](reports/heatmaps.md) tested whether it can be trusted, and
+The app shows a heatmap with its answers. [Phase 6](reports/heatmaps.md) tested whether it can be trusted, and
 whether the model looks at the sore at all. Parts of the photos were left out, to see what happens to the answer:
 
 ![How sure the model is without the hottest fifth of a photo, for three heatmaps](reports/figures/heatmaps.png)
@@ -79,7 +94,7 @@ whether the model looks at the sore at all. Parts of the photos were left out, t
 - **The sore counts.** Without it a third of the answer moves to other diseases. Without the same place in a photo that
   has no sore there, 3% does.
 - **The heatmap is no arrow to the sore.** Its hottest piece is on the sore in 15% of the photos, by chance it would be
-  11%. The app will say so.
+  11%. The app says so.
 - **Without a sore, the model mostly says "lichen planus".** So the next phase tried to notice such photos.
 
 ## When it should name no disease
@@ -97,7 +112,7 @@ test decided which of them the app uses:
 ![What people get for six kinds of photos: before, now, and with all four checks](reports/figures/safety.png)
 
 So the app still can't tell that a mouth is healthy, and its cancer alarm goes off for 22% of the healthy people from India.
-It will ask people to point at their sore first.
+It asks people to tap on their sore first.
 
 ## Roadmap
 
@@ -111,7 +126,7 @@ It will ask people to point at their sore first.
 | 5. Fewer false cancer alarms | ✅ done |
 | 6. Heatmaps: what the model used in a photo | ✅ done |
 | 7. Safety layer: when the app names no disease | ✅ done |
-| 8. The app | ⬜ |
+| 8. The app | ✅ done |
 | 9. Publishing and documentation | ⬜ |
 
 Left out for now: a faster model format, Docker, automatic publishing and monitoring.
@@ -121,12 +136,12 @@ Left out for now: a faster model format, Docker, automatic publishing and monito
 ```
 configs/            data.yaml, app.yaml, outside.yaml, heatmap.yaml, safety.yaml, train/*.yaml, accelerate/kaggle_2xt4.yaml
 src/oralcls/        the Python package (data/, models/, train, compare, app_model, evaluation, decision, heatmap, safety, ...)
-app/                the app (Phase 8)
+app/                example photos of the app with their credits, its code is in src/oralcls/app.py
 tests/              pytest suite (runs in CI without torch)
 notebooks/          Kaggle launcher notebooks only; all logic lives in src/
 scripts/            one-off scripts (Phase 0 migration, ...)
 splits/             folds, pair review and label decisions, small and committed
-reports/            data audit, baseline, models, evaluation, ulcers, heatmaps, safety, predictions of every model and figures
+reports/            data audit, baseline, models, evaluation, ulcers, heatmaps, safety, app, predictions of every model and figures
 docker/             empty for now, Docker is left out of the plan at the moment
 legacy/             v1 Keras notebooks, Streamlit app and Dockerfile, kept for comparison
 ```
@@ -215,6 +230,13 @@ python -m oralcls.safety_training --data-root local_assets/Teeth_Dataset
 python -m oralcls.safety_answers smart_om --data-root local_assets/Teeth_Dataset
 # the five rules that were fixed before the test, and all tables
 python -m oralcls.safety_rules
+```
+
+**The app (Phase 8):**
+```bash
+python -m oralcls.app
+# checks the rules for the app with 100 photos, 5 minutes. With --wait also that photos are deleted
+python scripts/check_app.py --data-root local_assets/Teeth_Dataset
 ```
 Any setting of the config can be changed on the command line, for example `train.images=1000`. Add
 `--trial` to `oralcls.train` for a quick check and a time estimate.

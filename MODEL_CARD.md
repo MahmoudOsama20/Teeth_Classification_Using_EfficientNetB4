@@ -1,7 +1,8 @@
 # Model card: the oral disease classifier
 
 What the model of the app is for, how good it is and what it can't do. The photos behind it are described in the
-[data card](DATA_CARD.md). As of December 2026, after Phase 7. There is no public app yet.
+[data card](DATA_CARD.md). As of December 2026, after Phase 8. The [app](reports/app.md) runs on
+your own computer, there is no public one yet.
 
 > ⚠️ **Not a medical device, and not a diagnosis.** It misses cancer. Anyone with a sore that lasts longer than
 > 3 weeks, a lump, or a red or white patch in the mouth should see a dentist or a doctor, whatever this model says.
@@ -15,6 +16,8 @@ You give it a photo of a mouth or of lips with a sore or a patch on it. It answe
 3. If it isn't sure, it says so, names what it could be and sends to a dentist.
 4. Else it names one of 7 diseases, with general advice from public health pages. For lichen planus the advice is
    always to see a dentist.
+
+The app asks people to tap on the sore before that. Who can't see one gets no answer from the model.
 
 | Part | What it is | Learned from |
 |---|---|---|
@@ -72,7 +75,8 @@ That last number is high because the app sends most people to a dentist: also 86
 ## Try it
 
 ```bash
-python -m oralcls.safety my_photo.jpg
+python -m oralcls.app                    # the page
+python -m oralcls.safety my_photo.jpg    # the same answer without it
 ```
 
 It needs the model in `outputs/ulcers/app/` and `outputs/safety/checks.npz`. The [README](README.md) has the commands that make

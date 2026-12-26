@@ -2,6 +2,16 @@
 
 ## [Unreleased] - v2
 
+### Phase 8: The app (2026-12-26)
+- `python -m oralcls.app`: a page where people add a photo, tap on the sore and get an answer, in English and Arabic, on a
+  computer and on a phone.
+- `reports/app.md`: the six rules that were fixed before the app was built all hold. The page gives the same answers as the
+  tested code, a warning is always at the top, and photos are deleted after 15 minutes at the latest.
+- The check for a mouth, which failed in Phase 7, is back as a remark below the answer. It never changes it.
+- Four example photos with free licences from Wikimedia Commons. None is among the photos that the model learned from.
+- `scripts/check_app.py`: checks the rules the way a browser talks to the app.
+- A pretrained network that is on the disk is loaded without asking Hugging Face whether there is a newer one.
+
 ### Phase 7: Checks in front of an answer (2026-12-25)
 - `reports/safety.md`: four checks were built, and two passed the five rules that were fixed before the test. The app
   asks "is the photo sharp?" and "is the model sure?". The check for a mouth would have kept about 4 of 39 people with

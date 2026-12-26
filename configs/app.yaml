@@ -14,6 +14,8 @@ app:
     sharpness: 2.24                        # that it is sharp
     sure: 0.584                            # that the model is sure of its first answer
     # The checks for a mouth (0.533) and for a sore (1.27) broke their rules, see reports/safety.md
+  remarks:                                 # below this the page adds a remark, the answer stays the same
+    mouth: 0.533                           # "This doesn't look like a mouth to me"
 
 earlier:                                   # the app's model until Phase 5, see reports/evaluation.md
   picked: dinov2_small_tuned               # in configs/train/models.yaml

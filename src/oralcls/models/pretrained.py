@@ -15,6 +15,14 @@ from oralcls.constants import CLASS_NAMES, NUM_CLASSES
 from oralcls.data.transforms import IMAGENET_MEAN, IMAGENET_STD
 
 
+def downloaded(repository: str | None) -> str | None:
+    """The file with the weights, if it is on this computer already."""
+    from huggingface_hub import try_to_load_from_cache
+
+    file = try_to_load_from_cache(repository, "model.safetensors") if repository else None
+    return file if isinstance(file, str) else None
+
+
 def load_body(
     name: str, image_size: int, pretrained: bool = True, drop_path: float = 0.0
 ) -> nn.Module:
@@ -26,8 +34,15 @@ def load_body(
         raise ValueError(f"{name} expects photos that are normalized in another way")
     # Vision transformers have to know the size of the photos in advance.
     size = {"img_size": image_size} if settings.fixed_input_size else {}
+    # Without the name of the file, timm asks Hugging Face every time whether there is a new one.
+    file = downloaded(settings.hf_hub_id) if pretrained else None
     return timm.create_model(
-        name, pretrained=pretrained, num_classes=0, drop_path_rate=drop_path, **size
+        name,
+        pretrained=pretrained,
+        pretrained_cfg_overlay={"file": file} if file else None,
+        num_classes=0,
+        drop_path_rate=drop_path,
+        **size,
     )
 
 

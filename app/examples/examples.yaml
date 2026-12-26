@@ -1,0 +1,27 @@
+# Free photos from Wikimedia Commons to try the app with, made smaller. They were picked before the app
+# had answered them. None is among the photos that its model learned from. There is none of cancer,
+# because both usable free ones that were found are among those.
+# `shows` is what the photographer says, a class of oralcls.constants.
+examples:
+  - file: canker_sore.jpg
+    shows: CaS
+    author: Abdullah Alamri
+    licence: Public domain
+    page: https://commons.wikimedia.org/wiki/File:My_Sore.jpg
+  - file: cold_sore.jpg
+    shows: CoS
+    author: Metju12
+    licence: Public domain
+    page: https://commons.wikimedia.org/wiki/File:Herpes_labialis.jpg
+  - file: lichen_planus.jpg
+    shows: OLP
+    author: Syed Wali Peeran
+    licence: CC BY-SA 4.0
+    licence_page: https://creativecommons.org/licenses/by-sa/4.0
+    page: https://commons.wikimedia.org/wiki/File:Lichen_planus-intra_oral_lesion.jpg
+  - file: thrush.jpg
+    shows: OT
+    author: Klaus D. Peter, Gummersbach, Germany
+    licence: CC BY 3.0 DE
+    licence_page: https://creativecommons.org/licenses/by/3.0/de/deed.en
+    page: https://commons.wikimedia.org/wiki/File:Mykose2.jpg

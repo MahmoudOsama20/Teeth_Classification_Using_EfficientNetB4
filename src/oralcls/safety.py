@@ -294,6 +294,10 @@ class Screener:
 
     def __call__(self, image: np.ndarray) -> tuple[str, np.ndarray]:
         """What comes out for a photo of any size (RGB), and the probabilities of the 7 classes."""
+        return self.look(image)[:2]
+
+    def look(self, image: np.ndarray) -> tuple[str, np.ndarray, dict[str, float]]:
+        """The same, and also the scores of the photo for the first checks."""
         from oralcls.data.transforms import squash
         from oralcls.heatmap import answers, prepare
 
@@ -301,7 +305,7 @@ class Screener:
         size = self.model.body.patch_embed.img_size[0]
         chances = answers(self.model, prepare([image], size)).numpy()
         outcome = decide(scores, chances, self.app["limits"], self.app["cancer_limit"])
-        return str(outcome[0]), chances[0]
+        return str(outcome[0]), chances[0], {name: float(row[0]) for name, row in scores.items()}
 
 
 def main(argv: list[str] | None = None) -> int:

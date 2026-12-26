@@ -37,11 +37,8 @@ train = [
     "accelerate>=0.30",
 ]
 app = [
-    "fastapi>=0.110",
-    "uvicorn[standard]>=0.29",
-    "gradio>=4.30",
-    "onnxruntime>=1.18",
-    "python-multipart>=0.0.9",
+    "oralcls[train]",
+    "gradio>=6.32,<7",
 ]
 dev = [
     "ruff>=0.5",

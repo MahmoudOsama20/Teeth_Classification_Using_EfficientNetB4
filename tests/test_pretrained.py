@@ -12,6 +12,7 @@ from oralcls.constants import NUM_CLASSES  # noqa: E402
 from oralcls.models.pretrained import (  # noqa: E402
     PretrainedClassifier,
     describe_photos,
+    downloaded,
     learning_rate_groups,
     load_body,
     load_classifier,
@@ -46,6 +47,28 @@ def test_every_weight_learns_and_the_first_layers_learn_least(model):
     # From the first to the last layer the rate grows by the same factor every time.
     steps = np.unique(np.round(np.log(body), 9))
     np.testing.assert_allclose(np.diff(steps), np.diff(steps)[0], atol=1e-6)
+
+
+def test_weights_on_the_disk_are_used_without_asking_a_website(tmp_path, monkeypatch):
+    from safetensors.torch import save_file
+
+    file, asked = str(tmp_path / "model.safetensors"), []
+    torch.manual_seed(0)
+    weights = load_body(TRANSFORMER, 32, pretrained=False).state_dict()
+    save_file(weights, file)
+    monkeypatch.setattr(
+        "huggingface_hub.try_to_load_from_cache", lambda *about: asked.append(about) or file
+    )
+    again = load_body(TRANSFORMER, 32).state_dict()
+    assert asked == [(f"timm/{TRANSFORMER}", "model.safetensors")]
+    assert again.keys() == weights.keys()
+    assert all(torch.equal(again[name], weights[name]) for name in weights)
+
+
+@pytest.mark.parametrize("answer", [None, object()])  # never asked for, or known to be missing
+def test_weights_that_are_not_on_the_disk(monkeypatch, answer):
+    monkeypatch.setattr("huggingface_hub.try_to_load_from_cache", lambda *about: answer)
+    assert downloaded("timm/something") is None and downloaded(None) is None
 
 
 def test_a_transformer_gives_the_class_token_and_the_mean_patch():
